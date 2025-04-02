@@ -6,8 +6,12 @@ tags: ["Mathematics"]
 
 The following is a sheet of optimization problems and their solutions. It is a mix of problems taken from old exams and practice sheets from the [KIT](https://www.kit.edu/english/) *"[Optimierungstheorie](https://www.math.kit.edu/ianm3/lehre/optim2024s/de)"* lecture.
 
-## Problem 1 
 
+## Problems with Confirmed Solution
+
+This section contains only problems with official solutions.
+
+### Problem 1 
 
 Consider the following linear optimization problem:
 
@@ -106,7 +110,7 @@ The solution is the line between (4,4) and (6, 0) with the maxiumum value of 12.
 
 
 
-## Problem 2
+### Problem 2
 
 Determine for \(\beta \geq 2\), and the following sytem the possible solutions
 
@@ -240,7 +244,7 @@ x^* = (-\beta + 3, \beta -2, 0).
 
 
 
-## Problem 3
+### Problem 3
 
 Given the function 
 
@@ -308,7 +312,7 @@ this means that \( (1,1) \) is not a local minimum.
 
 
 
-## Problem 4
+### Problem 4
 
 Let \(B\) be symmetric and positiv definit and \(A\) have full rank. Further, \(c\) is not in range of \(A^T\).
 
@@ -366,7 +370,7 @@ Solving for \( \alpha \) gives the solution.
 
 
 
-## Problem 5
+### Problem 5
 
 Given the function
 
@@ -433,7 +437,7 @@ Thus, \(x^* = -u(1, 1/2, 1/4)\). The constraint \(x_1 x_2 x_3 = 1\) gives us \(u
 
 
 
-## Problem 6 
+### Problem 6 
 
 **Prove or disprove the following statement:**  
 
@@ -472,7 +476,7 @@ Here, \( f(x) \geq 0 \) and has no solution because as \( x \to -\infty \), \( f
 
 
 
-## Problem 7
+### Problem 7
 
 A tire manufacturer produces two different types of tires made from different rubber compounds. For each tire set of type \( R_1 \) and \( R_2 \), different amounts of raw materials \( A \) and \( B \) are used, with a certain maximum capacity available per month. The sale of each tire set generates different profits, which, along with the other data, are listed in the following table:  
 
@@ -529,7 +533,7 @@ R_1, R_2, c_1, c_2 \geq 0.
 
 
 
-## Problem 8 
+### Problem 8 
 
 Solve the following linear optimization problem using the **Simplex method** and **Bland's rule**:  
 
@@ -657,7 +661,7 @@ f(x^*) = 0.
  
 
 
-## Problem 9
+### Problem 9
 
 Consider the following optimization problem:
 
@@ -850,7 +854,7 @@ Thus, the maximum of \( F \) occurs at the point \( u_1 = \frac{1}{3}, u_2 = \fr
 
 
 
-## Problem 10
+### Problem 10
 
 Look at the following optimization problem
 
@@ -975,7 +979,7 @@ Since the second minor is negative, \( H_f \) is not positive definite, and thus
 
 
 
-## Problem 11
+### Problem 11
 
 Prove the following statement:
 
@@ -1009,7 +1013,7 @@ Thus, \( x^* \) is a minimum of \( f \).
 
 
 
-## Problem 12
+### Problem 12
 
 Let \( A \in \mathbb{R}^{m \times n} \), \( b \in \mathbb{R}^m \). Prove the following Gale's Alternative Theorem: Exactly one of the following two statements is true:
 
@@ -1065,7 +1069,7 @@ With this the theorem has been shown.
 
 
 
-## Problem 13
+### Problem 13
 
 Consider the linear program in standard form with \(A \in \mathbb{R}^{K \times N}\), \(b \in \mathbb{R}^K\), and \(c \in \mathbb{R}^N\):
 
@@ -1199,7 +1203,7 @@ Choose the point \( x = (1, 1/2, -1/2, 0) \) (this point can be found using Gaus
 
 
 
-## Problem 14
+### Problem 14
  
 
 **a)** State the Projection Theorem for Convex Sets.
@@ -1285,7 +1289,7 @@ This means that, on average, neither player has an advantage.
 
 
 
-## Problem 15
+### Problem 15
 
 **a)** Sketch the polar cone to the set of all \( x \in \mathbb{R}^2 \) with the following conditions:
 
@@ -1386,7 +1390,7 @@ $$
 
 
 
-## Problem 16
+### Problem 16
 
 Given the linear program:
 
@@ -1466,7 +1470,7 @@ Thus, we are done and have the optimal solution \( x^* = (0, 4, 2) \) with \( f(
 
 
 
-## Problem 17
+### Problem 17
 
 Given the optimization problem in \( \mathbb{R}^2 \):
 
@@ -1580,7 +1584,7 @@ These are positive for the point \(((0, x_2), 0)\) with \(x_2 \in [-1, 1]\).
 
 
 
-## Problem 18
+### Problem 18
 
 Let \( \emptyset \neq M \subset \mathbb{R}^N \) be a convex set, and \( f: \mathbb{R}^N \to \mathbb{R} \) be a convex function. The optimization problem is given by:
 
@@ -1689,7 +1693,7 @@ $$
 
 
 
-## Problem 19
+### Problem 19
 
 Prove or disprove: If \( f: \mathbb{R}^n \to \mathbb{R} \) is strictly convex and \( M \subset \mathbb{R}^n \) is convex and closed, so has problem
 
@@ -1720,7 +1724,7 @@ Let \( f(x) = e^x \) and \( M = \mathbb{R} \). Then, there is no solution becaus
 
 
 
-## Problem 20
+### Problem 20
 
 A brewery can produce beers in three different flavors by mixing two types of hops. The table below specifies how many units (ME) of each hop type are required to produce one unit of each beer type. Additionally, the available quantity of each hop type and the profit per unit of each beer type are given. A minimum of 20 units of beer must be produced in total.  
 
@@ -1770,7 +1774,7 @@ where \( x_4, x_5, x_6 \) are slack variables.
 
 
 
-## Problem 21
+### Problem 21
 
 We want to solve the following linear optimization problem using the **Simplex Method**:
 
@@ -1865,7 +1869,7 @@ Thus, we are finished with phase 2 of the simplex algorithm, and the solution is
 
 
 
-## Problem 22
+### Problem 22
 
 Given the optimization problem
 
@@ -1987,7 +1991,7 @@ It holds that \( f(x') = 1 + (2 -1)^2 = 2 = F(x') \). According to the weak dual
 
 
 
-## Problem 23
+### Problem 23
 
 Given the optimization problem
 
@@ -2096,7 +2100,7 @@ Thus, \( x^1 = (2,2) \) and \( x^2 = (2,-2) \) are the solutions to the optimiza
  
 
 
-## Problem 24
+### Problem 24
 
 Let \( e^{(j)}, \ j=1,\dots,n \) denote the coordinate unit vectors in \( \mathbb{R}^n \). Define  
 
@@ -2190,7 +2194,7 @@ which shows that \( x \in H \).
 
 
 
-## Problem 25
+### Problem 25
 
 The Easter Bunny is experimenting with his recipe for magical blue Easter egg dye to increase its efficiency. The recipe consists of three ingredients: **gentian flower petals, blueberry juice, and sapphire dust**. Through his experiments, he discovers that the number of eggs that can be painted with the dye is proportional to the function  
 
@@ -2307,7 +2311,7 @@ where \( y_1^+, y_1^-, y_2^+, y_2^- \geq 0 \), and
 
 
 
-## Problem 26
+### Problem 26
 
 Solve the following **linear optimization problem** using the **Simplex method**:  
 
@@ -2404,7 +2408,7 @@ x^* = (0, 5, 3) \quad \text{with} \quad f(x^*) = 8.
 
 
 
-## Problem 27
+### Problem 27
 
 Given the optimization problem
 
@@ -2593,7 +2597,7 @@ satisfies the inequality chain of the saddle point theorem. Thus, \( x^* \) is a
 
 
 
-## Problem 28
+### Problem 28
 
 Given the set
 
@@ -2770,7 +2774,7 @@ Thus, the two sought points are \( \left( -\frac{1}{3}, -\frac{2}{3}\sqrt{\frac{
 
 
 
-## Problem 29
+### Problem 29
 
 **(a)**  
 Let \( K_1, K_2 \subset \mathbb{R}^n \) be non-empty, closed, and convex sets. Furthermore, let \( K_1 \) be compact. Show:
@@ -2825,7 +2829,7 @@ The only lines in \( \mathbb{R}^2 \) that do not intersect the interior of \( K_
 
 
 
-## Problem 30
+### Problem 30
 
 Given a symmetric and positive semi-definite matrix \( Q \in \mathbb{R}^{n \times n} \), as well as \( A \in \mathbb{R}^{m \times n} \) and the vectors \( c \in \mathbb{R}^n \) and \( b \in \mathbb{R}^m \), consider the quadratic optimization problem  
 
@@ -2883,7 +2887,7 @@ Thus, \( x^* \) is a minimum.
 
 
 
-## Problem 31
+### Problem 31
 
 Let \( m, n \in \mathbb{N} \), \( A \in \mathbb{R}^{m \times n} \), and \( e = (1, \dots, 1)^\top \in \mathbb{R}^n \).  
 
@@ -3080,7 +3084,7 @@ A^\top y < 0.
 
 
 
-## Problem 32
+### Problem 32
 
 Are the following statements true or false? Provide a brief justification.
 
@@ -3114,13 +3118,13 @@ Correct, because \(Q = \frac{1}{2}(Q + Q^T)\).
 
 
 
-## Problem 32
+### Problem 32
 
 Are the following statements true or false? Provide a brief justification.
 
 **(a)** KKT points are candidates for which the equation \( v \nabla f(\hat{x}) + \hat{u} \nabla h(\hat{x}) = 0 \) holds.
 
-**(b)** The MFC (Karush-Kuhn-Tucker conditions) are constraint qualifications.
+**(b)** The KKT (Karush-Kuhn-Tucker conditions) are constraint qualifications.
 
 **(c)** If \( (\bar{x}, \hat{u}, v) \) is a KKT point, then either \( \hat{u}_j = 0 \) or \( f_j(\bar{x}) = 0 \).
 
@@ -3149,7 +3153,7 @@ Wrong, it is \(u_j = 0\) or \(h_j = 0\).
 
 
 
-## Problem 33
+### Problem 33
 
 Are the following statements true or false? Provide a brief justification.
 
@@ -3202,7 +3206,7 @@ Correct. The Slater condition provides the necessary requirements for the set \(
 
 
 
-## Problem 34
+### Problem 34
 
 Are the following statements true or false? Provide a brief justification.
 
@@ -3225,7 +3229,7 @@ Incorrect. Although the characteristics (i), (ii), and (iii) are equivalent, for
 
 
 
-## Problem 35
+### Problem 35
 
 Are the following statements true or false? Justify briefly.
 
@@ -3273,7 +3277,7 @@ Incorrect. If \( M \) is a convex, closed cone, then \( 0 \in M \), and we have 
 
 
 
-## Problem 36
+### Problem 36
 
 Are the following statements true or false? Justify briefly.
 
@@ -3312,7 +3316,7 @@ False, in the optimum, we have \( \min(P_1) = \hat{y}^T A \hat{x} = \max(P_2) \)
 {{< /details >}}
 
 
-## Problem 37
+### Problem 37
 
 Are the following statements true or false? Justify briefly.
 
@@ -3353,7 +3357,7 @@ True, the dual problem is directly derived from the primal problem by definition
 
 
 
-## Problem 38
+### Problem 38
 
 Are the following statements correct or incorrect? Justify briefly.
 
@@ -3394,7 +3398,7 @@ Correct.
 
 
 
-## Problem 39
+### Problem 39
 
 Are the following statements true or false? Justify briefly.
 
@@ -3438,7 +3442,7 @@ False, for nonlinear (and thus unspecified) optimization problems, the optima do
 
 
 
-## Problem 40
+### Problem 40
 
 Are the following statements true or false? Justify briefly.
 
@@ -3500,7 +3504,7 @@ Correct.
 
 
 
-## Problem 41
+### Problem 41
 
 The function \( f: \mathbb{R}^2 \to \mathbb{R} \) and the set \( M \subset \mathbb{R}^2 \) are given by:  
 
@@ -3571,7 +3575,7 @@ Since \( M \) is bounded above and closed, the set \( M' = \{(x, y) \in M \mid f
 
 
 
-## Problem 42
+### Problem 42
 
 Consider the following linear optimization problem:
 
@@ -3664,7 +3668,7 @@ The resulting solution is:
 
 
 
-## Problem 43
+### Problem 43
 
 Let \( K = \text{cone} \{ x^{(1)}, \dots, x^{(m)} \} \subset \mathbb{R}^n \) be a finitely generated convex cone. Then the **polar cone** of \( K \) is defined as
 
@@ -3799,7 +3803,7 @@ Thus, we conclude that \( (K^P)^P = K \).
 
 
 
-## Problem 44
+### Problem 44
 
 Consider the extended version of the Rock-Paper-Scissors game that includes **Lizard** and **Spock**, with the following rules:
 
@@ -3890,7 +3894,7 @@ Since both players can always counter any pure strategy of their opponent, **no 
 
 
 
-## Problem 45
+### Problem 45
 
 Max and Mara want to camp in a Swedish national park. Mara prefers warmer locations, while Max prefers cooler ones, making it difficult to choose the right spot. The park contains \( m \in \mathbb{N} \) trails running **east-west** and \( n \in \mathbb{N} \) streams running **north-south**. They decide to camp at a **ford**, and as a compromise, Mara gets to choose the **trail**, while Max gets to choose the **stream**. Additionally, they have access to a park guide that provides the **average annual temperatures (in °C) at each ford**.
 
@@ -3986,7 +3990,7 @@ The resulting **annual average temperature** at the destination is \( -0.6^\circ
 
 
 
-## Problem 46
+### Problem 46
 
 Let \( A \in \mathbb{R}^{m \times n} \), \( b \in \mathbb{R}^m \), and the polyhedron \( M = \{ x \in \mathbb{R}^n : Ax \leq b \} \) be non-empty. We are looking for the radius \( r \geq 0 \) and the center \( z \in \mathbb{R}^n \) such that the ball \( B_r(z) \) lies entirely within \( M \) and has the largest possible radius.
 
@@ -4037,7 +4041,7 @@ B_r(z) \subset M \iff a_k^\top z + \max\{|a_k| |y| : |y| \leq r\} \leq b_k
 
 
 
-## Problem 47
+### Problem 47
 
 Let \( M \) be the triangle bounded by the positive \( x_1 \)- and \( x_2 \)-axes, as well as the line \( x_2 = -x_1 + 1 \). Determine the radius \( r^* \geq 0 \) and the center \( x^* \in \mathbb{R}^2 \) of the largest circle that fits entirely within \( M \) using the simplex method.
 
@@ -4094,6 +4098,858 @@ The result is:
 $$
 r^* = \frac{1}{2 + \sqrt{2}}, \quad x^* = (r^*, r^*)^T
 $$
+
+{{< /details >}}
+
+
+
+{{< addspace height="200px" >}}
+
+
+## Problems with Un-confirmed Solution
+
+Problems in this section do not have an official solution, this means the provided solution could be wrong.
+
+### Problem 48
+
+a) Show that the following sets are polyhedral
+
+(i)
+$$
+M_1 := \{(x,y) \in \mathbb{R}^2 \ : \ max\{|x|, |y| \leq 1\}\}
+$$
+
+(ii)
+$$
+M_2 := \{(x,y) \in \mathbb{R}^2 \ : \ |x| + |y| \leq 1\}
+$$
+
+b) For \(\alpha, \beta \in \mathbb{R}\) is the following optimization problem given:
+
+$$
+(P) \quad \min \ \alpha x_1 + \beta x_2 \ \ \text{under} \ \ 
+\begin{bmatrix}
+1 & 1 \\
+2 & 1
+\end{bmatrix}
+\begin{bmatrix}
+x_1 \\
+x_2 
+\end{bmatrix}
+\begin{bmatrix}
+2 \\
+1
+\end{bmatrix}, \ \ x_1, x_2 \geq 0
+$$
+
+(i) Formulate the dual problem (D) to (P).  
+
+(ii) Investigate with the strong dualitiy lemma, if the dual prolbem (D) is solvable.
+
+
+{{< details "Solution a)" "false" >}}
+
+(i) We can visuliaze \(M_1\) as follows 
+
+{{< rawhtml >}}
+<figure>
+    <img style="display: block; margin-left: auto; margin-right: auto; width:50%" src="/attachments/m1_set_plot.png">
+</figure>
+{{< /rawhtml >}}
+
+From the picture we can see that we can express the set with the following linear ineqliaities
+
+$$
+x \leq 1, \ x \geq -1, \ y \leq 1, \ y \geq -1
+$$
+
+Hence we can write 
+
+$$
+M_1 = \{(x,y)  \in \mathbb{R}^2 \ : \ Az = b\}
+$$
+
+with 
+
+$$
+A =
+\begin{bmatrix}
+1 & 0 \\
+-1 & 0 \\
+0 & 1 \\
+0 & -1 
+\end{bmatrix}, \
+b = 
+\begin{bmatrix}
+1 \\
+1 \\
+1 \\ 
+1 \\ 
+\end{bmatrix}, \
+z = 
+\begin{bmatrix}
+x \\
+y
+\end{bmatrix}
+$$
+
+We have written \(M_1\) as an intersection of finitely many linear inequation, thus \(M_1\) is a **polyhedral**.
+
+
+(ii) We can visuliaze \(M_1\) as follows 
+
+{{< rawhtml >}}
+<figure>
+    <img style="display: block; margin-left: auto; margin-right: auto; width:50%" src="/attachments/m2_set_plot.png">
+</figure>
+{{< /rawhtml >}}
+
+From the picture we can see that we can express the set with the following linear ineqliaities
+
+$$
+x + y \leq 1, \ x  - y \leq 1, \ -x + y \leq 1, \ -x - y \leq 1
+$$
+
+Hence we can write 
+
+$$
+M_2 = \{(x,y)  \in \mathbb{R}^2 \ : \ Az = b\}
+$$
+
+with 
+
+$$
+A =
+\begin{bmatrix}
+1 & 1 \\
+1 & -1 \\
+-1 & 1 \\
+-1 & -1 
+\end{bmatrix}, \
+b = 
+\begin{bmatrix}
+1 \\
+1 \\
+1 \\ 
+1 \\ 
+\end{bmatrix}, \
+z = 
+\begin{bmatrix}
+x \\
+y
+\end{bmatrix}
+$$
+
+We have written \(M_2\) as an intersection of finitely many linear inequation, thus \(M_2\) is a **polyhedral**.
+
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+(i) The dual problem is given by 
+
+$$
+(D) \quad \max 2x_1 + x_2 \ \ \text{under} \ \
+\begin{bmatrix}
+1 & 2 \\
+1 & 1
+\end{bmatrix}
+\begin{bmatrix}
+y_1 \\
+y_2 
+\end{bmatrix}
+\begin{bmatrix}
+\alpha \\
+\beta
+\end{bmatrix}
+$$
+
+(ii) We use gaussian elimination on the restriction set of (P)
+
+$$
+\begin{bmatrix}
+1 & 1 & | & 2 \\
+2 & 1 & | & 1
+\end{bmatrix}
+\rightsquigarrow
+\begin{bmatrix}
+1 & 1 & | & 2 \\
+1 & 0 & | & -1
+\end{bmatrix}
+\implies x_1 = -1, \quad x_2 = 3
+$$
+
+Thus we know that (P) is not feasible, because of the restriction \( x_1 \geq 0\).
+
+We use gaussian elimination on the restriction set of (D)
+
+$$
+\begin{bmatrix}
+1 & 2 & | & \alpha \\
+1 & 1 & | & \beta
+\end{bmatrix}
+\rightsquigarrow
+\begin{bmatrix}
+0 & 1 & | & \alpha - \beta \\
+1 & 1 & | & \beta
+\end{bmatrix}
+\implies y_2 = \alpha - \beta, \quad y_1 = 2 \beta - \alpha
+$$
+
+Thus (D) is feasible.
+
+Because (P) is not feasible and (D) is feasible we can use the lemma of strong duality, which gives us \(\sup(P) = +\infty\).
+
+{{< /details >}}
+
+
+### Problem 49
+
+To earn some extra money, hobby baker Michi wants to sell his homemade cakes at the local weekly market. He offers a nut cake and a chocolate cake, both made from his secret cake mix, chocolate, and nuts. His recipes for each cake are as follows:
+
+$$
+\begin{array}{c|c|c}
+ & \text{Nut Cake} & \text{Chocolate Cake} \\
+\hline
+\text{Baking mix} & 0.8 & 0.8 \\
+\text{Chocolate} & 0.1 & 0.2 \\
+\text{Nuts} & 0.1 & - \\
+\end{array}
+$$
+
+He can sell his nut cake for 6 Talers per piece and his chocolate cake for 8 Talers per piece. For the production of his cakes for the next market day, he has 100 kg of cake mix, 20 kg of chocolate, and 10 kg of nuts available. More ingredients that meet his quality standards were simply unavailable. Michi's goal is to maximize his earnings for the next market day with the ingredients at hand.
+
+a) Formulate the problem as an optimization problem using matrices.
+
+b) Solve the problem using the simplex algorithmus. How many cakes of which type need to be sold and what amount to maximize profit?
+
+c) Draw the restrictionset from (a) and mark all basis solutions from (b).
+
+
+{{< details "Solution a)" "false" >}}
+
+The optimizaton problem is as follows 
+
+$$
+\min \ c^Tx \ \ \text{under} \ \ Ax \leq b, x \geq 0, x \in \mathbb{R}^2
+$$
+
+where 
+
+$$
+c = 
+\begin{bmatrix}
+-6 \\
+-8 
+\end{bmatrix}, \
+A = 
+\begin{bmatrix}
+0.8 & 0.8 \\
+0.1 & 0.2 \\
+0.1 & 0 
+\end{bmatrix}, \
+b = 
+\begin{bmatrix}
+100 \\
+20 \\
+10
+\end{bmatrix}
+$$
+
+where \(x_1\) is the number of nut cakes and \(x_2\) is then umber of chocolate cakes.
+
+{{< /details >}}
+
+{{< details "Solution b)" "false" >}}
+
+We formulate the tabular of the simplex algorithm and introduce the slackvariables \(s_1, s_2, s_3 \geq 0\)
+
+$$
+T_0 : \ \
+\begin{array}{ccccc|c}
+-6 & -8 & 0 & 0 & 0 & \gamma \\
+\hline
+0.8 & 0.8 & 1 & 0 & 0 & 100\\
+0.1 & 0.2 & 0 & 1 & 0 & 20 \\
+\fbox{0.1} & 0 & 0 & 0 & 1 & 10 
+\end{array}
+$$
+
+We have the basis solution \((x_1, x_2, s_1, s_2, s_3) = (0, 0, 100, 20, 10)\), thus we can start with phase 2 of the ismplex algorithmn.
+
+$$
+T_1 : \ \
+\begin{array}{ccccc|c}
+0 & -8 & 0 & 0 & 0 & \gamma + 600 \\
+\hline
+0 & \fbox{0.8} & 1 & 0 & -8 & 20\\
+0 & 0.2 & 0 & 1 & -1 & 10 \\
+1 & 0   & 0 & 0 & 10 & 100 
+\end{array}
+$$
+
+We have the basis solution \((x_1, x_2, s_1, s_2, s_3) = (100, 0, 20, 10, 0)\).
+
+$$
+T_2 : \ \ 
+\begin{array}{ccccc|c}
+0 & 0 & 10 & 0 & -20 & \gamma + 800 \\
+\hline
+0 & 1 & 1.25 & 0 & -10 & 25 \\
+0 & 0 & -0.25 & 1 & \fbox{1} & 5 \\
+1 & 0 & 0 & 0 & 10 & 100 
+\end{array}
+$$
+
+We have the basis solution \((x_1, x_2, s_1, s_2, s_3) = (100, 25, 0, 5, 0)\).
+
+$$
+T_3 : \ \ 
+\begin{array}{ccccc|c}
+0 & 0 & 7.5 & 20 & 0 & \gamma + 900 \\
+\hline
+0 & 1 & -1.25 & 10 & 0 & 75 \\
+0 & 0 & -0.25 & 1 & 1 & 5 \\
+1 & 0 & 2.5 & 0 & 0 & 50 
+\end{array}
+$$
+
+Since the first row is now entirely postive we are finished with the simplex algorithm our final solution being \((x_1, x_2) = (50, 75)\) with a profit of \(f(x^*) = 900\) euro.
+
+{{< /details >}}
+
+
+{{< details "Solution c)" "false" >}}
+
+{{< rawhtml >}}
+<figure>
+    <img style="display: block; margin-left: auto; margin-right: auto; width:80%" src="/attachments/feasible_and_basis_solution_exam_optimization.png">
+</figure>
+{{< /rawhtml >}}
+
+{{< details "Python code for the diagram" "false" >}}
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
+import matplotlib.patches as mpatches
+
+# Define the inequality constraints
+A = np.array([[0.8, 0.8], [0.1, 0.2], [0.1, 0]])
+b = np.array([100, 20, 10])
+
+# Define x1 and x2 ranges
+x1 = np.linspace(0, 150, 300)
+x2 = np.linspace(0, 150, 300)
+
+# Create a grid of (x1, x2)
+X1, X2 = np.meshgrid(x1, x2)
+
+# Calculate the values of the inequalities
+ineq1 = A[0, 0] * X1 + A[0, 1] * X2 - b[0]  # 0.8x1 + 0.8x2 <= 100
+ineq2 = A[1, 0] * X1 + A[1, 1] * X2 - b[1]  # 0.1x1 + 0.2x2 <= 20
+ineq3 = A[2, 0] * X1 + A[2, 1] * X2 - b[2]  # 0.1x1 <= 10
+
+# Create the plot
+plt.figure(figsize=(8, 8))
+
+# Plot the constraints using contour
+contour1 = plt.contour(X1, X2, ineq1, levels=[0], colors='blue')
+contour2 = plt.contour(X1, X2, ineq2, levels=[0], colors='green')
+contour3 = plt.contour(X1, X2, ineq3, levels=[0], colors='red')
+
+# Create a boolean mask for the feasible region (flip the inequalities to >= 0 for below the lines)
+feasible_region = (ineq1 <= 0) & (ineq2 <= 0) & (ineq3 <= 0) & (X1 >= 0) & (X2 >= 0)
+inverted_feasible_region = ~feasible_region
+
+# Plot the feasible region
+plt.imshow(inverted_feasible_region.astype(int), extent=[x1.min(), x1.max(), x2.min(), x2.max()],
+           origin='lower', cmap='gray', alpha=0.3, aspect='auto')
+
+# Setup labels and axes
+plt.xlim(0, 150)
+plt.ylim(0, 150)
+plt.axhline(0, color='black', linewidth=1)
+plt.axvline(0, color='black', linewidth=1)
+
+# Create the white rectangle for the feasible region
+feasible_patch = mpatches.Rectangle((0, 0), 1, 1, color='gray', ec='black', lw=1)
+
+# Define the legend handles
+legend_handles = [
+    Line2D([0], [0], color='blue', label=r'$0.8x_1 + 0.8x_2 \leq 100$'),
+    Line2D([0], [0], color='green', label=r'$0.1x_1 + 0.2x_2 \leq 20$'),
+    Line2D([0], [0], color='red', label=r'$0.1x_1 \leq 10$'),
+    feasible_patch  # Add the white rectangle to the legend handles
+]
+
+# Add the legend with the text for the feasible region
+plt.legend(handles=legend_handles, labels=[
+    r'$0.8x_1 + 0.8x_2 \leq 100$', 
+    r'$0.1x_1 + 0.2x_2 \leq 20$', 
+    r'$0.1x_1 \leq 10$', 
+    'Feasible Region'  # The text for the white rectangle
+])
+
+# Plot the labeled points
+points = np.array([[0, 0], [100, 0], [100, 25], [50, 75]])
+labels = ['Basis 1', 'Basis 2', 'Basis 3', 'Basis 4']
+
+# Plot the filled circles first
+plt.scatter(points[:, 0], points[:, 1], color='black', marker='o', s=75, edgecolor='black')  # Circle
+
+# Overlay the 'x' markers
+plt.scatter(points[:, 0], points[:, 1], color='black', marker='x', s=150)  # 'x' on top
+for i, (x, y) in enumerate(points):
+    plt.text(x + 5, y + 5, labels[i], fontsize=12, color='black')  # Label the points with a small offset
+
+plt.title('Feasible Region and Constraints')
+plt.xlabel(r'$x_1$')
+plt.ylabel(r'$x_2$')
+
+plt.show()
+```
+
+{{< /details >}}
+
+{{< /details >}}
+
+
+### Problem 50
+
+Let \(f: \mathbb{R}^n \to \mathbb{R}\) be convex with at least one minima.
+
+a) Show that the local minima from \(f\) is already a global minima from \(f\).
+
+b) Show that global minima from \(f\) is unambiguous, if \(f\) is strictly convex.
+
+c) Provide an example for a convex function with a global minima, that is not strict convex.
+
+
+{{< details "Solution a)" "false" >}}
+
+**Assumption:** Let \(x_0\) be a local minima from \(f\), but not a global minima.
+
+This means it exist \(x_1 : f(x_1) \le f(x_0)\), which is not in the neighbourhood  of \(x_0\). 
+Further let \(\lambda \in (0,1)\) and \(x_2 := \lambda x_1 + (1- \lambda) x_0\).
+
+Because \(f\) is convex, we can write
+
+$$
+f(x_2) = f(\lambda x_1 + (1- \lambda) x_0) \leq \lambda f(x_1) + (1- \lambda) f(x_0) \leq \lambda f(x_0) + (1- \lambda) f(x_0) = f(x_0)
+$$
+
+This means we have found an \(x_2\) for that \(f(x_2) < f(x_0)\). We now set \(\lambda\) to be small enough for \(x_2\) to be in the neighbourhood of \(x_0\), thus we have a contradiction, since \(x_0\) is supposed to be a local minima.
+
+From this follows, \(x_0\) is a global minima.
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+**Assumption:** Let \(x_0\) be a local minima from \(f\), but not unambiguous.
+
+This means, we have another global minima \(x_1\) with \(f(x_0) = f(x_1)\).
+
+Because \(f\) is strict covnex
+
+$$
+f(\lambda x_1 + (1- \lambda) x_0) < \lambda f(x_1) + (1- \lambda) f(x_0) = \lambda f(x_1) + (1- \lambda) f(x_1) = f(x_1)
+$$
+
+But with that we have found an additional value \(\lambda x_1 + (1- \lambda) x_0\) that is smaller than \(f(x_1)\). But \(f(x_1)\) is supposed to be a global minima. 
+
+Hence we have a contradiction, \(f\) is unambiguous.
+
+{{< /details >}}
+
+
+{{< details "Solution b) (Alternative: if f is differentiable)" "false" >}}
+
+**Assumption:** Let \(x_0\) be a local minima from \(f\), but not unambiguous.
+
+This means, we have another global minima \(x_1\).
+
+Because \(f\) is strictly convex the followung applies 
+
+$$
+[\nabla f(x_0) - \nabla f(x_1)]^T(x_0 - x_1) > 0
+$$
+
+But because \(x_0, x_1\) are global optima \(\implies \nabla f(x_0) = 0 \ \land \ \nabla f(x_1) = 0\). From this follows 
+
+$$
+0 = [\nabla f(x_0) - \nabla f(x_1)]^T(x_0 - x_1) > 0
+$$
+
+Which is a contradiction. Thus \(f\) is unambiguous.
+
+{{< /details >}}
+
+
+{{< details "Solution c)" "false" >}}
+The function \(g = ||x||\) has with \(x = 0\) a global minima and is convex with 
+
+$$
+||\lambda x_1 + (1 - \lambda) x_2 || \leq |\lambda| ||x_1|| + |(1 - \lambda)| ||x_2||
+$$
+
+But is not strictly covnex.
+
+{{< /details >}}
+
+
+
+### Problem 51 
+
+Rudi and Carla enjoy camping together in nature. Rudi likes the hills, and Carla likes the valleys, which makes choosing a campsite difficult for them. The area where they want to camp is crossed by \( m \in \mathbb{N} \) paths in the east-west direction and \( n \in \mathbb{N} \) paths in the north-south direction. They decide to camp at an intersection and agree that Rudi may choose the east-west path and Carla the north-south path. Additionally, they already know the elevation levels of the intersections from previously acquired maps.  
+
+**(a)** Formulate the above scenario as a two-person matrix game. Rudi tries to camp as high as possible, while Carla aims for the lowest possible elevation.  
+
+**(b)** Consider the following example for \( m = n = 3 \): In the following table, the elevation meters of the intersections are given.  
+
+$$
+\begin{array}{c|ccc}
+\text{East-West} \backslash \text{North-South} & \text{Path 1} & \text{Path 2} & \text{Path 3} \\ \hline
+\text{Path 1} & 400 & 800 & 400 \\
+\text{Path 2} & 600 & 400 & 300 \\
+\text{Path 3} & 500 & 900 & 200 \\
+\end{array}
+$$
+
+Show that a saddle point game emerges in this area. Determine the corresponding pure strategies and find out at which elevation they will camp when choosing these strategies.  
+
+**(c)** Evaluate whether the game is fair based on the arithmetic mean of the elevations of all intersections.  
+
+**(d)** Evaluate whether the game is fair based on the median of the elevations of all intersections.  
+
+
+
+{{< details "Solution a)" "false" >}}
+
+Rudi is player 1 and Carla playa 2. For player 1 we optimize 
+
+$$
+\min \max_{e^Tx=1} y^TAx
+$$
+
+For player 2 we optimize 
+
+$$
+\max \min_{e^Tx =1} y^T A x
+$$
+
+With the payout matrix
+
+$$
+A =
+\begin{pmatrix}
+400 & 800 & 400 \\
+600 & 400 & 300 \\
+500 & 900 & 200
+\end{pmatrix}^T
+$$
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+We check whether its a saddle game or not.
+
+$$
+\max_i \min_j a_{ij}= \max\{400, 300, 200\} = 400
+$$
+$$
+\min_i \max_j a_{ij}= \min\{600, 900, 400\} = 400
+$$
+
+Because they values are the same, we have a saddlegame. With the following pure stretegies:
+
+$$
+x = (0, 1, 0), \ y = (0, 1, 0)
+$$
+
+Hence, their tent will be at the height of 400m.
+
+{{< /details >}}
+
+
+{{< details "Solution c)" "false" >}}
+
+The arithmetic mean is \(4500/9 > 400\), thus the game is not fair.
+
+{{< /details >}}
+
+
+{{< details "Solution d)" "false" >}}
+
+The median is 400, with that the game would be fair.
+
+{{< /details >}}
+
+
+
+### Problem 52
+
+Given the optimization problem
+
+$$
+(P) \quad \min x + y^2 \ \ \text{under} \ \ x^2 + \gamma x y + y^2 \leq 1
+$$
+
+The slater condition is fullfilled.
+
+**a)** Determine for all \(\gamma\), if the restriction \(g(x, y) = x^2 + \gamma x y + y^2\) is convex.
+
+**b)** Determine for the case \(\gamma = 0 \) the dual prolbme (D) for (P) and solve it.
+
+
+{{< details "Solution a)" "false" >}}
+
+We check the second derivative of \(g\)
+
+$$
+\nabla g(x,y) = (2x + \gamma y, \gamma x + 2y)
+$$
+
+$$
+\nabla^2 g(x,y) = 
+\begin{pmatrix}
+2 & \gamma \\
+\gamma & 2
+\end{pmatrix}
+$$
+
+We calculate the characteristic equation
+
+$$
+\begin{vmatrix}
+2 - \lambda & \gamma \\
+\gamma & 2 - \lambda
+\end{vmatrix} = 0
+$$
+
+Thus get 
+
+$$
+(2- \lambda)(2- \lambda) - \gamma^2 = 0 \iff
+\lambda^2 - 4 \lambda + 4 - \gamma^2 = 0
+$$
+
+We can use the quadratic(abc) formula to solve this 
+
+$$
+\lambda = \frac{4 \pm \sqrt{16 - 16+ 4 \gamma^2}}{2} \iff
+\lambda = 2 \pm |\gamma|
+$$
+
+Hence, the matrix is positiv definit when \(|\gamma| < 2\) and then convex.
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+First, we form the Lagrange function:
+
+$$
+L(x, y, u) = x + y^2 + u(x^2 + y^2 - 1).
+$$
+
+From this, we obtain:
+
+$$
+F(u) = \inf L(x, y, u) = \inf_x (x + ux^2) + \inf_y (y^2 + uy^2) - u.
+$$
+
+Taking the derivatives and setting them to zero:
+
+$$
+\nabla_x (x + ux^2) = 1 + 2ux = 0, \quad \nabla_y (y^2 + uy^2) = 2y + 2uy = 0.
+$$
+
+Solving for \(x\) and \(y\):
+
+$$
+2ux = -1 \implies x = -\frac{1}{2u}.
+$$
+
+$$
+2y + 2uy = 0 \iff y + uy = 0 \implies u = -1 \lor y = 0.
+$$
+
+Since \( u \geq 0 \) (from the constraint), \( u \neq -1 \), which implies \( y = 0 \).
+
+The minimum is then:
+
+$$
+F(u) = x + y^2 + u(x^2 + y^2 - 1) 
+= -\frac{1}{2u} + 0^2 + u \left(\frac{1}{4u^2} + 0 - 1\right) 
+= -\frac{1}{4u} - u 
+$$
+
+Now, solving \((D)\):
+
+$$
+\max F(u) = F(1/2) = -1.
+$$
+
+Since the Slater condition is satisfied, we conclude:
+
+$$
+-1 = \max(D) = \min(D).
+$$
+
+{{< /details >}}
+
+
+
+### Problem 53
+
+Given the optimization problem
+
+$$
+(P) \quad \min \frac{1}{2}(x - 5)^2 \ \ \text{under} \ \ x \geq 0, \ sin(x) \geq 0, \ xsin(x) = 0
+$$
+
+And the associated lagrange function 
+
+$$
+L(x, u_1, u_2, v) = \frac{1}{2} (x - 5)^2 - u_1 x - u_2 sin(x) + vx sin(x)
+$$
+
+**a)** Formulate the KKT-Conditions for (P).
+
+**b)** Determine for \(x^* = \pi\) all lagrane multiplicator \(u_1^*, u_2^*, v^*\), so that the vector \((\pi, u_1^*, u_2^*, v^*)^T\) is a KKT point of (P).
+
+**c)** Check if \(x^* = \pi\) fullfills (CQ1).
+
+**d)** Check if \(x^* = \pi\) fullfills (CQ2).
+
+
+
+{{< details "Solution a)" "false" >}}
+
+The KKT conditions are: 
+
+$$
+\begin{align}
+(1) \quad 0 &= \nabla_x L = x - 5 - u_1 - u_2 cos(x) + v sin(x) + v x cos(x) \\
+(2) \quad 0 &= - u_1 x \\
+(3) \quad 0 &= -u_2 sin(x) \\
+(4) \quad 0 &= xsin(x) \\
+(5) \quad 0 &\leq u_1, u_2 \\
+(6) \quad 0 &\leq x \\
+(7) \quad 0 &\leq sin(x)
+\end{align}
+$$
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+
+We have \(x^* = \pi\). Inserting this into (6) and (7), we see that the associated constraints are fulfilled.  
+
+Further, inserting \(x^* = \pi\) into (2), we obtain  
+
+\[
+0 = - u_1 \pi \implies u_1 = 0.
+\]  
+
+Inserting it into (3) gives  
+
+\[
+0 = - u_2 \sin(\pi) = 0.
+\]  
+
+Inserting it into (4) yields  
+
+\[
+0 = \pi \sin(\pi) = 0.
+\]  
+
+Finally, inserting \(x^* = \pi\) and \(u_1 = 0\) into (1), we get  
+
+\[
+0 = \pi - 5 - u_2 \cos(\pi) + v \sin(\pi) + v \pi \cos(\pi).
+\]  
+
+Since \(\cos(\pi) = -1\) and \(\sin(\pi) = 0\), this simplifies to  
+
+\[
+0 = \pi - 5 + u_2 - \pi v.
+\]  
+
+Solving for \(u_2\), we obtain  
+
+\[
+u_2 = - \pi + 5 + \pi v.
+\]  
+
+From (5), we get the condition  
+
+\[
+\frac{\pi - 5}{\pi} \leq v.
+\]  
+
+Thus, all points of the form  
+
+\[
+(\pi, 0, -\pi + 5 + \pi v, v^*)
+\]  
+
+are KKT points, where \(v^* \in \mathbb{R}\) and \(\frac{\pi - 5}{\pi} \leq v\).  
+
+{{< /details >}}
+
+
+{{< details "Solution c)" "false" >}}
+
+We now check if the condition (CQ1) is fulfilled. To do so, we first compute the derivative of \(h\):
+
+$$
+h'(x) = \sin(x) + x \cos(x) \quad \implies \quad h'(\pi) = - \pi
+$$
+
+The result is one-dimensional, so the rank condition is fulfilled.
+
+Next, we compute the derivative of \(g\):
+
+$$
+g_1'(x) = -1 \quad \implies \quad g_1'(\pi) = -1
+$$
+
+$$
+g_2'(x) = -\cos(x) \quad \implies \quad g_2'(\pi) = 1
+$$
+
+We now check the second part of the CQ1 condition. For this to be valid, the following inequalities must hold:
+
+$$
+g_1(\pi) + g_1'(\pi)z_1 < 0 \quad \text{and} \quad h'(\pi)z_1 = 0
+$$
+
+and
+
+$$
+g_2(\pi) + g_2'(\pi)z_2 < 0 \quad \text{and} \quad h'(\pi)z_2 = 0
+$$
+
+These are satisfied for \(z_1 = 0\), but not for \(z_2\). Therefore, condition (CQ1) is not fulfilled.
+
+{{< /details >}}
+
+
+{{< details "Solution d)" "false" >}}
+
+CQ1 is weaker than CQ2 and if the weaker version is not fullfilled than CQ2 can't be fullfilled either.
 
 {{< /details >}}
 
