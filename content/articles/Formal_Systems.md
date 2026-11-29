@@ -458,3 +458,660 @@ Combining both clauses yields the CNF:
 This is the CNF of \\(\varphi \land \psi\\).
 
 {{< /details >}}
+
+
+
+### Exercise 4
+
+A game piece initially stands at position \\(0\\) on a number line with integer positions \\(0,\ldots,10\\). On each turn, it may either move 2 positions to the right or 4 positions to the left. Moves that take it outside the range \\(0,\ldots,10\\) are not allowed. Can the piece ever reach position \\(5\\)?
+
+We model a position using the propositional signature
+
+\\[ \Sigma = \\{P_0,\ldots,P\_{10}\\}, \\]
+
+where \\(P_i\\) means that the piece is at position \\(i\\). Thus, in a valid state, exactly one of these atoms is true. For the pre-state and post-state, we use two disjoint copies of \\(\Sigma\\) and \\(\Sigma' = \\{P'\_0,\ldots,P'\_{10}\\}\\).
+
+**(a)** Give a propositional logic formula \\(\mathit{Init} \in \mathrm{For}\_\Sigma\\) for the initial state and a propositional logic formula \\(\mathit{Tr} \in \mathrm{For}\_{\Sigma \cup \Sigma'}\\) for the transition relation of the game. The models of \\(\mathit{Tr}\\) should correspond exactly to the permitted transitions between valid states. You may use indexed conjunctions and disjunctions.
+
+**(b)** Use four disjoint copies \\(\Sigma^{(0)}, \Sigma^{(1)}, \Sigma^{(2)}, \Sigma^{(3)}\\) of \\(\Sigma\\), where \\(\Sigma^{(k)}\\) describes the state after \\(k\\) moves.
+
+Give a formula schematically, using \\(\mathit{Init}\\) and \\(\mathit{Tr}\\), that is satisfiable if and only if the piece is at position \\(5\\) after three moves.
+
+**(c)** Decompose the formula from (b) into \\(A \land B\\), where \\(A\\) describes the initial state and the first two moves, and \\(B\\) describes the third move and the target condition.
+
+Justify why \\(A \land B\\) is unsatisfiable and determine the universal interpolant \\(U\\) of \\(A\\) over the shared signature \\(\Sigma^{(2)}\\).
+
+Which positions does \\(U\\) describe? What conclusion about the reachability of position \\(5\\) after three moves follows from this?
+
+**(d)** Give a strictly weaker interpolant \\(C\\) over \\(\Sigma^{(2)}\\) that suffices for the same conclusion, i.e., \\(U \models C\\), but \\(C \not\models U\\).
+
+Choose \\(C\\) such that, after renaming the variables back to \\(\Sigma\\), it is also an inductive invariant of the game: it holds initially and is preserved by every permitted move.
+
+Use this to justify whether the piece can reach position \\(5\\) after an arbitrary number of moves.
+
+
+
+
+{{< details "Solution a)" "false" >}}
+
+
+**1. Initial state**
+
+Initially, the piece is at position \\(0\\). Therefore, \\(P_0\\) is true and every other atom is false:
+
+\\[ \boxed{ \mathit{Init} := P_0 \land \bigwedge\_{i=1}^{10}\neg P_i } \\]
+
+**2. Transition relation**
+
+Encode the fact that exactly one position is occupied in the pre-state and post-state.
+
+\\[ \mathit{Valid}(\Sigma) := \left(\bigvee\_{i=0}^{10}P_i\right) \land \bigwedge\_{0\leq i\<j\leq10}(\neg P_i\lor\neg P_j) \\]
+
+Similarly, for the post-state:
+
+\\[ \mathit{Valid}(\Sigma') := \left(\bigvee\_{i=0}^{10}P'\_i\right) \land \bigwedge\_{0\leq i\<j\leq10}(\neg P'\_i\lor\neg P'\_j) \\]
+
+Next, we encode the permitted moves. From position \\(i\\), the piece can move to \\(i+2\\) if \\(i+2\leq10\\), or to \\(i-4\\) if \\(i-4\geq0\\).
+
+Thus:
+
+\\[ \boxed{ \begin{aligned} \mathit{Tr}:={}&\mathit{Valid}(\Sigma) \land\mathit{Valid}(\Sigma')\\\ &\land\bigvee\_{i=0}^{10} \left( P_i\land \left( \begin{array}{ll} P'\_{i+2} & \text{if }i+2\leq10\\\ \lor P'\_{i-4} & \text{if }i-4\geq0 \end{array} \right) \right) \end{aligned} } \\]
+
+More formally:
+
+\\[ \boxed{ \begin{aligned} \mathit{Tr}:={}&\mathit{Valid}(\Sigma) \land\mathit{Valid}(\Sigma')\\\ &\land\bigvee\_{i=0}^{10} \left( P_i\land \left( \bigvee\_{\substack{j\in\\{i+2,i-4\\}\\\0\leq j\leq10}} P'\_j \right) \right) \end{aligned} } \\]
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+We have four states:
+
+- \\(\Sigma^{(0)}\\): Initial state (after 0 moves).
+- \\(\Sigma^{(1)}\\): State after the first move.
+- \\(\Sigma^{(2)}\\): State after the second move.
+- \\(\Sigma^{(3)}\\): State after the third move.
+
+Hence
+
+\\[ \boxed{ \begin{aligned} \varphi := {}& \mathit{Init}(\Sigma^{(0)})\\\ &\land \mathit{Tr}(\Sigma^{(0)},\Sigma^{(1)})\\\ &\land \mathit{Tr}(\Sigma^{(1)},\Sigma^{(2)})\\\ &\land \mathit{Tr}(\Sigma^{(2)},\Sigma^{(3)})\\\ &\land P_5^{(3)} \end{aligned} } \\]
+
+Here, \\(P_5^{(3)}\\) expresses that the piece is at position \\(5\\) after three moves.
+
+{{< /details >}}
+
+
+{{< details "Solution c)" "false" >}}
+
+**Decomposition and universal interpolation**
+
+We decompose the formula from (b) into \\(A \land B\\), where \\(A\\) describes the initial state and the first two transitions, while \\(B\\) describes the third transition and the target condition:
+
+\\[ \begin{aligned} A := {}& \mathit{Init}(\Sigma^{(0)}) \land \mathit{Tr}(\Sigma^{(0)},\Sigma^{(1)})\\\ &\land \mathit{Tr}(\Sigma^{(1)},\Sigma^{(2)}) \end{aligned} \\]
+
+\\[ B := \mathit{Tr}(\Sigma^{(2)},\Sigma^{(3)}) \land P_5^{(3)} \\]
+
+The shared signature of \\(A\\) and \\(B\\) is \\(\Sigma^{(2)}\\).
+
+**Unsatisfiability of&#x20;**\\(A \land B\\)**.**
+
+Starting at position \\(0\\), the possible positions after each move are:
+
+\\[ \begin{aligned} S_0 &= \\{0\\},\\\ S_1 &= \\{2\\},\\\ S_2 &= \\{0,4\\},\\\ S_3 &= \\{2,6\\}. \end{aligned} \\]
+
+Since position \\(5\\) is not among the possible positions after three moves, the formula \\(A \land B\\) is unsatisfiable.
+
+**Universal interpolant.**
+
+The universal interpolant \\(U\\) of \\(A\\) over the shared signature \\(\Sigma^{(2)}\\) describes exactly the states that are reachable after the first two moves. Since the possible positions are \\(0\\) and \\(4\\), we obtain:
+
+\\[ \boxed{U := P_0^{(2)} \lor P_4^{(2)}} \\]
+
+By construction, \\(A \models U\\), and \\(U\\) is the strongest consequence of \\(A\\) expressible over the shared signature.
+
+Furthermore, neither position described by \\(U\\) allows a transition to position \\(5\\): from position \\(0\\), the only permitted move is to position \\(2\\), while from position \\(4\\), the possible moves lead to positions \\(0\\) and \\(6\\). Hence,
+
+\\[ U \land B \models \bot. \\]
+
+Thus, the piece cannot reach position \\(5\\) after exactly three moves.
+
+
+{{< /details >}}
+
+
+{{< details "Solution d)" "false" >}}
+
+We construct a strictly weaker interpolant \\(C\\) over the shared signature \\(\Sigma^{(2)}\\) such that
+
+\\[ U \models C \qquad\text{and}\qquad C \not\models U. \\]
+
+Furthermore, after renaming the variables back to \\(\Sigma\\), \\(C\\) should be an inductive invariant of the game.
+
+Since the universal interpolant is
+
+\\[ U := P_0^{(2)} \lor P_4^{(2)}, \\]
+
+we choose \\(C\\) to express that the piece occupies an even position:
+
+\\[ \boxed{ C := \bigvee\_{\substack{0\leq i\leq 10\\\ i\text{ even}}} P_i^{(2)} } \\]
+
+Expanding the disjunction gives
+
+\\[ C := P_0^{(2)}\lor P_2^{(2)}\lor P_4^{(2)} \lor P_6^{(2)}\lor P_8^{(2)}\lor P\_{10}^{(2)}. \\]
+
+Since both positions described by \\(U\\) are even, we have \\(U\models C\\). However, \\(C\not\models U\\), since, for example, a state in which \\(P_2^{(2)}\\) is true satisfies \\(C\\) but not \\(U\\). Thus, \\(C\\) is strictly weaker than \\(U\\).
+
+An inductive invariant must satisfy two conditions:
+
+1. It holds in the initial state.
+2. It is preserved by every permitted transition.
+
+First, the initial state satisfies \\(C\\), since the piece starts at position \\(0\\), which is even:
+
+\\[ \mathit{Init}\models C. \\]
+
+Second, we show that \\(C\\) is preserved by every transition. Every permitted move changes the position either by \\(+2\\) or by \\(-4\\). Both operations preserve parity. Therefore, an even position always leads to another even position:
+
+\\[ \mathit{Tr}(\Sigma,\Sigma') \land C(\Sigma) \models C(\Sigma'). \\]
+
+Hence, \\(C\\) is an inductive invariant of the game.
+
+Since the piece starts at an even position and every permitted move preserves parity, it can only ever occupy even positions. Position \\(5\\) is odd and therefore cannot be reached, regardless of the number of moves.
+
+Thus,
+
+\\[ \boxed{ \forall n\geq 0:\quad \neg P_5^{(n)} } \\]
+
+The piece can never reach position \\(5\\), even after an arbitrary number of moves.
+
+{{< /details >}}
+
+
+
+### Exercise 5
+
+Determine whether the following Horn formulas are satisfiable. Use the marking algorithm introduced in the lecture. If a formula is satisfiable, give a model.
+
+For part (d), first rewrite the formula in implication notation.
+
+**(a)**
+
+\\[ \begin{aligned} \varphi_a := {}& (P_1 \land P_2 \rightarrow P_3)\\\ &\land (P_1 \land P_3 \rightarrow P_4)\\\ &\land P_1\\\ &\land (P_2 \rightarrow P_4)\\\ &\land P_3 \end{aligned} \\]
+
+**(b)**
+
+\\[ \begin{aligned} \varphi_b := {}& P_5\\\ &\land (P_2 \land P_4 \rightarrow \bot)\\\ &\land (P_5 \rightarrow P_1)\\\ &\land (P_2 \land P_5 \rightarrow P_4)\\\ &\land (P_1 \rightarrow P_2) \end{aligned} \\]
+
+**(c)**
+
+\\[ \begin{aligned} \varphi_c := {}& (P_3 \rightarrow \bot)\\\ &\land (P_1 \rightarrow P_4)\\\ &\land (P_2 \land P_4 \rightarrow P_3)\\\ &\land (P_4 \rightarrow P_5) \end{aligned} \\]
+
+**(d)**
+
+\\[ \begin{aligned} \varphi_d := {}& A\\\ &\land (\neg A \lor B)\\\ &\land (\neg B \lor \neg C \lor D)\\\ &\land \neg E\\\ &\land (\neg A \lor \neg C)\\\ &\land D \end{aligned} \\]
+
+
+
+{{< details "Solution a)" "false" >}}
+
+
+We start by marking all propositions that occur as facts, meaning propositions that must be true:
+
+\\[ \boxed{P_1,\ P_3} \\]
+
+Now repeatedly apply the implication rules whose antecedents are all marked.
+
+1. \\(P_1 \land P_2 \rightarrow P_3\\): Cannot apply because \\(P_2\\) is not marked.
+2. \\(P_1 \land P_3 \rightarrow P_4\\): Both antecedents are marked, so mark \\(P_4\\).
+3. \\(P_2 \rightarrow P_4\\): Cannot apply because \\(P_2\\) is not marked.
+
+**Result:** The formula is satisfiable.
+
+\\[ \boxed{ P_1 = \text{true},\quad P_2 = \text{false},\quad P_3 = \text{true},\quad P_4 = \text{true} } \\]
+
+Thus, one satisfying model is:
+
+\\[ \boxed{M = \\{P_1,P_3,P_4\\}} \\]
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+
+Mark all propositions occurring as facts:
+
+\\[ P_5 \\]
+
+Apply the implications:
+
+1. \\(P_5 \rightarrow P_1\\): Mark \\(P_1\\).
+2. \\(P_1 \rightarrow P_2\\): Mark \\(P_2\\).
+3. \\(P_2 \land P_5 \rightarrow P_4\\): Both antecedents are marked, so mark \\(P_4\\).
+
+Check for a contradiction:
+
+\\[ P_2 \land P_4 \rightarrow \bot \\]
+
+Both \\(P_2\\) and \\(P_4\\) are marked. Therefore, this implication produces a contradiction.
+
+**Unsatisfiable**
+
+{{< /details >}}
+
+
+{{< details "Solution c)" "false" >}}
+
+We have
+
+\\[ \begin{aligned} P_3 &\rightarrow \bot\\\ P_1 &\rightarrow P_4\\\ P_2 \land P_4 &\rightarrow P_3\\\ P_4 &\rightarrow P_5 \end{aligned} \\]
+
+Initialize the marking algorithm:
+
+There are no facts: nothing gets marked.
+
+Check for contradiction:
+
+The rule
+
+\\[ P_3 \rightarrow \bot \\]
+
+does not produce a contradiction because \\(P_3\\) is not marked.
+
+Construct a model:
+
+All propositions are unmarked, so assign all of them `false`:
+
+\\[ \boxed{M = \emptyset} \\]
+
+This satisfies every implication.
+
+{{< /details >}}
+
+
+{{< details "Solution d)" "false" >}}
+
+**Rewrite the formula in implication notation:**
+
+Original formula:
+
+\\[ \begin{aligned} \varphi_d := {}& A\\\ &\land (\neg A \lor B)\\\ &\land (\neg B \lor \neg C \lor D)\\\ &\land \neg E\\\ &\land (\neg A \lor \neg C)\\\ &\land D \end{aligned} \\]
+
+Implication notation:
+
+\\[ \boxed{ \begin{aligned} \varphi_d := {}& A\\\ &\land (A \rightarrow B)\\\ &\land (B \land C \rightarrow D)\\\ &\land \neg E\\\ &\land (A \land C \rightarrow \bot)\\\ &\land D \end{aligned} } \\]
+
+
+**Initialize the marking algorithm:**
+
+Mark all propositions that occur as facts:
+
+\\[ \boxed{A,\ D,\ \neg E} \\]
+
+**Apply the implications:**
+
+- \\(A \rightarrow B\\): Since \\(A\\) is marked, mark \\(B\\).
+- \\(B \land C \rightarrow D\\): Cannot apply because \\(C\\) is not marked.
+- \\(A \land C \rightarrow \bot\\): Cannot apply because \\(C\\) is not marked.
+
+No further propositions can be marked.
+
+**Check for contradiction**
+
+No implication with conclusion \\(\bot\\) has all its antecedents marked. Therefore, no contradiction occurs.
+
+**Construct a model**
+
+Assign `true` to all marked propositions and `false` to all unmarked propositions:
+
+\\[ \boxed{ \begin{aligned} A &= \text{true}\\\ B &= \text{true}\\\ C &= \text{false}\\\ D &= \text{true}\\\ E &= \text{false} \end{aligned} } \\]
+
+Equivalently, the model is:
+
+\\[ \boxed{M = \\{A,B,D\\}} \\]
+
+Therefore:
+
+\\[ \boxed{\varphi_d \text{ is satisfiable.}} \\]
+
+{{< /details >}}
+
+
+
+### Exercise 6
+
+The (propositional logic) clause set \\(S\\) consists of the following clauses:
+
+\\[ \begin{aligned} (1)\quad &\\{P,Q,T\\}\\\ (2)\quad &\\{\neg P\\}\\\ (3)\quad &\\{\neg Q,R\\}\\\ (4)\quad &\\{\neg R,S\\}\\\ (5)\quad &\\{\neg R,\neg S,T\\}\\\ (6)\quad &\\{\neg R,P,\neg T\\}\\\ (7)\quad &\\{R,\neg T\\} \end{aligned} \\]
+
+**Show using the Davis–Putnam procedure that&#x20;**\\(S\\)**&#x20;is unsatisfiable.**
+
+
+{{< details "Solution" "false" >}}
+
+
+We are given the following propositional clause set:
+
+\\[ S= \left\\{ \begin{array}{ll} (1)&\\{P,Q,T\\}\\\ (2)&\\{\neg P\\}\\\ (3)&\\{\neg Q,R\\}\\\ (4)&\\{\neg R,S\\}\\\ (5)&\\{\neg R,\neg S,T\\}\\\ (6)&\\{\neg R,P,\neg T\\}\\\ (7)&\\{R,\neg T\\} \end{array} \right\\} \\]
+
+We show that \\(S\\) is unsatisfiable using the DPLL procedure.
+
+**1. First unit propagation**
+
+Initially, we have the unit clause:
+
+\\[ \\{\neg P\\} \\]
+
+Therefore, we set \\(P=\text{false}\\) and calculate:
+
+\\[ S_1=\operatorname{red}\_{\\{\neg P\\}}(S) \\]
+
+We apply the following rules:
+
+- Remove every clause containing \\(\neg P\\).
+- Remove \\(P\\) from every remaining clause containing \\(P\\).
+
+In particular, clause (6) becomes:
+
+\\[ \\{\neg R,P,\neg T\\} \quad\longrightarrow\quad \\{\neg R,\neg T\\} \\]
+
+The resulting clause set is:
+
+\\[ S_1= \left\\{ \begin{array}{ll} (1)&\\{Q,T\\}\\\ (3)&\\{\neg Q,R\\}\\\ (4)&\\{\neg R,S\\}\\\ (5)&\\{\neg R,\neg S,T\\}\\\ (6)&\\{\neg R,\neg T\\}\\\ (7)&\\{R,\neg T\\} \end{array} \right\\} \\]
+
+**2. Branch on&#x20;**\\(Q\\)
+
+The resulting clause set contains no unit clauses.
+
+Therefore, we choose an arbitrary atom, in this case \\(Q\\), and branch into two cases:
+
+\\[ S\_{1,0}=S_1\cup\\{\\{\neg Q\\}\\} \\]
+
+\\[ S\_{1,1}=S_1\cup\\{\\{Q\\}\\} \\]
+
+We need to investigate both branches.
+
+**3. First branch:&#x20;**\\(Q=\text{false}\\)
+
+We start with:
+
+\\[ S\_{1,0}= \left\\{ \begin{array}{ll} (1)&\\{Q,T\\}\\\ (3)&\\{\neg Q,R\\}\\\ (4)&\\{\neg R,S\\}\\\ (5)&\\{\neg R,\neg S,T\\}\\\ (6)&\\{\neg R,\neg T\\}\\\ (7)&\\{R,\neg T\\}\\\ (8)&\\{\neg Q\\} \end{array} \right\\} \\]
+
+We have the unit clause \\(\\{\neg Q\\}\\).
+
+Applying unit propagation:
+
+- Remove clause (3), because it contains \\(\neg Q\\).
+- Remove \\(Q\\) from clause (1).
+
+We obtain:
+
+\\[ S_2= \left\\{ \begin{array}{ll} (1)&\\{T\\}\\\ (4)&\\{\neg R,S\\}\\\ (5)&\\{\neg R,\neg S,T\\}\\\ (6)&\\{\neg R,\neg T\\}\\\ (7)&\\{R,\neg T\\} \end{array} \right\\} \\]
+
+Now we have another unit clause:
+
+\\[ \\{T\\} \\]
+
+We set \\(T=\text{true}\\) and propagate:
+
+- Remove clauses (1) and (5), since both contain \\(T\\).
+- Remove \\(\neg T\\) from clauses (6) and (7).
+
+The resulting clause set is:
+
+\\[ S_3= \left\\{ \begin{array}{ll} (4)&\\{\neg R,S\\}\\\ (6)&\\{\neg R\\}\\\ (7)&\\{R\\} \end{array} \right\\} \\]
+
+We now have the unit clause \\(\\{\neg R\\}\\).
+
+Propagating \\(\neg R\\):
+
+- Remove clauses (4) and (6), because they contain \\(\neg R\\).
+- Remove \\(R\\) from clause (7).
+
+This produces:
+
+\\[ S_4=\\{\square\\} \\]
+
+First branch: unsatisfiable
+
+Since we obtained the empty clause, the branch \\(Q=\text{false}\\) is unsatisfiable.
+
+**4. Second branch:&#x20;**\\(Q=\text{true}\\)
+
+We start with:
+
+\\[ S\_{1,1}= \left\\{ \begin{array}{ll} (1)&\\{Q,T\\}\\\ (3)&\\{\neg Q,R\\}\\\ (4)&\\{\neg R,S\\}\\\ (5)&\\{\neg R,\neg S,T\\}\\\ (6)&\\{\neg R,\neg T\\}\\\ (7)&\\{R,\neg T\\}\\\ (8)&\\{Q\\} \end{array} \right\\} \\]
+
+We have the unit clause \\(\\{Q\\}\\).
+
+Applying unit propagation:
+
+- Remove clause (1), because it contains \\(Q\\).
+- Remove \\(\neg Q\\) from clause (3).
+
+We obtain:
+
+\\[ S_2'= \left\\{ \begin{array}{ll} (3)&\\{R\\}\\\ (4)&\\{\neg R,S\\}\\\ (5)&\\{\neg R,\neg S,T\\}\\\ (6)&\\{\neg R,\neg T\\}\\\ (7)&\\{R,\neg T\\} \end{array} \right\\} \\]
+
+Now we have the unit clause \\(\\{R\\}\\).
+
+Propagating \\(R\\):
+
+- Remove clauses (3) and (7), because they contain \\(R\\).
+- Remove \\(\neg R\\) from clauses (4), (5), and (6).
+
+We obtain:
+
+\\[ S_3'= \left\\{ \begin{array}{ll} (4)&\\{S\\}\\\ (5)&\\{\neg S,T\\}\\\ (6)&\\{\neg T\\} \end{array} \right\\} \\]
+
+We now have the unit clause \\(\\{S\\}\\).
+
+Propagating \\(S\\):
+
+- Remove clause (4), because it contains \\(S\\).
+- Remove \\(\neg S\\) from clause (5).
+
+The resulting clause set is:
+
+\\[ S_4'= \left\\{ \begin{array}{ll} (5)&\\{T\\}\\\ (6)&\\{\neg T\\} \end{array} \right\\} \\]
+
+We now have two contradictory unit clauses:
+
+\\[ \\{T\\},\qquad \\{\neg T\\} \\]
+
+Propagating either one produces the empty clause:
+
+\\[ S_5'=\\{\square\\} \\]
+
+Second branch: unsatisfiable
+
+Therefore, the branch \\(Q=\text{true}\\) is also unsatisfiable.
+
+**5. Conclusion**
+
+According to the DPLL algorithm, when there are no unit clauses, we branch on an arbitrary atom and investigate both possible assignments.
+
+We have shown:
+
+\\[ \begin{aligned} DPLL(S\_{1,0}) &= \text{false}\\\ DPLL(S\_{1,1}) &= \text{false} \end{aligned} \\]
+
+Therefore:
+
+\\[ \begin{aligned} DPLL(S) &=DPLL(S\_{1,0})\lor DPLL(S\_{1,1})\\\ &=\text{false}\lor\text{false}\\\ &=\text{false} \end{aligned} \\]
+
+Hence, both branches lead to a contradiction, and we conclude:
+
+\\[ \boxed{S\text{ is unsatisfiable.}} \\]
+
+{{< /details >}}
+
+
+### Exercise 7
+
+(a) Find the most general unifier of F = f(x, z, z) and G = f(g(a,y), h(v), h(v)).
+
+(b) Why can we not find a general unifier for  F = g(x,y)  and G = g(f(y), f(x))
+
+
+{{< details "Solution a)" "false" >}}
+
+F = f(g(a,y),z,z)
+G = f(g(a,y), h(v), h(v))
+
+F = f(g(a,y),h(v),h(v))
+G = f(g(a,y), h(v), h(v))
+
+F = f(g(a,y),h(y),h(y))
+G = f(g(a,y), h(y), h(y))
+
+\phi_1 = id 
+\phi_2 = {x/g(a,y)} \dot id 
+\phi_3 = {z/h(v)} \dot {x/g(a,y)} \dot id = {z/h(v), x/g(a,y)}
+\mu = \phi_4 = {v/y} \dot {z/h(v), x/g(a,y)} = {v/y, z/h(v), x/g(a,y)}
+
+{{< /details >}}
+
+{{< details "Solution b)" "false" >}}
+
+F = g(x,y) 
+G = g(f(y), f(x))
+
+F = g(f(y), y) 
+G = g(f(y), f(f(y)))
+
+\phi_1 = id 
+\phi_2 = {x/f(y)} \dot id
+
+{{< /details >}}
+
+
+
+### Exercise 8
+
+We consider the propositional Hilbert calculus introduced in the lecture.
+
+Show, by giving an explicit derivation using Ax1, Ax3, and Modus Ponens, that:
+
+\\[ \\{A,\neg A\\}\vdash\_{H_0} B. \\]
+
+Briefly explain the meaning of this statement.
+
+
+{{< details "Solution" "false" >}}
+We want to show:
+
+\\[ \\{A,\neg A\\}\vdash\_{H_0} B \\]
+
+We instantiate Ax1 and Ax3 as follows:
+
+| Line | Formula                                                    | Justification                             |
+| ---- | ---------------------------------------------------------- | ----------------------------------------- |
+| 1    | \\(A\\)                                                    | Assumption                                |
+| 2    | \\(\neg A\\)                                               | Assumption                                |
+| 3    | \\(\neg A\rightarrow(\neg B\rightarrow\neg A)\\)           | Ax1, \\(\alpha:=\neg A,\ \beta:=\neg B\\) |
+| 4    | \\(\neg B\rightarrow\neg A\\)                              | MP, (2), (3)                              |
+| 5    | \\((\neg B\rightarrow\neg A)\rightarrow(A\rightarrow B)\\) | Ax3, \\(\alpha:=B,\ \beta:=A\\)           |
+| 6    | \\(A\rightarrow B\\)                                       | MP, (4), (5)                              |
+| 7    | \\(B\\)                                                    | MP, (1), (6)                              |
+
+Therefore:
+
+\\[ \boxed{\\{A,\neg A\\}\vdash\_{H_0}B} \\]
+
+**Meaning of the statement**
+The statement means that **from a contradiction, any formula whatsoever can be derived**. 
+
+{{< /details >}}
+
+
+
+### Exercise 9
+
+For each of the following pairs of propositional formulas \\(A\\) and \\(B\\), determine an interpolant \\(C\\) using the construction method of Craig's Interpolation Lemma.
+
+**(a)**
+
+\\[ A = P_1 \land P_2 \\]
+
+\\[ B = P_1 \lor P_3 \\]
+
+**(b)**
+
+\\[ A = P_1 \land P_2 \land P_3 \\]
+
+\\[ B = P_1 \lor P_4 \\]
+
+
+{{< details "Solution a)" "false" >}}
+
+**Step 1: Identify the atoms to eliminate**
+
+The atom \\(P_2\\) occurs in \\(A\\), but not in \\(B\\).
+
+**Step 2: Consider all possible truth assignments**
+
+\\[ A[1] = P_1 \land 1 \equiv P_1 \\]
+
+\\[ A[0] = P_1 \land 0 \equiv 0 \\]
+
+**Step 3: Construct the interpolant**
+
+Disjoin all resulting formulas:
+
+\\[ \begin{aligned} C &\equiv A[1] \lor A[0]\\\ &\equiv P_1 \lor 0\\\ &\equiv P_1 \end{aligned} \\]
+
+Thus, an interpolant is:
+
+\\[ \boxed{C=P_1} \\]
+
+{{< /details >}}
+
+
+{{< details "Solution a)" "false" >}}
+
+**Step 1: Identify the atoms to eliminate**
+
+The atoms \\(P_2\\) and \\(P_3\\) occur in \\(A\\), but not in \\(B\\).
+
+**Step 2: Consider all possible truth assignments**
+
+Since we eliminate two atoms, there are \\(2^2=4\\) possible assignments.
+
+\\[ A[1,1] = P_1 \land 1 \land 1 \equiv P_1 \\]
+
+\\[ A[1,0] = P_1 \land 1 \land 0 \equiv 0 \\]
+
+\\[ A[0,1] = P_1 \land 0 \land 1 \equiv 0 \\]
+
+\\[ A[0,0] = P_1 \land 0 \land 0 \equiv 0 \\]
+
+**Step 3: Construct the interpolant**
+
+Disjoin all resulting formulas:
+
+\\[ \begin{aligned} C \equiv{}& A[1,1] \lor A[1,0]\\\ &\lor A[0,1] \lor A[0,0]\\\ \equiv{}& P_1 \lor 0 \lor 0 \lor 0\\\ \equiv{}& P_1 \end{aligned} \\]
+
+Thus, an interpolant is:
+
+\\[ \boxed{C=P_1} \\]
+
+{{< /details >}}
+
+
+### Exercise 10 
+
+Given the following shanon graph reduce it
+
+
+{{< img src="/attachments/formsys/task_10_1.png" width="70%" >}}
+
+{{< details "Solution" "false" >}}
+
+{{< img src="/attachments/formsys/task_10_2.png" width="70%" >}}
+{{< img src="/attachments/formsys/task_10_3.png" width="70%" >}}
+{{< img src="/attachments/formsys/task_10_4.png" width="70%" >}}
+{{< img src="/attachments/formsys/task_10_5.png" width="70%" >}}
+
+{{< /details >}}
+
