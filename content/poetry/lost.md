@@ -534,7 +534,7 @@ I am pancake pressed on the grass,
 The buzzing bees bring the sugar,
 A single crow a piece of butter,
 And from the trees in the sky, schwanken from left to right,
-I see flows the syrup, a sound delight.
+I see flows the syrup.
 
 ~ The grandparents garden
 

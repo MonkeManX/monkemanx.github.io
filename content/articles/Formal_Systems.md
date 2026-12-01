@@ -12,11 +12,11 @@ The following is a sheet of formal system excersises and their solutions. It is 
 
 This section contains only problems without official solutions, solution where checked using AI.
 
-### Exercise 1
+### Exercise 1 (Propositional Logic)
 
 We consider equivalence chains of the form
 
-$$\
+\(\)\
 \varphi_n := P_1 \leftrightarrow P_2 \leftrightarrow \cdots \leftrightarrow P_n.\
 $$
 
@@ -37,13 +37,13 @@ Show that the Boolean function \\(f\_{\varphi_n}\\) induced by \\(\varphi_n\\) s
 \\[ f\_{\varphi_n} = g_n. \\]
 
 
-{{< details "Important Definition" "true" >}}a
+{{< details "Important Definition" "true" >}}
 
-- **Atom:** An atomic formula that cannot be split further i.e. a propositional variable. *Examples: $P$, $Q$, $R$ (or $M(x,y)$ in predicate logic)*
-- **Literal:** An atom or the negation of an atom, so exactly two forms exist per atom. *Examples: $P$, $\neg P$, $Q$, $\neg Q$*
-- **Klausel (clause):** A disjunction (OR) of literals, true as soon as at least one literal is true. *Examples: $P \vee \neg Q \vee R$, $\neg P \vee Q$, $P$ alone, empty clause $\square$ (always false)*
-- **KNF (conjunctive normal form):** A conjunction (AND) of clauses, built entirely with $\vee$ inside brackets and $\wedge$ outside.  *Examples: $(P \vee \neg Q) \wedge (\neg P \vee R)$, $(P \vee Q) \wedge (\neg P \wedge \neg Q)$, $(P \vee \neg P) \wedge Q$*
-- **DNF (disjunctive normal form):** The mirror image of KNF, a disjunction (OR) of conjunctions (AND) of literals, called terms.  *Examples: $(P \wedge \neg Q) \vee (\neg P \wedge R)$, $(P \wedge Q) \vee \neg R$, $(P \wedge \neg P) \vee Q$*
+- **Atom:** An atomic formula that cannot be split further i.e. a propositional variable. *Examples: \(P\), \(Q\), \(R\) (or \(M(x,y)\) in predicate logic)*
+- **Literal:** An atom or the negation of an atom, so exactly two forms exist per atom. *Examples: \(P\), \(\neg P\), \(Q\), \(\neg Q\)*
+- **Klausel (clause):** A disjunction (OR) of literals, true as soon as at least one literal is true. *Examples: \(P \vee \neg Q \vee R\), \(\neg P \vee Q\), \(P\) alone, empty clause \(\square\) (always false)*
+- **KNF (conjunctive normal form):** A conjunction (AND) of clauses, built entirely with \(\vee\) inside brackets and \(\wedge\) outside.  *Examples: \((P \vee \neg Q) \wedge (\neg P \vee R)\), \((P \vee Q) \wedge (\neg P \wedge \neg Q)\), \((P \vee \neg P) \wedge Q\)*
+- **DNF (disjunctive normal form):** The mirror image of KNF, a disjunction (OR) of conjunctions (AND) of literals, called terms.  *Examples: \((P \wedge \neg Q) \vee (\neg P \wedge R)\), \((P \wedge Q) \vee \neg R\), \((P \wedge \neg P) \vee Q\)*
 
 {{< /details >}}
 
@@ -264,7 +264,7 @@ Thus, the statement holds for all \\(n\in\mathbb{N}\\) by mathematical induction
 {{< /details >}}
 
 
-### Exercise 2
+### Exercise 2 (Shannon-Graph)
 
 Give the reduced Shannon graph (OBDD) that is equivalent to the Shannon formula
 
@@ -326,7 +326,7 @@ The remaining functions are:
 {{< /details >}}
 
 
-### Exercise 3
+### Exercise 3 (Shannon-Graph)
 
 Give the reduced Shannon graphs (OBDDs) for the following two propositional logic (AL) formulas, respecting the variable ordering \(A < B < C\):
 
@@ -461,7 +461,7 @@ This is the CNF of \\(\varphi \land \psi\\).
 
 
 
-### Exercise 4
+### Exercise 4 (Propositional Logic)
 
 A game piece initially stands at position \\(0\\) on a number line with integer positions \\(0,\ldots,10\\). On each turn, it may either move 2 positions to the right or 4 positions to the left. Moves that take it outside the range \\(0,\ldots,10\\) are not allowed. Can the piece ever reach position \\(5\\)?
 
@@ -629,7 +629,7 @@ The piece can never reach position \\(5\\), even after an arbitrary number of mo
 
 
 
-### Exercise 5
+### Exercise 5 (Marking Algorithm)
 
 Determine whether the following Horn formulas are satisfiable. Use the marking algorithm introduced in the lecture. If a formula is satisfiable, give a model.
 
@@ -779,13 +779,13 @@ Therefore:
 
 
 
-### Exercise 6
+### Exercise 6 (Propositional Logic)
 
 The (propositional logic) clause set \\(S\\) consists of the following clauses:
 
 \\[ \begin{aligned} (1)\quad &\\{P,Q,T\\}\\\ (2)\quad &\\{\neg P\\}\\\ (3)\quad &\\{\neg Q,R\\}\\\ (4)\quad &\\{\neg R,S\\}\\\ (5)\quad &\\{\neg R,\neg S,T\\}\\\ (6)\quad &\\{\neg R,P,\neg T\\}\\\ (7)\quad &\\{R,\neg T\\} \end{aligned} \\]
 
-**Show using the Davis–Putnam procedure that&#x20;**\\(S\\)**&#x20;is unsatisfiable.**
+Show using the Davis–Putnam procedure that&#x20;**\\(S\\)**&#x20;is unsatisfiable.
 
 
 {{< details "Solution" "false" >}}
@@ -947,47 +947,79 @@ Hence, both branches lead to a contradiction, and we conclude:
 {{< /details >}}
 
 
-### Exercise 7
+### Exercise 7 (Unifier)
 
-(a) Find the most general unifier of F = f(x, z, z) and G = f(g(a,y), h(v), h(v)).
+(a) Find the most general unifier of \(F = f(x, z, z)\) and \(G = f(g(a,y), h(v), h(v))\).
 
-(b) Why can we not find a general unifier for  F = g(x,y)  and G = g(f(y), f(x))
+(b) Why can we not find a general unifier for \(F = g(x,y)\) and \(G = g(f(y), f(x))\)?
 
 
 {{< details "Solution a)" "false" >}}
 
+$$
 F = f(g(a,y),z,z)
+$$
+$$
 G = f(g(a,y), h(v), h(v))
+$$
 
+$$
 F = f(g(a,y),h(v),h(v))
+$$
+$$
 G = f(g(a,y), h(v), h(v))
+$$
 
+$$
 F = f(g(a,y),h(y),h(y))
+$$
+$$
 G = f(g(a,y), h(y), h(y))
+$$
 
-\phi_1 = id 
-\phi_2 = {x/g(a,y)} \dot id 
-\phi_3 = {z/h(v)} \dot {x/g(a,y)} \dot id = {z/h(v), x/g(a,y)}
-\mu = \phi_4 = {v/y} \dot {z/h(v), x/g(a,y)} = {v/y, z/h(v), x/g(a,y)}
+$$
+\phi_1 = id
+$$
+$$
+\phi_2 = \{x/g(a,y)\} \circ id
+$$
+$$
+\phi_3 = \{z/h(v)\} \circ \{x/g(a,y)\} \circ id = \{z/h(v), x/g(a,y)\}
+$$
+$$
+\mu = \phi_4 = \{v/y\} \circ \{z/h(v), x/g(a,y)\} = \{v/y, z/h(v), x/g(a,y)\}
+$$
 
 {{< /details >}}
 
 {{< details "Solution b)" "false" >}}
 
-F = g(x,y) 
+$$
+F = g(x,y)
+$$
+$$
 G = g(f(y), f(x))
+$$
 
-F = g(f(y), y) 
+$$
+F = g(f(y), y)
+$$
+$$
 G = g(f(y), f(f(y)))
+$$
 
-\phi_1 = id 
-\phi_2 = {x/f(y)} \dot id
+$$
+\phi_1 = id
+$$
+$$
+\phi_2 = \{x/f(y)\} \circ id
+$$
 
 {{< /details >}}
 
 
 
-### Exercise 8
+### Exercise 8 (Hilbert Calculus)
 
 We consider the propositional Hilbert calculus introduced in the lecture.
 
@@ -1026,7 +1058,7 @@ The statement means that **from a contradiction, any formula whatsoever can be d
 
 
 
-### Exercise 9
+### Exercise 9 (Interpolant)
 
 For each of the following pairs of propositional formulas \\(A\\) and \\(B\\), determine an interpolant \\(C\\) using the construction method of Craig's Interpolation Lemma.
 
@@ -1099,10 +1131,9 @@ Thus, an interpolant is:
 {{< /details >}}
 
 
-### Exercise 10 
+### Exercise 10 (Shannon-Graph)
 
-Given the following shanon graph reduce it
-
+Given the following Shannon graph reduce it
 
 {{< img src="/attachments/formsys/task_10_1.png" width="70%" >}}
 
@@ -1115,3 +1146,265 @@ Given the following shanon graph reduce it
 
 {{< /details >}}
 
+
+### Exercise 11 (Horn Formula)
+
+Rewrite the following formula using implications and determine whether it is a Horn formula or not.
+
+$$
+\neg P
+\land (Q \lor \neg R \lor \neg S)
+\land (\neg Q \lor \neg S)
+\land R
+\land S
+\land (\neg Q \lor P)
+$$
+
+
+
+{{< details "Solution" "false" >}}
+
+It is horn formula because we always only have one positive literal 
+
+$$
+(P \rightarrow 0)
+\land (R \land S \rightarrow Q)
+\land (Q \land S \rightarrow 0)
+\land R
+\land S
+\land (Q \rightarrow P)
+$$
+
+{{< /details >}}
+
+
+### Exercise 12 (Free and Bound Variables)
+
+Mark which variables are bound and which are free
+
+$$
+\forall x (p_0(x, y) \rightarrow \forall z (\exists y \, p_1(y, z) \lor \forall x \, p_2(f(x), x)))
+$$
+
+
+{{< details "Solution" "false" >}}
+
+Red is bound, blue is free.
+
+$$
+\forall \textcolor{red}{x} \, (p_0(\textcolor{red}{x}, \textcolor{blue}{y}) \rightarrow
+\forall \textcolor{red}{z} \, (\exists \textcolor{red}{y} \, p_1(\textcolor{red}{y}, \textcolor{red}{z}) \lor
+\forall \textcolor{red}{x} \, p_2(f(\textcolor{red}{x}), \textcolor{red}{x})))
+$$
+
+{{< /details >}}
+
+
+### Exercise 13 (Substitutions)
+
+Given the following substitutions, determine the resulting expression after applying each substitution.
+
+1.
+$$
+\sigma = \{x/f(x,y), y/g(x)\}
+$$
+
+$$
+\sigma(f(x,y)) = ; ?
+$$
+
+2.
+$$
+\mu = \{x/c, y/d\}
+$$
+
+$$
+\mu(\exists y,p(x,y)) = ; ?
+$$
+
+3.
+$$
+\sigma_1 = \{x/f(x,x)\}
+$$
+
+$$
+\sigma_1(\forall y,p(x,y)) = ; ?
+$$
+
+4.
+$$
+\mu_1 = \{x/y\}
+$$
+
+$$
+\mu_1(\forall y,p(x,y)) = ; ?
+$$
+
+
+{{< details "Solution" "false" >}}
+
+1.
+$$
+f(f(x,y),g(x))
+$$
+
+2.
+$$
+\exists y,p(c,y)
+$$
+
+3.
+$$
+\forall y,p(f(x,x),y)
+$$
+
+4.
+$$
+\forall y,p(y,y)
+$$
+
+{{< /details >}}
+
+
+### Exercise 14 (Substitution)
+
+Apply the substitution 
+
+$$
+\mu = \{x/a,\ y/v,\ z/g(a,a),\ w/b\}
+$$
+
+to 
+
+$$
+A = \{f(g(a,x),g(y,b)),\ f(z,g(v,w)),\ f(g(x,a),g(v,b))\}
+$$
+
+How do we call \(\mu\)? 
+
+
+{{< details "Solution" "false" >}}
+
+$$
+\begin{aligned}
+&f(g(a,a),g(v,b)),\\
+&f(g(a,a),g(v,b)),\\
+&f(g(a,a),g(v,b))
+\end{aligned}
+$$
+
+\(\mu\) is a unificator of \(A\).
+
+{{< /details >}}
+
+
+### Exercise 15 (Robinson's Unification Algorithm)
+
+Determine whether the following set of terms is unifiable using Robinson's unification algorithm. If it is, compute a most general unifier (MGU).
+
+a)
+\\[ T= \left\\{ \begin{aligned} &f(g(a,x),g(y,b)),\\\ &f(z,g(v,w)),\\\ &f(g(x,a),g(v,b)) \end{aligned} \right\\} \\]
+
+b)
+
+\\[ T= \left\\{ \begin{aligned} &f(g(x,a),h(y,x)),\\\ &f(g(b,z),h(c,z)),\\\ &f(g(b,a),h(c,a)) \end{aligned} \right\\} \\]
+
+
+{{< details "Solution a)" "false" >}}
+
+**Step 1: Compute the difference&#x20;**\\(D(T)\\)**.**
+
+The terms first differ at position \\(2\\). Thus,
+
+\\[ D(T)=\\{g(a,x),z,g(x,a)\\} \\]
+
+**Step 2: Apply a substitution.**
+
+Since \\(z\\) is a variable, we substitute:
+
+\\[ \sigma_1=\\{z\mapsto g(a,x)\\} \\]
+
+Applying \\(\sigma_1\\) yields:
+
+\\[ T_1= \left\\{ \begin{aligned} &f(g(a,x),g(y,b)),\\\ &f(g(a,x),g(v,w)),\\\ &f(g(x,a),g(v,b)) \end{aligned} \right\\} \\]
+
+**Step 3: Compute&#x20;**\\(D(T_1)\\)**.**
+
+The first difference is at position \\(3\\):
+
+\\[ D(T_1)=\\{a,x\\} \\]
+
+Therefore, we choose:
+
+\\[ \sigma_2=\\{x\mapsto a\\} \\]
+
+Applying \\(\sigma_2\\) gives:
+
+\\[ T_2= \left\\{ \begin{aligned} &f(g(a,a),g(y,b)),\\\ &f(g(a,a),g(v,w)),\\\ &f(g(a,a),g(v,b)) \end{aligned} \right\\} \\]
+
+**Step 4: Compute&#x20;**\\(D(T_2)\\)**.**
+
+The terms differ at position \\(6\\):
+
+\\[ D(T_2)=\\{y,v\\} \\]
+
+We substitute:
+
+\\[ \sigma_3=\\{y\mapsto v\\} \\]
+
+After applying \\(\sigma_3\\):
+
+\\[ T_3= \left\\{ \begin{aligned} &f(g(a,a),g(v,b)),\\\ &f(g(a,a),g(v,w)),\\\ &f(g(a,a),g(v,b)) \end{aligned} \right\\} \\]
+
+**Step 5: Compute&#x20;**\\(D(T_3)\\)**.**
+
+The terms differ at position \\(7\\):
+
+\\[ D(T_3)=\\{b,w\\} \\]
+
+We substitute:
+
+\\[ \sigma_4=\\{w\mapsto b\\} \\]
+
+This results in:
+
+\\[ T_4=\\{f(g(a,a),g(v,b))\\} \\]
+
+Since \\(|T_4|=1\\), the algorithm terminates successfully.
+
+**Result:**
+
+The most general unifier is:
+
+\\[ \boxed{ \sigma= \\{ z\mapsto g(a,a),\ x\mapsto a,\ y\mapsto v,\ w\mapsto b \\} } \\]
+
+The resulting unified term is:
+
+\\[ \boxed{f(g(a,a),g(v,b))} \\]
+
+
+{{< /details >}}
+
+
+
+{{< details "Solution b)" "false" >}}
+
+
+| Step | Difference \\(D(T_i)\\) | Substitution     |
+| ---- | ----------------------- | ---------------- |
+| 1    | \\(\\{x,b\\}\\)         | \\(x\mapsto b\\) |
+| 2    | \\(\\{a,z\\}\\)         | \\(z\mapsto a\\) |
+| 3    | \\(\\{y,c\\}\\)         | \\(y\mapsto c\\) |
+| 4    | \\(\\{b,a\\}\\)         | \\(a\mapsto b\\) |
+
+**Final substitution**
+
+\\[ \boxed{ \sigma= \\{ x\mapsto b,\\; z\mapsto b,\\; y\mapsto c,\\; a\mapsto b \\} } \\]
+
+**The terms are unifiable.**
+
+After composing the substitutions, all three terms become:
+
+\\[ \boxed{f(g(b,b),h(c,b))} \\]
+
+{{< /details >}}
