@@ -8,7 +8,7 @@ tags: ["Art", "Anime"]
 {{< gallery2 
     globalMatch="/false_memory_2026/*" 
     rowHeight="150" 
-    margins="3" 
+    margins="4" 
     showExif=true
     previewType="none"
     embedPreview=true 
