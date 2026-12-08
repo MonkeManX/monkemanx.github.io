@@ -1,14 +1,17 @@
 {{ $image  := .Get "image" }}
 {{ $width  := .Get "width"  | default "300px" }}
 {{ $height := .Get "height" | default "auto" }}
+{{ $size  := .Get "size" | default "1" | float }}
+{{ $basis  := math.Mul 200 $size }}
+{{ $maxw  := math.Mul 300 $size }}
 
 <div class="book-review">
-  <figure>
+  <figure style="flex: {{ $size }} 1 {{ $basis }}px; max-width: {{ cond (eq $size 1.0) $width (printf "%vpx" $maxw) }};">
     <img
       loading="lazy"
       src="{{ $image }}"
       alt="Book cover"
-      style="max-width: {{ $width }}; height: {{ $height }};"
+      style="max-width: 100%; height: {{ $height }};"
     >
   </figure>
   <div class="review-content">
@@ -27,7 +30,7 @@
 }
 
 .book-review figure {
-  flex: 1 1 200px;     /* grow/shrink, base width 200px */
+  flex: 1 1 200px;     /* grow/shrink, base width 200px (overridden inline when size=) */
   margin: 0;           /* we handle spacing with gap */
 }
 

@@ -1,6 +1,6 @@
 ---
-title: 'God Said Let There Be Light, Not Audio or: Running SongBeamer on Linux Without Losing Your Faith'
-date: 2026-12-07 20:00:00
+title: 'God Said Let There Be Light, Not Audio or: Running SongBeamer on Linux Without Losing Your Faith or: I Want My Tuesday Back'
+date: 2026-12-08 18:00:00
 tags: ["Nixos"]
 ---
 
@@ -49,4 +49,9 @@ in {
 }
 ```
 
+{{< book image="/attachments/church_christ_jesus_girl.jpg" size="1.5" >}}
+
 **Disclaimer:** Side effects of this flake may include sudden feelings of technological superiority, an uncontrollable urge to explain to the entire congregation what Nix is, spontaneous criticism of Windows, and the mistaken belief that you are now the church's officially appointed IT department. In rare cases, you may be asked to fix the projector, troubleshoot the pastor's laptop, recover a corrupted PowerPoint, or explain why the Wi-Fi isn't working. Prolonged exposure may result in being volunteered for every technical task in the parish. If symptoms persist, uninstall SongBeamer, leave the church, or consult a qualified systems administrator. No refunds for your lost Sundays. Audio functionality not included.
+
+{{< /book >}}
+
