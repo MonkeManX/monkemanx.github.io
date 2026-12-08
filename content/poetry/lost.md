@@ -593,3 +593,126 @@ Sometimes when I sleep,
     I feel like I am dying.
 But who is dying?
 {{< /poem >}}
+
+
+{{< poem >}}
+
+<b>The Sweetest Form of Misery</b>
+
+They pierced the Sun on a Spear,
+For everyone to see,
+Trapped, imprisoned for all eternity,
+It screams in agony,
+Its golden blood,
+Pouring outward, overflowing like a source - the halo of the saint,
+Loved by God, yet Jesus bore no shimmer,
+Like vertical golden wires trying so desperately to grasp the heavens,
+and Lucifer himself.
+Don't you see its crying eyes?
+Tears of pure light, ignite the night.
+The sweetest form of misery.
+
+And when the world moves,
+Its wires spin, from left to right,
+Faster and faster - A carousel,
+The world becomes white.
+
+A street lamp.
+{{< /poem >}}
+
+
+
+{{< poem >}}
+A single
+    brown Leaf
+        falls Down.
+{{< /poem >}}
+
+
+{{< poem >}}
+Grasping,
+ Reaching,
+     Needing,
+Like a baby — for mother tits.
+That is who we are.
+{{< /poem >}}
+ 
+
+{{< poem >}}
+
+<h3>Thoughts are like clouds</h3>
+
+Thoughts are like clouds.
+
+They form invisible, 
+slowly increasing in size, 
+sticking to each other,
+interwoven and knotted —
+A ball of yarn.
+
+Some are big, 
+     Some are small,
+Some are rigid and straight, 
+    Some are crooked and queer,
+Some are dull, 
+     Some take funny shapes,
+
+And when the wind comes,
+the clouds swell,
+and sail across the sky.
+
+Some too stubborn to drift,
+   all while a great wind carries them across the sky,
+        and then they disperse in the blue,
+            becoming smaller
+                 and smaller
+                      until they disappear.
+
+Thoughts are like clouds
+{{< /poem >}}
+
+
+{{< poem >}}
+<h3> Der Rabe</h3>
+
+Im morgendlichen Nebel
+eine einsame Eiche.
+Ein uralter Riese.
+Dick, mächtig,
+knorrig und kahl.
+
+Die Leiter in den Himmel.
+Äste sprießen,
+dünner und dünner,
+    voller Sehnsucht,
+näher und näher,
+    wetteifernd,
+        einer dem anderen voraus,
+höher und höher,
+     strecken sie sich
+ihm entgegen.
+
+Ein Spinnennetz von unzähligen Brüchen
+durchzieht das Himmelsgrau. 
+Unterteilt in unzählige Scherben. 
+Und auf jedem Bruch
+     ein kleiner Spatz.
+
+Da kommt der Rabe —
+getunkt in Teer.
+Ein Flügelschlag, 
+     das Laub schwebt,
+dann noch einer,
+       ein Tonado aus welkem Laub.
+Dann ist er da.
+
+Er setzt sich auf den dünnsten Zweig.
+    Der Zweig biegt.
+         Dann der Ast.
+               Der Baum droht zu kippen.
+
+Die Spatzen fliehen.
+
+
+{{< /poem >}}
+
