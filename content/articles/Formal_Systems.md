@@ -16,7 +16,7 @@ This section contains only problems without official solutions, solution where c
 
 We consider equivalence chains of the form
 
-\(\)\
+$$
 \varphi_n := P_1 \leftrightarrow P_2 \leftrightarrow \cdots \leftrightarrow P_n.\
 $$
 
@@ -1406,5 +1406,620 @@ The resulting unified term is:
 After composing the substitutions, all three terms become:
 
 \\[ \boxed{f(g(b,b),h(c,b))} \\]
+
+{{< /details >}}
+
+
+### Exercise 16 (Normal form)
+
+Transform the formula first into prenex normal form and then into Skolem normal form (with the matrix in conjunctive normal form).
+
+\\[ 
+\forall w \left[ (\forall x\\, p(w,x)) \rightarrow (\forall y\\, q(w,y) \land (\exists z\\, r(y,z))) \right] 
+\\]
+
+a) Prenex normal form
+
+b) Skolem normal form
+
+
+
+{{< details "Solution a)" "false" >}}
+
+We first want to eliminate the implication 
+
+\\[ 
+\forall w \left[ \neg (\forall x\\, p(w,x)) \lor (\forall y\\, q(w,y) \land (\exists z\\, r(y,z))) \right] 
+\\]
+
+Move negation inward
+
+\\[ 
+\forall w \left[\exists x\\, \neg p(w,x) \lor (\forall y\\, q(w,y) \land (\exists z\\, r(y,z))) \right] 
+\\]
+
+Move quantifier out
+
+
+\\[ 
+\forall w \exists x\\,\forall y\\,\exists z\\,\left[\neg p(w,x) \lor (q(w,y) \land (r(y,z))) \right] 
+\\]
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+Distributing OR and AND
+
+\\[
+\forall w \exists x\\,\forall y\\,\exists z\\,\left[(\neg p(w,x) \lor q(w,y)) \land (\neg p(w,x) \lor (r(y,z))) \right] 
+\\]
+
+Replacing exist quantors
+
+\\[
+\forall w,\forall y\\,\left[(\neg p(w,f_1(w)) \lor q(w,y)) \land (\neg p(w,f_1(w)) \lor (r(y,f_2(w, y)))) \right] 
+\\]
+
+{{< /details >}}
+
+
+### Exercise 17 (Translate to Predicate Logic)
+
+Given the predicate-logic signature \\(\Sigma\\). It contains the unary predicate symbols \\(hund\\) and \\(katze\\), the unary function symbol \\(mutter\\), and the constant \\(bello\\).
+
+For evaluating the formulas, only interpretations over \\(\Sigma\\) are considered in which:
+
+- The universe \\(D\\) is the set of all animals.
+- \\(hund(x)\\) is true if and only if \\(x\\) is a dog.
+- \\(katze(x)\\) is true if and only if \\(x\\) is a cat.
+- \\(mutter(x)\\) denotes the mother of \\(x\\).
+- \\(bello\\) denotes the animal Bello.
+
+Write a formula of predicate logic with equality over&#x20;**\\(\Sigma\\)**&#x20;that expresses each of the following statements:
+
+a) Bello and his mother are dogs.
+
+b) Every animal is either a dog or a cat, but not both.
+
+c) All cats have the same mother.
+
+d) There exists a cat that is the mother of at most two animals.
+
+
+{{< details "Solution a)" "false" >}}
+
+\\[ hund(bello)\land hund(mutter(bello)) \\]
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+\\[
+\forall x ((hund(x) \land \neg katze(x)) \lor (\neg hund(x) \land katze(x)))
+\\]
+
+{{< /details >}}
+
+{{< details "Solution c)" "false" >}}
+
+\\[
+\forall x \forall y ((katze(x) \land katze(y)) \implies (mutter(x) \doteq mutter(y)))
+\\]
+
+{{< /details >}}
+
+{{< details "Solution d)" "false" >}}
+
+\\[ 
+\exists x\\; \bigg(katze(x)\land \forall y\forall z\forall u\\; \big[ (mutter(y)=x \land mutter(z)=x \land mutter(u)=x)\\\ \rightarrow (y=z\lor y=u\lor z=u) \big]\bigg)  
+\\]
+
+{{< /details >}}
+
+
+
+### Exercise 18 (DPLL)
+
+Given the following set of propositional logic clauses:
+
+\\[ \begin{aligned} \\{&A,B,\neg C\\},\\\ \\{&A,B,C\\},\\\ \\{&A,\neg B,\neg D\\},\\\ \\{&A,\neg B,D\\},\\\ \\{&\neg A,C\\},\\\ \\{&\neg A,\neg C,D\\},\\\ \\{&\neg A,\neg C,\neg D\\} \end{aligned} \\]
+
+Show, using the **Davis–Putnam–Logemann–Loveland (DPLL) algorithm**, that the set is unsatisfiable.
+
+Provide all intermediate steps. Perform case distinctions on variables in the given order \(A,B,C,D\).
+
+If applicable, indicate your initial case distinctions in the top row.
+
+
+{{< details "Solution" "false" >}}
+
+| Clause                           | \\(A=T\\)                 | \\(C=T\\)          | \\(A=F\\)                 | \\(B=T\\) | \\(D=T\\)          | \\(B=F\\)          | \\(C=T\\)          |
+| -------------------------------- | ------------------------- | ------------------ | ------------------------- | --------- | ------------------ | ------------------ | ------------------ |
+| \\(\\{A,B,\neg C\\}\\)           |                           |                    | \\(\\{B,\neg C\\}\\)      |           |                    | \\(\\{\neg C\\}\\) | \\(\\{\neg C\\}\\) |
+| \\(\\{A,B,C\\}\\)                |                           |                    | \\(\\{B,C\\}\\)           |           |                    | \\(\\{C\\}\\)      |                    |
+| \\(\\{A,\neg B,\neg D\\}\\)      |                           |                    | \\(\\{\neg B,\neg D\\}\\) |           | \\(\\{\neg D\\}\\) |                    |                    |
+| \\(\\{A,\neg B,D\\}\\)           |                           |                    | \\(\\{\neg B,D\\}\\)      |           | \\(\\{D\\}\\)      |                    |                    |
+| \\(\\{\neg A,C\\}\\)             | \\(\\{C\\}\\)             |                    |                           |           |                    |                    |                    |
+| \\(\\{\neg A,\neg C,D\\}\\)      | \\(\\{\neg C,D\\}\\)      | \\(\\{D\\}\\)      |                           |           |                    |                    |                    |
+| \\(\\{\neg A,\neg C,\neg D\\}\\) | \\(\\{\neg C,\neg D\\}\\) | \\(\\{\neg D\\}\\) |                           |           |                    |                    |                    |
+
+Not possible to solve.
+
+{{< /details >}}
+
+
+
+### Exercise 19 (Propositional logic)
+
+The Linux distribution openSUSE uses a SAT solver for package management. Formalize the following scenario using propositional logic. Use the *italicized terms* as propositional variables.
+
+1. The user wants to install the mail client *mutt*.
+2. The mail client requires an *SMTP daemon*.
+3. A valid SMTP daemon is either *sendmail*, *postfix*, or *exim*. Exactly one of them may be installed at the same time.
+4. *sendmail* makes the installed legacy package *sendmail-tls* obsolete, but that package must not be uninstalled.
+
+Can the package manager fulfil the user's wishes? Justify your answer using the propositional logic model.
+
+
+
+{{< details "Solution" "false" >}}
+
+Formula:
+
+\\[ \begin{aligned} \Phi ={}& m \\\ &\land (m \rightarrow (s \lor p \lor e))\\\ &\land (s \lor p \lor e)\\\ &\land (\neg s \lor \neg p)\\\ &\land (\neg s \lor \neg e)\\\ &\land (\neg p \lor \neg e)\\\ &\land (s \rightarrow \neg t)\\\ &\land t \end{aligned} \\]
+
+The formula is satisfiable.
+
+\[
+m=1,\quad s=0,\quad p=1,\quad e=0,\quad t=1
+\]
+
+
+{{< /details >}}
+
+
+
+### Exercise 20 (Predicate logic)
+
+For each of the following formulas, state whether it is **satisfiable, universally valid, unsatisfiable, or not a formula of first-order predicate logic**. Justify your decisions.
+
+\- (a) \\(\varphi_a = \exists x \neg(\forall x(f(x) \doteq f(x)))\\)
+
+\- (b) \\(\varphi_b = \forall x(f(x) \doteq c) \rightarrow f(f(f(c))) \doteq c\\)
+
+\- (c) \\(\varphi_c = \forall x(\forall y(p(x) \lor \neg p(y)))\\)
+
+\- (d) \\(\varphi_d = \forall x(p(x) \doteq 1 \land p(x) \doteq q(x)) \rightarrow q(x) \doteq 1\\)
+
+\- (e) \\(\varphi_e = ((r \rightarrow s) \rightarrow r) \rightarrow (r \rightarrow (s \rightarrow r))\\)
+
+**Remark:** \\(p, q, r, s\\) are predicate symbols, \\(f\\) is a (unary) function symbol, \\(c\\) is a constant symbol, and \\(x, y\\) are variables. A formula may have more than one of the listed properties.
+
+
+
+{{< details "Solution a)" "false" >}}
+
+1. \\(f(x) \doteq f(x)\\) is always true, because everything is equal to itself.
+2. Therefore, \\(\forall x(f(x) \doteq f(x))\\) is always true, and its negation is always false.
+
+The outer existential quantifier cannot change that.
+
+Unsatisfiable
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+Two possibilities:
+- \(f(x) \doteq c\) is false, then from false follows everything i.e. true 
+- \(f(x) \doteq c\) is true, then \(f(f(f(c))) \doteq c\) is true.
+
+So its universal.
+
+{{< /details >}}
+
+
+{{< details "Solution c)" "false" >}}
+
+**Is it satisfiable?**
+
+Construct an interpretation. Choose:
+
+\\[ D=\\{1,2\\} \\]
+
+And let \\(p\\) be true for both elements:
+
+\\[ p(1)=TRUE,\quad p(2)=TRUE \\]
+
+Then \\(p(x)\\) is always true, so the OR is always true.
+
+Therefore, the formula is satisfiable.
+
+**Is it universally valid?**
+
+To be universally valid, the formula must hold for every possible interpretation.
+
+Try this interpretation:
+
+\\[ D=\\{1,2\\} \\]
+
+\\[ p(1)=TRUE,\quad p(2)=FALSE \\]
+
+Choose \\(x=2\\) and \\(y=1\\):
+
+\\[ p(2)\lor \neg p(1) \\]
+
+\\[ FALSE\lor FALSE=FALSE \\]
+
+Thus, the formula is false under this interpretation.
+
+{{< /details >}}
+
+
+{{< details "Solution d)" "false" >}}
+
+The equality takes in terms, which is violated here i.e. we compare a predicate which gives us a truth value with a constant that has no truth value.
+
+So this is not a valid formula.
+
+{{< /details >}}
+
+
+{{< details "Solution e)" "false" >}}
+
+Predicates need arguments, which is missing here.
+
+So this is not a valid formula.
+
+{{< /details >}}
+
+
+### Exercise 21 (Translating to Predicate Logic)
+
+In this exercise, statements about family relationships are to be formalized using first-order predicate logic.
+
+The signature \\(\Sigma\_{\text{family}}\\) contains the two binary predicates `mother` and `father`. Formulas are evaluated in interpretations whose universe is a set of people.
+
+Here, `mother(a, b)` (or `father(a, b)`) means that \\(a\\) is the mother (or father) of \\(b\\).
+
+a) "Every person has exactly one mother."
+
+b) "Nobody can be a parent of their own parents."
+
+c) "Scrooge is the uncle of Donald."
+
+For this purpose, let `Donald` and `Scrooge` be two constant symbols in \\(\Sigma\_{\text{family}}\\).
+
+**Hint:** An uncle is a brother of one of someone's parents. You may define a suitable ternary predicate with respect to the semantics of `mother` and `father`, or encode the statement using `mother` and `father`.
+
+
+{{< details "Solution a)" "false" >}}
+
+\\[ \forall a\exists b,c\\; mother(b,a)\land ((mother(b,a)\land mother(c,a))\rightarrow b=c) \\]
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+\\[ \forall a\forall b\\; ((mother(a,b)\lor father(a,b)) \rightarrow \neg(mother(b,a)\lor father(b,a))) \\]
+
+{{< /details >}}
+
+
+{{< details "Solution c)" "false" >}}
+
+\\[ \exists x\exists y\\; \big( (mother(x,\text{Donald})\lor father(x,\text{Donald})) \land brother(\text{Dagobert},x) \big) \\]
+
+With
+
+\\[ \boxed{ \begin{aligned} sibling(x,y)\iff \exists z\\;(& (mother(z,x)\land mother(z,y))\\\ &\lor (father(z,x)\land father(z,y)) ) \end{aligned} } \\]
+
+This means that \\(x\\) and \\(y\\) share at least one mother or father.
+
+\\[ \boxed{brother(x,y)\iff male(x)\land sibling(x,y)} \\]
+
+{{< /details >}}
+
+
+
+### Exercise 22 (Translating to Predicate Logic)
+
+Formalize the following statements in first-order predicate logic with equality. Use the interpreted symbols specified for each statement.
+
+a) Dogs that bark do not bite.
+
+Predicates: `dog(·)`, `barks(·)`, `bites(·)`.
+
+b) Not everything that glitters is gold.
+
+Predicates: `gold(·)`, `glitters(·)`.
+
+c) Attack is the best defence.
+
+Constant: `attack`
+
+Predicates: `is_defence(·)`, `better(·, ·)`.
+
+You may assume that the interpretation of `better(·, ·)` is reflexive.
+
+d) The statement "Everything has an end" is ambiguous. The word "an" can mean, for example, "at least one", "exactly one", or "one and the same".
+
+One possible formalization of the statement is:
+
+\\[ \exists e.\forall x.\ end\\\_of(e,x) \\]
+
+Give two further formalizations of "Everything has an end" such that all three formalizations are semantically distinct.
+
+Use the predicate symbol `end_of(·, ·)`.
+
+
+
+{{< details "Solution a)" "false" >}}
+
+\\[ \forall x\\;((dog(x)\land barks(x))\rightarrow\neg bites(x)) \\]
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+\\[ \neg\forall x\\,(glitters(x)\rightarrow gold(x)) \\]
+
+{{< /details >}}
+
+
+{{< details "Solution c)" "false" >}}
+
+\\[ is\\\_defence(attack)\land \forall x\\;(is\\\_defence(x)\rightarrow better(attack,x)) \\]
+
+{{< /details >}}
+
+
+{{< details "Solution d)" "false" >}}
+
+
+**1. At least one end**
+
+
+\\[ \boxed{\forall x\exists y\\;end\\\_of(x,y)} \\]
+
+**2. Exactly one end**
+
+
+\\[ \boxed{ \forall x\exists y\big( end\\\_of(x,y)\land \forall z(end\\\_of(x,z)\rightarrow z=y) \big) } \\]
+
+**3. One and the same end**
+
+
+\\[ \boxed{\exists y\forall x\\;end\\\_of(x,y)} \\]
+
+{{< /details >}}
+
+
+### Exercise 23 (Skolem normal form)
+
+Calculate the prenex normal form for the predicate logic formulas (a) and (b) first, and then the Skolem normal form (with the matrix in conjunctive normal form).
+
+**(a)**
+
+\\[ (\forall x\ p(x) \rightarrow \forall x\ q(x)) \rightarrow \forall x\ (p(x) \rightarrow q(x)) \\]
+
+**(b)**
+
+\\[ \exists x\ \forall y\ p(x,y) \lor \exists z\ (p(x,z) \land \forall x\ p(z,x)) \\]
+
+**(c)**
+
+Give a Skolem normal form for (a) that differs from your solution to (a) by more than just variable renaming and equivalence transformations.
+
+{{< details "Solution a)" "false" >}}
+
+Give each quantifier its own variable to avoid clashes:
+
+\\[ (\forall x\\,p(x)\rightarrow\forall y\\,q(y)) \rightarrow \forall z\\,(p(z)\rightarrow q(z)) \\]
+
+Using \\(A\rightarrow B\equiv\neg A\lor B\\):
+
+\\[ \neg(\neg\forall x\\,p(x)\lor\forall y\\,q(y)) \lor \forall z\\,(\neg p(z)\lor q(z)) \\]
+
+Apply De Morgan's laws:
+
+\\[ (\forall x\\,p(x)\land\neg\forall y\\,q(y)) \lor \forall z\\,(\neg p(z)\lor q(z)) \\]
+
+Apply quantifier negation:
+
+\\[ (\forall x\\,p(x)\land\exists y\\,\neg q(y)) \lor \forall z\\,(\neg p(z)\lor q(z)) \\]
+
+Distribute \\(\lor\\) over \\(\land\\):
+
+\\[ (\forall x\\,p(x)\lor\forall z\\,(\neg p(z)\lor q(z))) \land (\exists y\\,\neg q(y)\lor\forall z\\,(\neg p(z)\lor q(z))) \\]
+
+Move all quantifiers to the front, renaming variables if necessary:
+
+\\[ \forall x\\,\exists y\\,\forall z\\, \left[ (p(x)\lor\neg p(z)\lor q(z)) \land (\neg q(y)\lor\neg p(z)\lor q(z)) \right] \\]
+
+This is the **prenex normal form**, with the matrix already in CNF.
+
+The existential variable \\(y\\) is preceded by the universal variable \\(x\\). Therefore, replace \\(y\\) with a Skolem function \\(f(x)\\):
+
+\\[ \forall x\\,\forall z\\, \left[ (p(x)\lor\neg p(z)\lor q(z)) \land (\neg q(f(x))\lor\neg p(z)\lor q(z)) \right] \\]
+
+{{< /details >}}
+
+
+{{< details "Solution b)" "false" >}}
+
+**1. Original formula**
+
+\\[ \exists x\forall y\\,p(x,y) \lor \exists z\\,(p(x,z)\land\forall x\\,p(z,x)) \\]
+
+**2. Rename bound variables**
+
+\\[ \exists x\forall y\\,p(x,y) \lor \exists z\\,(p(x,z)\land\forall w\\,p(z,w)) \\]
+
+**3. Distribute OR over AND (CNF)**
+
+\\[ \begin{aligned} (&\exists x\forall y\\,p(x,y)\lor\exists z\\,p(x,z))\\\ &\land(\exists x\forall y\\,p(x,y)\lor\exists z\forall w\\,p(z,w)) \end{aligned} \\]
+
+**4. Rename variables and move quantifiers to the front (PNF)**
+
+\\[ \begin{aligned} \exists a\forall b\exists c\exists d\forall e\exists f\forall g\quad [ &(p(a,b)\lor p(x,c))\\\ &\land(p(d,e)\lor p(f,g))] \end{aligned} \\]
+
+**5. Skolemization**
+
+| Variable | Replacement    |
+| -------- | -------------- |
+| \\(a\\)  | \\(c_1\\)      |
+| \\(c\\)  | \\(f_1(b)\\)   |
+| \\(d\\)  | \\(f_2(b)\\)   |
+| \\(f\\)  | \\(f_3(b,e)\\) |
+
+**6. Final Skolem normal form**
+
+\\[ \boxed{ \begin{aligned} &(p(c_1,b)\lor p(x,f_1(b)))\\\ &\land(p(f_2(b),e)\lor p(f_3(b,e),g)) \end{aligned} } \\]
+
+Universal quantifiers are omitted by convention. The original free \\(x\\) remains free.
+
+{{< /details >}}
+
+
+{{< details "Solution c)" "false" >}}
+
+
+Starting from (a):
+
+\\[ (\forall x\\,p(x)\rightarrow\forall y\\,q(y)) \rightarrow\forall z\\,(p(z)\rightarrow q(z)) \\]
+
+After implication elimination and De Morgan:
+
+\\[ (\forall x\\,p(x)\land\exists y\\,\neg q(y)) \lor \forall z\\,(\neg p(z)\lor q(z)) \\]
+
+Distribute and move the quantifiers. One valid alternative prenex form is:
+
+\\[ \exists y\forall x\forall z\\, \left[ (p(x)\lor\neg p(z)\lor q(z)) \land (\neg q(y)\lor\neg p(z)\lor q(z)) \right] \\]
+
+Now Skolemize \\(y\\). Since there are no preceding universal quantifiers, replace it with a constant \\(c\\):
+
+\\[ \boxed{ \begin{aligned} &(p(x)\lor\neg p(z)\lor q(z))\\\ &\land(\neg q(c)\lor\neg p(z)\lor q(z)) \end{aligned} } \\]
+
+This is a different Skolem normal form from the one using \\(f(x)\\).
+
+{{< /details >}}
+
+
+### Exercise 24 (Satisfiability using markings)
+
+Check the following Horn formulas for satisfiability using the marking algorithm presented in the lecture.
+
+In the satisfiable case, provide a model and indicate the atoms marked by the algorithm.
+
+**(a)**
+
+\\[ (P_1\land P_2\rightarrow P_3) \land(P_1\land P_3\rightarrow P_4) \land P_1 \land(P_2\rightarrow P_4) \land P_3 \\]
+
+**(b)**
+
+\\[ P_5 \land(P_2\land P_4\rightarrow 0) \land(P_5\rightarrow P_1) \land(P_2\land P_5\rightarrow P_4) \land(P_1\rightarrow P_2) \\]
+
+
+{{< details "Solution a)" "false" >}}
+
+**Initial marking**
+
+Facts (atoms without premises):
+
+- \\(P_1\\)
+- \\(P_3\\)
+
+Marked
+
+\\(P_1, P_3\\)
+
+
+
+**Apply the rules**
+
+- \\(P_1\land P_2\rightarrow P_3\\): cannot apply, since \\(P_2\\) is unmarked.
+- \\(P_1\land P_3\rightarrow P_4\\): both premises are marked, so mark \\(P_4\\).
+- \\(P_2\rightarrow P_4\\): cannot apply, since \\(P_2\\) is unmarked.
+
+**Step 3: Fixed point**
+
+No further atoms can be marked.
+
+Satisfiable
+
+The final marked atoms are:
+
+\\[ \boxed{\\{P_1,P_3,P_4\\}} \\]
+
+{{< /details >}}
+
+{{< details "Solution b)" "false" >}}
+
+1. \\(P_5\\) is a fact. Mark \\(P_5\\).
+2. \\(P_5\rightarrow P_1\\): mark \\(P_1\\).
+3. \\(P_1\rightarrow P_2\\): mark \\(P_2\\).
+4. \\(P_2\land P_5\rightarrow P_4\\): mark \\(P_4\\).
+5. \\(P_2\land P_4\rightarrow 0\\): both premises are marked, so we derive a contradiction.
+
+Unsatisfiable.
+
+{{< /details >}}
+
+
+### Exercise 25 (Satisfiability using marking)
+
+The (propositional logic) clause set \\(S\\) consists of:
+
+\\[ \begin{aligned} S = \\{& \\{\neg B,C\\},\\\ &\\{\neg A,B,C\\},\\\ &\\{\neg A,B,\neg C\\},\\\ &\\{\neg B,\neg C\\},\\\ &\\{A,B,C\\},\\\ &\\{A,B,\neg C\\} \\} \end{aligned} \\]
+
+Show, using the **Davis–Putnam–Logemann–Loveland (DPLL) algorithm**, that \\(S\\) is unsatisfiable.
+
+Provide all intermediate steps and perform case distinctions on \\(B\\) (and subsequently, if necessary, on \\(A\\)).
+
+
+{{< details "Solution" "false" >}}
+
+Initial clause set:
+
+\\[ S=\\{\\{\neg B,C\\},\\{\neg A,B,C\\},\\{\neg A,B,\neg C\\}, \\{\neg B,\neg C\\},\\{A,B,C\\},\\{A,B,\neg C\\}\\} \\]
+
+**Case 1:&#x20;**\\(B=T\\)
+
+Remove clauses 2, 3, 5, 6 and remove \\(\neg B\\) from clauses 1 and 4.
+
+\\[ S_1=\\{\\{C\\},\\{\neg C\\}\\} \\]
+
+Contradiction.
+
+**Case 2:&#x20;**\\(B=F\\)
+
+Remove clauses 1 and 4 and remove \\(B\\) from the remaining clauses.
+
+\\[ S_2=\\{\\{\neg A,C\\},\\{\neg A,\neg C\\},\\{A,C\\},\\{A,\neg C\\}\\} \\]
+
+**Case 2.1:&#x20;**\\(A=T\\)
+
+\\[ S\_{2.1}=\\{\\{C\\},\\{\neg C\\}\\} \\]
+
+Contradiction.
+
+**Case 2.2:&#x20;**\\(A=F\\)
+
+\\[ S\_{2.2}=\\{\\{C\\},\\{\neg C\\}\\} \\]
+
+Contradiction.
+
+**Conclusion**
+
+All branches lead to contradictions.
+
+\\[ \boxed{S\text{ is unsatisfiable.}} \\]
 
 {{< /details >}}

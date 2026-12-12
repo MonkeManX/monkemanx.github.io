@@ -1,7 +1,6 @@
 ---
 title: 'Ljot Swanhild: I want to understand the barista'
 date: 2026-10-18
-pinned: True
 tags: ["Art", "Ljot Swanhild"]
 ---
 
