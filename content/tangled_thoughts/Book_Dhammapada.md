@@ -1,5 +1,5 @@
 ---
-title: "The Dhammapadal"
+title: "The Dhammapada"
 date: 2026-12-15 14:00:00
 tags: ["Book"]
 ---
