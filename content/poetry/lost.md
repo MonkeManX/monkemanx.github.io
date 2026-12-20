@@ -17,10 +17,10 @@ A barrier between us, made of flesh.
 Disconnected, the only protocol: language -- low-bandwidth.
 I say "I love you",
     You say "I Love you too".
-I say "Your hurt me"
-    You say "Your hurt me too"
+I say "You hurt me"
+    You say "You hurt me too"
 But do YOU, understand? Do I? Do we?
-We empathize, Imagine we were you. But we are not you!
+We empathize, imagine we were you. But we are not you!
 An approximate model, trying to maximize R^2.
 
 But why accept this?
@@ -28,7 +28,7 @@ But why accept this?
 All individuals melt to one -- A transcendental realm, the instrumentalisation.
 No more barriers; One mind in one body.
 Together, each image seen, each sound heard, each thought thought, each action done, each word spoken.
-The truest connection that exist, without any falsehood nor coldness -- genuine warmth and honesty remains.
+The truest connection that exists, without any falsehood nor coldness -- genuine warmth and honesty remains.
 
 But is it?
 
@@ -40,8 +40,8 @@ For what is loyalty without the thought of betrayal?
 No warmth, but lack of cold.
 No loyalty, but lack of betrayal.
 No honesty, but lack of lies.
-The fragile beauty of the dancing leaves, the catapulting particles and ether packages twisted and corrupted into mediocracy.
-No Peaks, No Lows, No Potential, all in equilibrium -- The Heatdeath.
+The fragile beauty of the dancing leaves, the catapulting particles and ether packages twisted and corrupted into mediocrity.
+No Peaks, No Lows, No Potential, all in equilibrium -- The Heat Death.
 We killed ourselves!
 {{< /poem >}}
 
@@ -110,7 +110,7 @@ To the Dire Dark Dreaded Dream.
 The Great irony of man is that he's always chasing his goals and dreams, providing him great pleasure.
 But upon reaching his goals and dreams, man turns dissatisfied. Desperately trying to find new goals and falling into deep unhappiness, only when finding new aspirations can man be happy again and the cycle continues.
 
-So substantial is the irony, that man created forms of art to cope with it. Such as rice or sand art, where great pieces of art are created by arranging rice or sand on the ground, only to be destroyed upon completions.
+So substantial is the irony, that man created forms of art to cope with it. Such as rice or sand art, where great pieces of art are created by arranging rice or sand on the ground, only to be destroyed upon completion.
 {{< /poem >}}
 
 {{< poem >}}
@@ -134,7 +134,7 @@ I am afraid of the black dragon.
     Afraid,
         of being gray and weighed,
         in the hay,
-        the feeble mind already estray.
+        the feeble mind already astray.
     Afraid,
         of the metal beast cade,
         whizzing and flitting,
@@ -142,11 +142,11 @@ I am afraid of the black dragon.
     Afraid,
         of the mountain -- red sprayed,
         flowing nearer and closer,
-        like pompeii, a poser.
+        like Pompeii, a poser.
     Afraid,
         the ticker ticking or the wits red invade,
         rushed to the clinic,
-        the blood too aminic.
+        the blood too anemic.
 I am afraid of the black dragon.
 {{< /poem >}}
 
@@ -162,7 +162,7 @@ Sehnt sich zurück in den Ameisenbau.
 
 
 {{< poem >}}
-Und das Universam sagt: "Ich lieb dich",
+Und das Universum sagt: "Ich lieb dich",
 Ich schau zurück und sag das stimmt nicht.
 {{< /poem >}}
 
@@ -219,13 +219,13 @@ Your light's, my children's dream.
 
 {{< poem >}}
 Watching, Staring at the Screen.
-There she is; Who could forsee?
+There she is; Who could foresee?
 Laughing, Learning in the marquee.
 Telling stories of her feats; Stop I plea.
     Six and more friends wherever she goes.
     Five languages close.
     Four arts exposed.
-    Three proffesions well-disposed.
+    Three professions well-disposed.
     Two homes disclosed.
     One city wide network self-imposed.
     Zero faults juxtaposed.
@@ -296,34 +296,6 @@ Into Insanity.
 {{< /poem >}}
 
 
-{{< poem >}}
-<b>More on Abortion, or: What Does it Mean to Have a Right? In what way does a right differ from something that isn’t a right but still feels necessary enough that we would criticize others for not providing it?</b>
-
-In Judith Thomson’s A Defense of Abortion, she argues that no one has the right to use another’s body simply to survive. For instance, just because someone has a defective heart doesn’t grant them the right to kill another person for a heart transplant. By this reasoning, a right to life does not guarantee a right to everything needed to sustain that life but rather a right not to be killed. Thomson further argues that, while it may be morally preferable to help someone in need of life-saving aid, a person is not morally obligated to provide it at their own expenses, even if society would disapprove of their refusal. This suggests that failing to help is not morally justified but in simpler words unkind or mean.
-
-Thomson implicitly differentiates between two types of moral cases:
-1. An obligation to help.
-2. No obligation to help, but encouragement to do so, with failure to help viewed unfavorably.
-
-I question whether this differentiation truly exists. Imagine the devil himself appears and offers you two choices: kill an innocent baby, or allow all of humanity to perish. The baby has a right to life, placing it in the first category. But what sense does it make to preserve the baby’s life at the cost of all humanity? The notion of “saving principles” in such a scenario—allowing the world to collapse while claiming moral purity—feels unsettlingly close to Dostoevsky’s Underground Man: “I say let the world go to hell, but I should always have my tea.”
-
-Some might find this example extreme. So let’s consider something more realistic: nuclear first strikes. Could there be cases where a nuclear first strike is morally justifiable? If an adversarial nation is on the verge of launching a devastating nuclear attack, is a preemptive strike justified? And if not, would the principle of restraint still be worth upholding in the face of annihilation? Is there any comfort in saying, “At least we stuck to our principles,” while our nation lies in ruins?
-
-Thus, I argue that the distinction between the two categories is tenuous. When stakes are high enough, everything becomes negotiable—even rights. There are no categorical rights or principles, only rules that hold as long as exceptions haven’t been identified.
-
-This argument doesn’t imply that all morally wrong acts become morally right under pressure. Rather, in extreme cases, actions like killing the baby or initiating a nuclear strike may indeed be morally justified. What is morally right, if not what we should always do and what society would universally endorse? A definition of morality that allows for exceptions fails to offer meaningful guidance.
-
-How does this relate to the abortion debate?
-
-Let’s set aside cases where the mother’s life is at risk and focus on situations where it isn’t. Thomson argues that the fetus has no right to use the mother’s body, just as a violinist has no right to use your kidney. In this framework, abortion is permissible—not morally wrong, but socially frowned upon.
-
-However, based on the reasoning above, the answer to whether the violinist has a right to your kidney (and whether abortion is justified) depends on the harm that refusing causes.
-
-So, what’s the answer? I don’t know.
-
-A few final notes: I’m not a fan of utilitarianism, though my argument here may have a utilitarian undertone. Perhaps virtue ethics could accommodate this line of thinking, but it’s debatable. The example of the devil is clearly unrealistic, yet the nuclear analogy is more grounded and addresses a real dilemma. As for abortion, I find the bodily autonomy argument less compelling and instead prefer to explore the question of personhood. I wonder, too, if there’s a strong counterargument against this “moral inflation,” where scaling up the stakes increasingly blurs ethical distinctions
-{{< /poem >}}
-
 
 {{< poem >}}
 I like feeling real. I like feeling like I exist. I dislike feeling fake. I dislike non existence.
@@ -334,11 +306,11 @@ I like being alone, just me and my thoughts bouncing back and forth, more me les
 I dislike being accompanied, articulated thoughts bouncing between us, more something else less me.
 But alone, I am so lonely.
 
-I am afraid of being less, I was afraid as child swearing to never stop playing with Lego, I was afraid as a teen vowing to become a cs pro, I am afraid now of how I'll loose myself next.
+I am afraid of being less, I was afraid as a child swearing to never stop playing with Lego, I was afraid as a teen vowing to become a cs pro, I am afraid now of how I'll lose myself next.
 
 I fear death, not for what it is, but what it stands for, non existence, the total complete erasure of all what is me. I fear not the erasure, but what is left.
 
-Not for others sake, but for the ghost of mine.
+Not for others' sake, but for the ghost of mine.
 {{< /poem >}}
 
 
@@ -363,7 +335,7 @@ The I, a hypnotic cynic swirl collapsing in itself.
 
 
 {{< poem >}}
-A masturbatory baffoon,
+A masturbatory buffoon,
   Cried out the moon,
     He wished he was a baboon.
 {{< /poem >}}
@@ -426,11 +398,6 @@ Spinning, slowing -- seeking what's yet to be found.
 
 
 {{< poem >}}
-Lord Jesus Christ, betrayed by Judas, who died on the cross, leader of the twelve apostles, miracle worker and salvation of humanity, Son of God, have mercy on me, I am a sinner. You see all I have done, I lay it before Your feet; take it upon me. If my heart is hardened, un-harden it, please, I beg You. I give You my everything, whatever You want, I’ll drop everything. I’ll become a monk, just give me a sign. No, I am sorry for my transgression, Lord, please change my heart, change my fate, so that it will lead to You. Look inside my heart, it is open to You; if it’s not, strike me down. Please let me see a spark of divinity. If I am not worthy, I understand. Tell me what to do to become worthy. I surrender everything to You. Please tell me what to do, and I will praise Your name forever.
-{{< /poem >}}
-
-
-{{< poem >}}
 The throat dry,
 Shivers in my stomach.
 No focus.
@@ -475,11 +442,11 @@ Above the walls, metal fences rise, sometimes with additional barbed wire.
 
 
 {{< poem >}}
-Dreamt in my nebelous state,
+Dreamt in my nebulous state,
 The wagon moved up and down the rail,
-A wiggle -- An lightning up,
+A wiggle -- A lightning up,
 The Universe blinks.
-A Signale for me.
+A signal for me.
 The Purview mine, mine alone.
 Staring back,
 Is it me?
@@ -554,7 +521,7 @@ This thought leads to a disconnection with the outer world, an indifference towa
 Which is not necessarily bad in itself, but if the outer world is the only thing, then there is nothing left, nothing at all.
 And I wonder if my inner world has enough? Enough to care?
 There is a tiny Glimmer in it, a world beyond the outer and the inner, but it shines dim.
-Is it brigh enough? To see proper and clear?
+Is it bright enough? To see proper and clear?
 
 {{< /poem >}}
 
@@ -703,7 +670,7 @@ getunkt in Teer.
 Ein Flügelschlag, 
      das Laub schwebt,
 dann noch einer,
-       ein Tonado aus welkem Laub.
+       der Boden bebt.
 Dann ist er da.
 
 Er setzt sich auf den dünnsten Zweig.
@@ -712,7 +679,48 @@ Er setzt sich auf den dünnsten Zweig.
                Der Baum droht zu kippen.
 
 Die Spatzen fliehen.
-
-
 {{< /poem >}}
 
+
+
+{{< poem >}}
+<h3>The Masses</h3>
+
+They yearn and crave in agony,  
+Screams of pain for  
+  equality and morality.  
+Puppets so desperate to mimic their Puppeteer.
+
+Oh, don't you realize?  
+  How free you could be?
+{{< /poem >}}
+
+
+{{< poem >}}
+There is a hole in my sock,  
+Where the largest toe is at.  
+I put my finger through  
+And feel the cold air.
+
+There are several, actually.  
+From one hole to the next,  
+  my finger hops.
+
+Circling and sniffing,  
+My prey.  
+The finger high in the air,  
+I feel the smell.
+
+And I attack,  
+  I growl,  
+    I pounce,  
+And attack, the maw snaps.
+
+But the hole blocks my path,  
+No more space than two fingers.  
+My mouth full of dirt,  
+I hear a squeak,  
+A tiny wind.
+
+My maw full of dirt.
+{{< /poem >}}
