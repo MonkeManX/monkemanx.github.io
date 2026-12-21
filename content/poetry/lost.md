@@ -692,7 +692,8 @@ Screams of pain for
 Puppets so desperate to mimic their Puppeteer.
 
 Oh, don't you realize?  
-  How free you could be?
+    The cruelty of it all?
+        And how free you could be?
 {{< /poem >}}
 
 
@@ -707,14 +708,13 @@ From one hole to the next,
   my finger hops.
 
 Circling and sniffing,  
-My prey.  
 The finger high in the air,  
 I feel the smell.
 
 And I attack,  
   I growl,  
     I pounce,  
-And attack, the maw snaps.
+the maw snaps.
 
 But the hole blocks my path,  
 No more space than two fingers.  
@@ -722,5 +722,5 @@ My mouth full of dirt,
 I hear a squeak,  
 A tiny wind.
 
-My maw full of dirt.
+A dog's justice could never have been the same as yours.
 {{< /poem >}}
