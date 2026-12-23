@@ -5,7 +5,7 @@ date: 2024-07-10
 
 Lost and incomplete data, in varying states of decomposition, that doesn't belong anywhere else.
 
-{{< poem >}}
+{{< poem title="Momentarily Together" >}}
 Momentarily Together.
     Like two leaves blown in the wind, swirling together in a beautiful dance, before parting forever, to never see each other again.
 Momentarily Together.
@@ -167,9 +167,7 @@ Ich schau zurück und sag das stimmt nicht.
 {{< /poem >}}
 
 
-{{< poem >}}
-Friends
-
+{{< poem title="Friends" >}}
 Poland, Germany, Algeria, England, Bulgaria all over the world.
 Connected through more than device alone;
 
@@ -266,7 +264,7 @@ O, what sorrow this must be.
 
 <a name="watching">
 </a>
-{{< poem >}}
+{{< poem title="I see them Watching" >}}
 They see me standing and wink,
 I try to hide, why?
 Too Late.
@@ -284,8 +282,6 @@ Playing a tune.
 I am a fucking robot,
 I watch myself--
 Total loss of control.
-
- ~ 'I see them Watching'
 {{< /poem >}}
 
 
@@ -414,7 +410,7 @@ And why would I care about that?
 {{< /poem >}}
 
 
-{{< poem >}}
+{{< poem title="Namibia" >}}
 The landscape passes by,
 Small, scattered bushes.
 Trees no taller than two men.
@@ -436,8 +432,6 @@ Cameras in place,
 Signs warning of neighborhood watches.
 Even solitary houses are enclosed by walls of barbed wire.
 Above the walls, metal fences rise, sometimes with additional barbed wire.
-
-~ Namibia
 {{< /poem >}}
 
 
@@ -494,7 +488,7 @@ A merging of purpose, directed, focused at the divine.
 {{< /poem >}}
 
 
-{{< poem >}}
+{{< poem title="The grandparents garden" >}}
 
 Grounded and Pounded,
 I am pancake pressed on the grass,
@@ -502,9 +496,6 @@ The buzzing bees bring the sugar,
 A single crow a piece of butter,
 And from the trees in the sky, schwanken from left to right,
 I see flows the syrup.
-
-~ The grandparents garden
-
 {{< /poem >}}
 
 
@@ -526,7 +517,7 @@ Is it bright enough? To see proper and clear?
 {{< /poem >}}
 
 
-{{< poem >}}
+{{< poem title="Taking Up Space" >}}
 
 The droning of the bus.
 The smell of manure.
@@ -541,9 +532,6 @@ The sticky film of sweat.
 The taste of old chewing gum.
 
 A quiet delight.
-
-~ Taking Up Space
-
 {{< /poem >}}
 
 
@@ -562,10 +550,7 @@ But who is dying?
 {{< /poem >}}
 
 
-{{< poem >}}
-
-<b>The Sweetest Form of Misery</b>
-
+{{< poem title="The Sweetest Form of Misery" >}}
 They pierced the Sun on a Spear,
 For everyone to see,
 Trapped, imprisoned for all eternity,
@@ -605,10 +590,7 @@ That is who we are.
 {{< /poem >}}
  
 
-{{< poem >}}
-
-<h3>Thoughts are like clouds</h3>
-
+{{< poem title="Thoughts are like clouds" >}}
 Thoughts are like clouds.
 
 They form invisible, 
@@ -639,9 +621,7 @@ Thoughts are like clouds
 {{< /poem >}}
 
 
-{{< poem >}}
-<h3> Der Rabe</h3>
-
+{{< poem title="Der Rabe" >}}
 Im morgendlichen Nebel
 eine einsame Eiche.
 Ein uralter Riese.
@@ -683,9 +663,7 @@ Die Spatzen fliehen.
 
 
 
-{{< poem >}}
-<h3>The Masses</h3>
-
+{{< poem title="The Masses" >}}
 They yearn and crave in agony,  
 Screams of pain for  
   equality and morality.  
@@ -723,4 +701,48 @@ I hear a squeak,
 A tiny wind.
 
 A dog's justice could never have been the same as yours.
+{{< /poem >}}
+
+
+{{< poem pinned=true title="Stories we tell ourselves" date="2026-12-23" >}}
+False face to me,  
+False face to the world,  
+My skin,  
+a puzzle cast in lead.
+
+The pieces dissolved.  
+A puddle one must be,  
+to become a hazy dust  
+up in the air.
+
+I see your false face too.  
+The metal in your skin.  
+What might one be?  
+No, I wish to hear.
+
+Ah, you too forgot  
+to see your skin.  
+Too long asleep:  
+the sea, too, was given a name.
+
+Stories are like dreams  
+that were meant to be.  
+Like bubbles beneath the ice,  
+with nowhere left to rise.
+
+Carefully, bit by bit,  
+in a circle, the sugar  
+spins into a cloud upon a stick.  
+How heavy can this be?
+
+The moon, a torch  
+with which you try to see  
+through the tales you told,  
+while the world is what you wear.
+
+I too have slumbered far too long.  
+When I wake,  
+I exchange my worldly robe.  
+And yet.
+The world wears me.
 {{< /poem >}}

@@ -18,8 +18,24 @@
 
 
   <!--To pin something, set in the article or though in the front matter "pinned: true"-->
+  <!--To pin a single poem, add pinned=true to its poem shortcode-->
   <h2> Pinned </h2>
   <ul class="pinned-list">
+    {{ range $page := where .Site.RegularPages "Section" "poetry" }}
+      {{ $rendered := $page.Content }}{{/* renders the page, so its poem shortcodes register their pins */}}
+      {{ range $poem := $page.Store.Get "pinnedPoems" }}
+        <li class="pinned-box">
+          <div class="pinned-title">
+            <a href="{{ $page.RelPermalink }}#{{ $poem.id }}">{{ $poem.title | default $page.Title }}</a>
+          </div>
+          {{ with $poem.date }}<div class="pinned-date">{{ time.Format "January 2, 2006" . }}</div>{{ end }}
+          <div class="pinned-content">
+            <pre class="pinned-poem">{{ trim $poem.text "\r\n" | safeHTML }}</pre>
+          </div>
+        </li>
+      {{ end }}
+    {{ end }}
+
     {{ range first 2 (where .Site.RegularPages "Params.pinned" true).ByPublishDate.Reverse }}
       <li class="pinned-box">
         <div class="pinned-title">

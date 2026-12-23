@@ -700,6 +700,11 @@ h1[id], h2[id], h3[id], h4[id], h5[id], h6[id] {
     font-size: 1em;
 }
 
+.pinned-poem {
+    white-space: pre-wrap; /* Keep the poem's line breaks and indentation */
+    margin: 0;
+}
+
 /* Tags - Positioned at bottom */
 .pinned-tags {
     margin-top: 10px;

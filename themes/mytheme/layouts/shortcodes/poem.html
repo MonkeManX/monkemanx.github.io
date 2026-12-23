@@ -1,6 +1,18 @@
-<div class="complete-container">
+{{- /*
+  To pin a poem to the homepage, add pinned=true to its shortcode.
+  Optional: title="..." (shown above the poem and in the pinned box)
+  and date="2026-12-23" (shown in the pinned box).
+*/ -}}
+{{- $id := printf "poem-%d" (add .Ordinal 1) -}}
+{{- if eq (printf "%v" (.Get "pinned")) "true" -}}
+  {{- .Page.Store.SetInMap "pinnedPoems" $id (dict "id" $id "title" (.Get "title") "date" (.Get "date") "text" .Inner) -}}
+{{- else -}}
+  {{- .Page.Store.DeleteInMap "pinnedPoems" $id -}}
+{{- end -}}
+<div class="complete-container" id="{{ $id }}">
   <div></div>
   <div class="p-container">
+    {{ with .Get "title" }}<div class="poem-title">{{ . }}</div>{{ end }}
     <pre class="poem-pre">
       {{ .Inner | safeHTML }}
     </pre>
@@ -23,6 +35,11 @@
     font-size: 16px;
     border-bottom: 2px solid #ccc; /* Add a bottom border to create separation */
     padding-bottom: 10px; /* Add space between the text and the border */
+}
+
+.poem-title {
+    font-size: 1.2em;
+    font-weight: bold;
 }
 
 .poem-pre {
