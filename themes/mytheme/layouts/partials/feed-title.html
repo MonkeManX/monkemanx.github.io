@@ -2,5 +2,6 @@
 {{- $names := dict "poetry" "Poetry" "tangled_thoughts" "Tangled Thoughts" "paper-summary" "Paper Summaries" -}}
 {{- $name := .Title -}}
 {{- if .IsSection }}{{ $name = index $names .Section | default .Title }}{{ end -}}
-{{- if .IsHome }}{{ return site.Title }}{{ end -}}
-{{- return printf "%s on %s" $name site.Title -}}
+{{- $title := printf "%s on %s" $name site.Title -}}
+{{- if .IsHome }}{{ $title = site.Title }}{{ end -}}
+{{- return $title -}}
