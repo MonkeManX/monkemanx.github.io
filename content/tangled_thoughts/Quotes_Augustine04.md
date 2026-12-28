@@ -1,7 +1,7 @@
 ---
 title: 'Inwards'
 date: 2026-01-16 08:00:00
-tags: ["quotes", "augustine"]
+tags: ["Quotes", "Augustine"]
 ---
 
 > By the Platonic books I was admonished to return into myself.18 With

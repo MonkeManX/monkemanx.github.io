@@ -1,7 +1,7 @@
 ---
 title: 'Incorporating Causal Prior Knowledge into Deep Neural Networks'
 date: 2026-12-16 14:00:00
-tags: ["paper-summary", "Causality", "Deep Learning"]
+tags: ["Paper-Summary", "Causality", "Deep Learning"]
 ---
 
 **Paper Title:** Incorporating Causal Prior Knowledge into Deep Neural Networks

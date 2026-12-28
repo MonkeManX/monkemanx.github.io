@@ -1,7 +1,7 @@
 ---
 title: 'Analog Printed Spiking Neuromorphic Circuit'
 date: 2025-06-29
-tags: ["paper-summary", "Neuromorphic"]
+tags: ["Paper-Summary", "Neuromorphic"]
 ---
 
 {{< info "Info" >}}

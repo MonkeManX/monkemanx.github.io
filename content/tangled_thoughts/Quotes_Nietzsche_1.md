@@ -1,7 +1,8 @@
 ---
-title: 'Nitzsche Worldview'
+title: 'Nietzsche Worldview'
 date: 2025-11-15 12:00:00
-tags: ["quotes", "Nitzsche"]
+tags: ["Quotes", "Nietzsche"]
+aliases: ["/tangled_thoughts/quotes_nitzsche_1/"]
 ---
 
 > Was ist gut? —  Alles, was das Gefühl der Macht, den Willen
@@ -17,4 +18,4 @@ tags: ["quotes", "Nitzsche"]
 > der That mit allen Missrathnen und Schwachen — das Christen­
 > thum . . .
 >
-> ~ Antichrist § 2, Nitzsche
+> ~ Antichrist § 2, Nietzsche

@@ -1,16 +1,16 @@
 ---
-title: 'Excersises for Formal Systems'
+title: 'Exercises for Formal Systems'
 date: 2026-11-24 16:00:00
 tags: ["Logic"]
 draft: True
 ---
 
-The following is a sheet of formal system excersises and their solutions. It is a mix of problems taken from old exams and practice sheets from the [KIT](https://www.kit.edu/english/) *"[Formale Systeme](https://formal.kastel.kit.edu/teaching/FormSysWS2627/)"* lecture.
+The following is a sheet of formal system exercises and their solutions. It is a mix of problems taken from old exams and practice sheets from the [KIT](https://www.kit.edu/english/) *"[Formale Systeme](https://formal.kastel.kit.edu/teaching/FormSysWS2627/)"* lecture.
 
 
 ## Exercises with Unconfirmed Solution
 
-This section contains only problems without official solutions, solution where checked using AI.
+This section contains only problems without official solutions, solutions were checked using AI.
 
 ### Exercise 1 (Propositional Logic)
 
@@ -259,7 +259,7 @@ This is precisely the definition of \\(g_n\\). Hence,
 
 Thus, the statement holds for all \\(n\in\mathbb{N}\\) by mathematical induction.
 
-📚Practise another induction proofTap to set up
+📚practice another induction proofTap to set up
 
 {{< /details >}}
 
@@ -1100,7 +1100,7 @@ Thus, an interpolant is:
 {{< /details >}}
 
 
-{{< details "Solution a)" "false" >}}
+{{< details "Solution b)" "false" >}}
 
 **Step 1: Identify the atoms to eliminate**
 
@@ -1133,7 +1133,7 @@ Thus, an interpolant is:
 
 ### Exercise 10 (Shannon-Graph)
 
-Given the following Shannon graph reduce it
+Given the following Shannon graph, reduce it
 
 {{< img src="/attachments/formsys/task_10_1.png" width="70%" >}}
 
@@ -1164,7 +1164,7 @@ $$
 
 {{< details "Solution" "false" >}}
 
-It is horn formula because we always only have one positive literal 
+It is a Horn formula because we always have at most one positive literal 
 
 $$
 (P \rightarrow 0)
@@ -1280,7 +1280,7 @@ $$
 A = \{f(g(a,x),g(y,b)),\ f(z,g(v,w)),\ f(g(x,a),g(v,b))\}
 $$
 
-How do we call \(\mu\)? 
+What do we call \(\mu\)? 
 
 
 {{< details "Solution" "false" >}}
@@ -1739,7 +1739,7 @@ b) Not everything that glitters is gold.
 
 Predicates: `gold(·)`, `glitters(·)`.
 
-c) Attack is the best defence.
+c) Attack is the best defense.
 
 Constant: `attack`
 

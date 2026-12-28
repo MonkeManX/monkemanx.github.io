@@ -2,7 +2,7 @@
 title: 'My Homelab Part 4: Wireguard VPN'
 updated: 2024-01-28 15:09:25Z
 date: 2024-01-19 11:31:55Z
-tags: ["homelab"]
+tags: ["Homelab"]
 ---
 
 Sometimes I need access to my home server to work on some configuration files or check the health of the server, but not always do I have physical access to my home server. One way to still get access to my server even when I am far away is through a VPN, which allows me to connect to my home network, and from the home network, I can then SSH into my home server.
@@ -56,7 +56,7 @@ After some time, you should be able to access the website of wg-easy with the UR
 There are multiple clients available cross-platform to connect to your VPN Server, including an Android/iOS app and a Windows/Linux client. To download a client, you can visit their [Official Website](https://www.wireguard.com/install/).
 
 To establish a VPN connection with your server, you first need to add the connection on the client. You can do that by pressing the `new` button on the wg-easy website.
-![2024-01-20_16-58.png](./attachments/2024-01-20_16-58.png)
+![2024-01-20_16-58.png](/attachments/2024-01-20_16-58.png)
 After giving your connection a name, you can either download the config file and send it to your client device or scan the QR code.
 
 There are two additional things to keep in mind when trying to connect to your VPN Server:
@@ -67,7 +67,7 @@ There are two additional things to keep in mind when trying to connect to your V
 		```sh
 		Get-NetIPInterface | ft interfacealias,forwarding,weakhostsend
 		```
-	4. To disable it, use the following command:
+	3. To disable it, use the following command:
 		```sh
 		netsh interface ipv4 set interface "Ethernet 2" weakhostreceive=disable
 		``` 

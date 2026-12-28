@@ -25,7 +25,7 @@ The purpose of the course is one thing and one thing only: learning the Vipassan
 {{< /warning >}}
 
 
-## 0. Background: How did I come to meditation
+## 0. Background: How did I come to meditation?
 
 Skip this section if you are not interested in how I came to meditation and then to this 10-day course.
 
@@ -102,7 +102,7 @@ As far as I can tell, the form serves several purposes:
 
 1. It emphasizes seriousness. Like the warning at the beginning of this article, they want to make sure you understand what you are getting into, that this is something intense and not just a casual activity.
 2. The act of signing reinforces *Adhiṭṭhāna* (strong determination). It is a commitment to yourself: “No matter what happens, I will stay for the full 10 days.”
-3. The rules themselves exist to support the practice. Overall they seem sensible and helpful for Vipassana meditation, they are partly explaiend in the evening discoursed durign the retreat.
+3. The rules themselves exist to support the practice. Overall they seem sensible and helpful for Vipassana meditation, they are partly explained in the evening discourses during the retreat.
 4. It helps filter participants. People who are mentally very unstable, recently experienced severe trauma, or have substance abuse issues may be excluded. This is because Vipassana should be practiced with a relatively stable and tranquil mind.
 5. It provides context for the teacher. During the course, you will have time to ask questions about the technique. The form can help the teacher understand your background. For example, before attending the retreat, I practiced using *The Mind Illuminated*, which involves counting breaths. Since this is not done in Goenka-style meditation, I had difficulty letting go of that habit, something that was useful for the teacher to know.
 

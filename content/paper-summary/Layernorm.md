@@ -1,7 +1,7 @@
 ---
 title: 'Layer Normalization'
 date: 2025-10-23 07:00:00
-tags: ["paper-summary", "Deep Learning"]
+tags: ["Paper-Summary", "Deep Learning"]
 ---
 
 **Paper Title:** Layer Normalization

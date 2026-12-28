@@ -3,7 +3,7 @@ title: Society
 date: 2024-11-04
 ---
 
-I lied -— I switched from Debian to NixOS because the SSD with Debian on it failed. Also, I couldn’t resist the allure of managing everything through one unified configuration file.
+I lied — I switched from Debian to NixOS because the SSD with Debian on it failed. Also, I couldn’t resist the allure of managing everything through one unified configuration file.
 
 {{< rawhtml >}}
 <figure>

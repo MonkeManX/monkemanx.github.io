@@ -12,14 +12,14 @@
   <h1>Writing on "{{ .Title }}"</h1>
   These are all the writings that I tagged with "{{ .Title }}". If you want to see more writings on a specific topic, check out the <a href="/tags/">tags page</a>.
   <div class="combined-div">
-    <h2>Drafts</h2>
+    {{ with where .Pages "Draft" true }}
+      <h2>Drafts</h2>
       <ul class="list-ul">
-        {{ range .Pages }}
-          {{ if .Draft }}
-            {{ partial "list_element.html" . }}
-          {{ end }}
+        {{ range . }}
+          {{ partial "list_element.html" . }}
         {{ end }}
       </ul>
+    {{ end }}
 
     {{ $currentYear := "" }}
     {{ range .Pages.ByPublishDate.Reverse }}
@@ -85,14 +85,14 @@
     {{ end }}
 
     {{/* DRAFTS SECTION (only shown when built with --buildDrafts — draft pages aren't in .Pages otherwise) */}}
+    {{ with where .Pages "Draft" true }}
       <h2>Drafts</h2>
       <ul class="list-ul">
-        {{ range .Pages }}
-          {{ if .Draft }}
-            {{ partial "list_element.html" . }}
-          {{ end }}
+        {{ range . }}
+          {{ partial "list_element.html" . }}
         {{ end }}
       </ul>
+    {{ end }}
 
     {{/* PUBLISHED POSTS SECTION */}}
     {{ $currentYear := "" }}

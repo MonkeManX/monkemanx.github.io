@@ -1,7 +1,7 @@
 ---
 title: 'Same, Augustine, Same'
 date: 2025-12-17 15:00:00
-tags: ["quotes", "augustine"]
+tags: ["Quotes", "Augustine"]
 ---
 
 > By your mercy our worldly activities always
@@ -11,7 +11,7 @@ tags: ["quotes", "augustine"]
 > although that is what we said, we did not give up those activities. There was no
 > certain source of light which we could grasp after we had abandoned them.
 >
-> myself was exceedingly astonished as I anxiously reflected how long a
+> I myself was exceedingly astonished as I anxiously reflected how long a
 > time had elapsed since the nineteenth year of my life, when I began to burn with
 > a zeal for wisdom, planning that when I had found it I would abandon all the
 > empty hopes and lying follies of hollow ambitions. And here I was already thirty,

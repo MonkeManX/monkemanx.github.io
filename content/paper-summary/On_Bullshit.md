@@ -1,7 +1,7 @@
 ---
 title: 'On Bullshit'
 date: 2025-12-02 14:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** On Bullshit

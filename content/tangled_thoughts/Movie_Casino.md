@@ -6,4 +6,4 @@ tags: ["Movie"]
 
 {{< thought_image image="/attachments/casino-1995-movie-review.png" >}}
 
-I love movies that are stylized like that —- the old-school music playing, the voiceover narration —- the vibe. What do we learn? Never fuck a BPD women. 8.5/10.
+I love movies that are stylized like that — the old-school music playing, the voiceover narration — the vibe. What do we learn? Never fuck a BPD woman. 8.5/10.

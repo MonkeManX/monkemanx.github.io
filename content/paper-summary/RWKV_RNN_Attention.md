@@ -1,7 +1,7 @@
 ---
 title: 'RWKV: Reinventing RNNs for the Transformer Era'
 date: 2025-06-26 18:00:00
-tags: ["paper-summary", "LLM"]
+tags: ["Paper-Summary", "LLM"]
 ---
 
 **Paper Title:** RWKV: Reinventing RNNs for the Transformer Era    

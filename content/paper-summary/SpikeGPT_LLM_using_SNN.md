@@ -1,7 +1,7 @@
 ---
 title: "SpikeGPT: Generative Pre-trained Language Model with Spiking Neural Networks"
 date: 2025-06-25 10:00:00
-tags: ["paper-summary", "LLM", "Neuromorphic"]
+tags: ["Paper-Summary", "LLM", "Neuromorphic"]
 ---
 
 **Paper Title:** SpikeGPT: Generative Pre-trained Language Model with Spiking Neural Networks    

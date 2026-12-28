@@ -1,7 +1,7 @@
 ---
 title: 'On Seeing Beauty'
 date: 2025-05-11 12:00:00
-tags: ["quotes", "Plotinus"]
+tags: ["Quotes", "Plotinus"]
 ---
 
 > How, then, can you see the kind of beauty that a good soul has?  

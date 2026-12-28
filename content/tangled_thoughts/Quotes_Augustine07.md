@@ -1,7 +1,7 @@
 ---
 title: 'Augustine on what was before God'
 date: 2026-02-19 12:00:00
-tags: ["quotes", "augustine"]
+tags: ["Quotes", "Augustine"]
 ---
 
 > See how full of old errors are those who say to us: ‘What was God doing

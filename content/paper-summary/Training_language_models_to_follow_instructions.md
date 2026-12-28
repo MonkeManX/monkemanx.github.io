@@ -2,7 +2,7 @@
 title: 'Training language models to follow instructions with human feedback'
 date: 2024-02-05 06:45:55Z
 created: 2024-02-01 08:49:27Z
-tags: ["paper-summary", "LLM", "Alignment"]
+tags: ["Paper-Summary", "LLM", "Alignment"]
 ---
 
 **Paper Title:** Training language models to follow instructions with human feedback  

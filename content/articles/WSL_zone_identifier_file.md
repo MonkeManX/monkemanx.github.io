@@ -1,7 +1,7 @@
 ---
 title: "Prevent 'Zone.Identifier' Files in WSL"
 date: 2024-11-04
-tags: ["linux"]
+tags: ["Linux"]
 ---
 
 If like me, you use WSL on Windows (yes, I know shame on me), you've probably encountered the issue where these annoying `Zone.Identifier` files are created whenever you download a file in Windows and copy it over to WSL.
@@ -41,11 +41,11 @@ for /f %%i in ('findstr /i . List.txt 2^>nul') do dism /online /norestart /add-p
 pause
 ```
 
-I can’t guarantee anything about this script, I found it online(source provided below).
+I can’t guarantee anything about this script, I found it online (source provided below).
 
 ## Registry Method
 
-You can also disable the creation of `.identifier` files via the Windows registry with the following command: `REG ADD "HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\Attachments" /v SaveZoneInformation /t REG_DWORD /d 1 /f`. Again, no guarantees—found this in a GitHub issue.
+You can also disable the creation of `Zone.Identifier` files via the Windows registry with the following command: `REG ADD "HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\Attachments" /v SaveZoneInformation /t REG_DWORD /d 1 /f`. Again, no guarantees—found this in a GitHub issue.
 
 ## Set WSL and Windows to the Same Security Level
 
@@ -62,7 +62,7 @@ Go to Control Panel -> `Network and Internet` -> `Internet Options` -> `Security
 </div>
 {{< /rawhtml >}}
 
-This should align the security levels of WSL and Windows, preventing new `.Identifier` files from being created.
+This should align the security levels of WSL and Windows, preventing new `Zone.Identifier` files from being created.
 
 ## The "I Gave Up" Method
 

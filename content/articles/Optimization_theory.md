@@ -284,7 +284,7 @@ is called the set of *possible valid/feasible solutions*, or simply the *valid/f
 
 > **Lemma** Existence of Solution   
 > 
-> Let \(K \neq \emptyset\) be *compact* and \(f : K \to \mathbb{R}\) *continuous*. Then has the the following optimization problem a global solution
+> Let \(K \neq \emptyset\) be *compact* and \(f : K \to \mathbb{R}\) *continuous*. Then the following optimization problem has a global solution
 >
 > $$
 (P) \quad \min f(x) \ \ \text{on} \ \ x \in K
@@ -292,7 +292,7 @@ $$
 
 A set is *compact*, if it is *closed* (i.e. it contains all of its limits points) and *bounded* (i.e. it has a boundary).
 
-A function is *continuous*, if the function is a single unbroken curve. A function is continious if it is a composition of continious functions.
+A function is *continuous*, if the function is a single unbroken curve. A function is continuous if it is a composition of continuous functions.
 
 
 ### 2.2 Transformation into Canonical Form
@@ -1523,7 +1523,7 @@ x_5
 \end{pmatrix}
 $$
 
-This system of equations is in the form for Gaussian elimination. The variables \(x_1, x_2\) are free variables, while \(x_3, x_4, x_5\) are dependent variables. By setting the free variables to zero, we obtain the basic solution \( Z = (0, 0, 120, 700, 520)^T \), which is the first corner of our polyhedron.
+This system of equations is in the form suitable for Gaussian elimination. The variables \(x_1, x_2\) are free variables, while \(x_3, x_4, x_5\) are dependent variables. By setting the free variables to zero, we obtain the basic solution \( Z = (0, 0, 120, 700, 520)^T \), which is the first corner of our polyhedron.
 
 We can now represent this in the form of a table, where the first row contains the function we want to minimize, followed by the constraints. The pivot entry is the one from which we perform the Gaussian elimination:
 
@@ -2599,7 +2599,7 @@ $$
 
 **Task:** Show that:  
 a) The set \( P = \text{conv}\{(1, 3), (2, 0), (4, 2), (2, 6)\} \) is a polyhedron.  
-b) The set \( K = \{(x, y) : (x, y) = r (\cos(\phi), \sin(\phi)), r \geq 0, -\frac{\pi}{4} \leq \phi \leq \frac{\pi}{2}\} \) is a finite generated cone.
+b) The set \( K = \{(x, y) : (x, y) = r (\cos(\phi), \sin(\phi)), r \geq 0, -\frac{\pi}{4} \leq \phi \leq \frac{\pi}{2}\} \) is a finitely generated cone.
 
 {{< details "Solution a)" "false" >}}
 
@@ -2610,7 +2610,7 @@ P = \{x \in \mathbb{R}^2 : Ax \geq b\}
 $$
 
 In other words, \(P\) can be represented as the intersection of finitely many half-spaces.  
-We can display the set \(M\) and its convex hull graphically:
+We can display the points and their convex hull graphically:
 
 {{< rawhtml >}}
 <figure>
@@ -2655,7 +2655,7 @@ Thus, we have a polyhedron.
 
 {{< details "Solution b)" "false" >}}
 
-If \(K\) is a finite generated cone, then there exists a matrix \(U\) such that \( K = \{ U \lambda : \lambda \geq 0 \} \), which means the set of all points is a linear combination of the columns in \(U\) that are non-negative.
+If \(K\) is a finitely generated cone, then there exists a matrix \(U\) such that \( K = \{ U \lambda : \lambda \geq 0 \} \), which means the set of all points is a linear combination of the columns in \(U\) that are non-negative.
 
 Let \( I = [-\frac{\pi}{4}, \frac{\pi}{2}] \). We can then write:
 
@@ -2903,7 +2903,7 @@ Thus, the function \( g(x) \) is convex.
 
 The Slater condition is:
 
-(i) \( Rg(A) = m \leq n \)  
+(i) \( rank(A) = m \leq n \)  
 (ii) There exists \( x' \in \mathbb{R}^n \) such that \( A x' = b \) and \( g_i(x') < 0 \).
 
 We do not have any condition of the form \( A x = b \), so we only need to check the second condition.
@@ -2952,7 +2952,7 @@ $$
 L_+(u) = -u + \inf[(2u - 1)x] =
 \begin{cases}
 -u, \quad 2u - 1 \geq 0 \\
--\infty, \quad 2u - 1 > 0
+-\infty, \quad 2u - 1 < 0
 \end{cases}
 $$
 
@@ -3056,7 +3056,7 @@ $$
 \end{pmatrix}
 $$
 
-Since the Hessian matrix is semi-positive definite, \( h_2 \) is convex. Furthermore, both \( h_1 \) and the exponential function \( e^x \) are convex, and the composition of convex functions is convex. Hence, \( f(x) = e^{x_1^2 + (x_2 - 1)^2} \) is convex.
+Since the Hessian matrix is positive semi-definite, \( h_2 \) is convex. Furthermore, both \( h_1 \) and the exponential function \( e^x \) are convex, and the composition of convex functions is convex. Hence, \( f(x) = e^{x_1^2 + (x_2 - 1)^2} \) is convex.
 
 {{< /details >}}
 
@@ -3114,7 +3114,7 @@ $$
 (P) \quad \text{Minimize} \ \ f(x) := x^T Q x + c^T x \ \ \text{on} \ \ M = \{x \in \mathbb{R}^n : x \geq 0, A x = b\}
 $$
 
-Where \(Q\) is any quadratic matrix.
+Where \(Q\) is any square matrix.
 
 {{< details "Interlude" "true">}}
 
@@ -3431,7 +3431,7 @@ Thus, if \( I = T(x^*) = \{ i_1, \dots, i_q \} \) with \( 1 \leq i_1 \leq \dots 
 \]
 
 > **Lemma**  
-> If (CQ2) is optimal, then (CQ1) also holds. So, \( \text{CQ2} \implies \text{CQ1} \).
+> If (CQ2) holds, then (CQ1) also holds. So, \( \text{CQ2} \implies \text{CQ1} \).
 
 > **Theorem**  
 > Let \( x^* \) be a local minimum of \( f \) on \( M \) and suppose (CQ2) holds. Additionally, let \( f \), \( g \), and \( h \) be twice continuously differentiable at \( x^* \). Then there exist \( u^*, v^* \) with \( u^* \geq 0 \) such that:  
@@ -3692,8 +3692,8 @@ $$
 L(x, y, v) = f(x, y) + vg(x,y) = x^2 + y^2 + vy^2 - v(x+1)(x-1)^2
 $$
 
-The CQ1 condition is then fulfilled when \(Rg(g'(x,y))\) is maximal.  
-If we derive \(g\), we obtain a \(1 \times 2\) matrix, meaning the minimum row/column rank is 1, and thus \(\max Rg(g'(x,y)) = 1\).
+The CQ1 condition is then fulfilled when \(rank(g'(x,y))\) is maximal.  
+If we derive \(g\), we obtain a \(1 \times 2\) matrix, meaning the minimum row/column rank is 1, and thus \(\max rank(g'(x,y)) = 1\).
 
 Thus, for CQ1 to be fulfilled, \(\nabla g(x,y) \neq 0\), meaning:
 
@@ -3849,7 +3849,7 @@ The vectors \(\nabla h_1(x^*)\) and \(\nabla h_2(x^*)\) are *linearly dependent*
 \text{rank } h(x^*) = 1 \neq 2 = K
 \]
 
-Hence, CQ1 is not fullfilled.
+Hence, CQ1 is not fulfilled.
 
 {{< /details >}}
 
@@ -4111,7 +4111,7 @@ The most use one can get from this article is to use it as a reference for theor
 
 ---
 
-Ressources:
+Resources:
 - The Lecture "Optimization Theory" by Andreas Kirsch
 - The Lecture "Optimization Theory" Martin Frank
 - The Book "Einführung in die Mathematische Optimierung" by Rainer Burkard and Uwe Zimmerman

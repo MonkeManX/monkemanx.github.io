@@ -12,9 +12,9 @@ This post is outdated, I do not use the theme specified in this post anymore.
 This post primarily serves as documentation for my website. Additionally, if someone finds something useful here, they are welcome to use it. The entire source code, including blog posts and their digital signatures, can be found on [GitHub](https://github.com/MonkeManX/monkemanx.github.io).
 
 I created my website using three main components:
-- **Server Host:** I utilize [Github-Pages](https://pages.github.com/) for hosting. I choose GitHub Pages, because they are free and it's really easy to upload files to it.
+- **Server Host:** I utilize [Github-Pages](https://pages.github.com/) for hosting. I chose GitHub Pages, because they are free and it's really easy to upload files to it.
 - **Website Framework:** The website is built using [Hugo](https://gohugo.io/), a static website generator. Hugo can generate a website from markdown files, making it really easy to add new content to the website.
-- **Website-Theme:** I choose the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme for my Website. Hugo offers all kinds of different [themes](https://github.com/topics/hugo-theme) one can use, I choose PaperMod since its simple and I like its look.
+- **Website-Theme:** I chose the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme for my Website. Hugo offers all kinds of different [themes](https://github.com/topics/hugo-theme) one can use, I chose PaperMod since it's simple and I like its look.
 
 One important disclaimer for those considering GitHub Pages: the repository must be public. If you prefer to use GitHub Pages with a private repository, you will need either GitHub Pro or Enterprise.
 
@@ -24,20 +24,20 @@ For a detailed guide on how to install Hugo, I recommend visiting the [official 
 
 On Debian and Debian-based Operating System, such as Ubuntu, you can install Hugo using the `apt` package manager. Open a terminal and type the following:
 ```sh
-sudo apt install hugo`
+sudo apt install hugo
 ```
 To verify the installed version of Hugo, you can use the following command:
 ```sh
 hugo version
 ```
-Keep in mind Debian, has a very slow release cycle. In my case, the installed version was not up-to-date, so I chose to uninstall it:
+Keep in mind Debian has a very slow release cycle. In my case, the installed version was not up-to-date, so I chose to uninstall it:
 ```sh
 sudo apt remove hugo
 ```
-Instead, I installed the latest Hugo version, by downloading the package directly from [GitHub]( https://github.com/gohugoio/hugo/releases ).
+Instead, I installed the latest Hugo version, by downloading the package directly from [GitHub](https://github.com/gohugoio/hugo/releases).
 
 For Windows users, Hugo can be installed using a package manager like *[choco](https://chocolatey.org/),* *scoop* or *winget*.
-For instance, to install Hugo via chocolate execute the following command: 
+For instance, to install Hugo via chocolatey execute the following command: 
 ```sh
 choco install hugo-extended
 ```
@@ -57,7 +57,7 @@ This ensures that the project configuration file is generated using a YAML forma
 
 Themes play a crucial role in determining the front-end design, overall appearance, and functionality of your website. They provide a collection of site layouts that make it easy to build a website. Numerous Hugo themes can be found on [GitHub](https://github.com/topics/hugo-theme).
 
-For my website, I choose the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme which features a clean modern design:
+For my website, I chose the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme which features a clean modern design:
 
 {{< rawhtml >}}
 <figure>
@@ -71,7 +71,7 @@ To install the PaperMod theme and ensure compatibility with GitHub Pages, use th
 git submodule add --depth=1 https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
 git submodule update --init --recursive
 ```
-If in the future you need to re clone your repository, remember to execute the second command again, s the submodule might not be included in the cloning process.
+If in the future you need to re-clone your repository, remember to execute the second command again, as the submodule might not be included in the cloning process.
 
 To update the theme, use the following command:
 ```sh
@@ -144,7 +144,7 @@ server:
       X-Frame-Options: DENY
       X-XSS-Protection: 1; mode=block
 ```
-For a more in depth guide on what these different configurations mean you can check out the awesome [cheat-sheet from owsap](https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html) on this topic.
+For a more in depth guide on what these different configurations mean you can check out the awesome [cheat-sheet from OWASP](https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html) on this topic.
 Another useful tool in combination with that is the following website: [security-header](https://securityheaders.com/?q=https%3A%2F%2Fmonkemanx.github.io%2F&followRedirects=on) which allows you to check if the HTTP headers of your website are really correctly configured.
 
 ## Params Settings
@@ -152,12 +152,12 @@ Another useful tool in combination with that is the following website: [security
 The following section is about the `params` section of the configuration file. If the `params` section doesn't exist, create it in the configuration file. Refer to my complete `hugo.yml` file for more details.
 
 Here are some other neat settings I found, some of them are from Hugo others are from my theme:
-- `howReadingTime: true`:  Provides an estimate of how long it would take to read each post.
+- `ShowReadingTime: true`:  Provides an estimate of how long it would take to read each post.
 - `ShowCodeCopyButtons: true`:  Allows copying of code from code blocks with a button press.
 - `ShowWordCount: true`:  Displays the number of words at the top of each post.
 - `ShowRssButtonInSectionTermList: true`:  Adds an RSS icon to the archive page.
 
-Refer to the [PapersMod variables](https://github.com/adityatelange/hugo-PaperMod/wiki/Variables) for additional settings.
+Refer to the [PaperMod variables](https://github.com/adityatelange/hugo-PaperMod/wiki/Variables) for additional settings.
 
 ## Menu
 
@@ -169,7 +169,7 @@ Finally, I adjusted the website menu by modifying the menu section. The example 
 </figure>
 {{< /rawhtml >}}
 
-To archive a menu like shown above, the first thing you need to do is add the following to the `hugo.yaml`:
+To achieve a menu like the one shown above, the first thing you need to do is add the following to the `hugo.yaml`:
 ```yml
 menu:
   main:
@@ -190,8 +190,8 @@ menu:
       url: archives
       weight: 40
 ```
-The `identifier` is a unique name for every item in the menu, the `url` describes the location the link in the menu leads to, keep in mind the URLs starts implicit already in the `content` folder.
-The weight `describes` the physical location of the menu, with it you can order the menus into a custom order.
+The `identifier` is a unique name for every item in the menu, the `url` describes the location the link in the menu leads to, keep in mind the URLs implicitly start in the `content` folder.
+The weight determines the position of the menu; with it you can order the menu items into a custom order.
 
 The `home`  button leads back to the homepage, which shows an overview of my recent blog posts:
 
@@ -217,7 +217,7 @@ The `tags` button leads to a site, where one can search for posts by tags:
 </figure>
 {{< /rawhtml >}}
 
-The `Archive` button leads to a site, which depicts all posted posts by time they were posted, you can see here an example:
+The `Archive` button leads to a site, which lists all posts by the time they were posted, you can see here an example:
 
 {{< rawhtml >}}
 <figure>
@@ -225,7 +225,7 @@ The `Archive` button leads to a site, which depicts all posted posts by time the
 </figure>
 {{< /rawhtml >}}
 
-For the archive site to work properly, you need to create a `archives.md` file in the `content` folder, with the following lines in it:
+For the archive site to work properly, you need to create an `archives.md` file in the `content` folder, with the following lines in it:
 ```md
 +++
 title = "Archive"
@@ -274,7 +274,7 @@ params:
   name: MonkeMan
   email: WiseServiceScholar@protonmail.com
   ShowRssButtonInSectionTermList: true
-  description: The Personel Blog of MonkeMan
+  description: The Personal Blog of MonkeMan
   keyword: ["blog"]
   ShowReadingTime: true
   ShowShareButtons: false
@@ -345,7 +345,7 @@ To add an image to a page, place the image in the static folder and reference it
 In the `frontmatter` of your markdown file you can change a bunch of setting on how the post will appear. Some useful settings include:
 - `tags`, If you want that your blog post are discoverable by tags
 - `hiddenInHomelist`, If you want to hide some blog post
-- `drafts`, set this to false for deployment, hugo doesn't build draft files to html sites.
+- `draft`, set this to false for deployment, hugo doesn't build draft files to html sites.
 
 Refer to [PaperMod Variables](https://github.com/adityatelange/hugo-PaperMod/wiki/Variables) for more front matter settings.
 
@@ -373,7 +373,7 @@ I wanted a shortcode which would allow me to use foldable markdown box:
 
 Here's a brief explanation of how it works:
 1. Shortcodes are stored in the `/layouts/shortcodes/` directory. The shortcode file, `details.html`, contains HTML and Hugo templating code. 
-2. Shortcodes can take parameters to customize their behavior. In the details shortcode, we use a parameters: `$summary` for the summary text.
+2. Shortcodes can take parameters to customize their behavior. In the details shortcode, we use a parameter: `$summary` for the summary text.
 3. To use the `details` shortcode, you include it in your markdown content with `\{\{< details ... >\}\}`(without the backslashes).
 
 {{< details "The full `details.html` code" >}}
@@ -433,7 +433,7 @@ And here I have more to say.
 
 ### Warning Shortcode
 
-Another shortcode I added was the warnings shortcode this is basically a red box with title and some kind of content:
+Another shortcode I added was the warning shortcode. This is basically a red box with title and some kind of content:
 {{< details "The full `warning.html` code" >}}
 ```html
 <!-- layouts/shortcodes/warning.html -->
@@ -464,7 +464,7 @@ Another shortcode I added was the warnings shortcode this is basically a red box
 
 In Hugo, adding captions to images can be achieved using custom render hooks. Here's a step-by-step guide:
 
-1. Edit the file(or create it) named `render-image.html` in the /`themes/PaperMod/layouts/_default/_markup` directory. Add the following custom code:
+1. Edit the file (or create it) named `render-image.html` in the /`themes/PaperMod/layouts/_default/_markup` directory. Add the following custom code:
     ```sh
     {{ if .Title }}
       <figure class="latex-figure">
@@ -479,9 +479,9 @@ In Hugo, adding captions to images can be achieved using custom render hooks. He
     ```
 2. Now, when you add an image in your markdown, you can include a caption using the `![Alt Text](Image URL "Caption")` syntax. For example:
     ```markdown
-    ![monke](/monke.jpg "test suopper cool caption")
+    ![monke](/monke.jpg "test super cool caption")
     ``` 
-    To add a image source to your Image:
+    To add an image source to your image:
     ```markdown
     ![monke](/monke.jpg "Test [source](https://google.com)")
     ``` 
@@ -489,7 +489,7 @@ In Hugo, adding captions to images can be achieved using custom render hooks. He
 
 ## HTML Content and custom CSS
 
-If you already have finished html files that you want to add to your blog, you can add them to your content folder liek your markdown files. In order for them to be dispalyed correctly you need to add a front-matter section:
+If you already have finished html files that you want to add to your blog, you can add them to your content folder like your markdown files. In order for them to be displayed correctly you need to add a front-matter section:
 ```html
 +++
 title = 'Title'
@@ -512,7 +512,7 @@ The last thing you need to do it to edit the front matter of the html file to wh
 title = 'title'
 date = 2023-12-22T00:32:40+01:00
 draft = true
-custom_css = "your_custom_cdd"
+custom_css = "your_custom_css"
 +++
 ```
 
@@ -520,7 +520,7 @@ custom_css = "your_custom_cdd"
 
 Adding comments or guest books to static sites, especially those hosted on platforms like GitHub Pages, can be challenging due to the lack of server-side processing like the lack of PHP or databases. I looked at some different options:
 1. **Self-Made Code:** Many traditional comment systems, like those using PHP, require server-side processing, which is not supported on GitHub Pages.
-2. **External Hosting:** Some third-party services offer comment systems that work with static sites. Examples of this are Disquis or Commento. But such sites have often times privacy concerns
+2. **External Hosting:** Some third-party services offer comment systems that work with static sites. Examples of this are Disqus or Commento. But such sites often have privacy concerns
 
 As such I didn't add any commenting feature to my website.
 

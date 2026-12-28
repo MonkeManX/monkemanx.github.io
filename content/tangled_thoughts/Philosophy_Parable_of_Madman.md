@@ -14,4 +14,4 @@ tags: ["Philosophy"]
 > 
 > It has been related further that on the same day the madman forced his way into several churches and there struck up his requiem aeternam deo. Led out and called to account, he is said always to have replied nothing but: "What after all are these churches now if they are not the tombs and sepulchers of God?"
 > 
-> ~ Friederic Nietzsche
+> ~ Friedrich Nietzsche

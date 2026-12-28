@@ -1,7 +1,7 @@
 ---
 title: 'Compute Trends Across Three Eras of Machine Learning'
 date: 2025-10-30 06:00:00
-tags: ["paper-summary"]
+tags: ["Paper-Summary"]
 ---
 
 **Paper Title:** Compute Trends Across Three Eras of Machine Learning

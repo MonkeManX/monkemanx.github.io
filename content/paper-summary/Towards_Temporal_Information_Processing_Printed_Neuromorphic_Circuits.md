@@ -1,7 +1,7 @@
 ---
 title: 'Towards Temporal Information Processing – Printed Neuromorphic Circuits with Learnable Filters'
 date: 2025-09-29 08:00:00
-tags: ["paper-summary", "Neuromorphic"]
+tags: ["Paper-Summary", "Neuromorphic"]
 ---
 
 **Paper Title:** Towards Temporal Information Processing – Printed Neuromorphic Circuits with Learnable Filters

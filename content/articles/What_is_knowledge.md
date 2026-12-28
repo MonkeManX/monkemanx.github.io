@@ -63,7 +63,7 @@ But this leads to another question: If we suspend judgment on everything, how do
 
 ## Arguments Against and For Skepticism
 
-**Moorean Shift(Dogmatist)**
+**Moorean Shift (Dogmatist)**
 One well-known counterargument to skepticism, put forward by G.E. Moore, is known as the *Moorean Shift*. Moore argues for the existence of external objects using a simple yet effective argument:
 
 > 1. Here is one hand.
@@ -73,7 +73,7 @@ One well-known counterargument to skepticism, put forward by G.E. Moore, is know
 
 A skeptic might claim that one cannot truly know they have hands, but Moore essentially reverses the burden of proof onto the skeptic. If common sense tells us that our hands exist, then it is the skeptic—not Moore—who must provide evidence to challenge this. In other words, the burden of proof lies with the party disputing the common sense or the "null hypothesis."
 
-**Inference to the Best Explanation(Abductive)**
+**Inference to the Best Explanation (Abductive)**
 This argument, championed by Bertrand Russell, acknowledges the skeptic’s point that sense data might be misleading or distinct from reality. However, Russell argues that just because something cannot be proven with absolute certainty does not mean we cannot rationally infer its existence.
 
 Russell posits that the simplest hypothesis is often the most reasonable to believe. The hypothesis that external objects exist is simpler than the idea that we are dreaming or are brains in vats.
@@ -119,7 +119,7 @@ He continues by claiming that human errors arise because God gave us free will, 
 
 ## Empiricism of John Locke
 
-John Locke worked on his theory for 20 years, aiming to challenge Descartes and address the issue of *finding the boundaries between opinion and knowledge*. His approach was based on the *historical plain* method.
+John Locke worked on his theory for 20 years, aiming to challenge Descartes and address the issue of *finding the boundaries between opinion and knowledge*. His approach was based on the *historical, plain* method.
 
 Rationalists claim that humans possess innate ideas, which we can use to reason our way to a worldview. Locke disagreed with this. He first raised the objection that children often lack the ideas that rationalists claim all humans are born with. One might counter that children will eventually discover these truths as they mature, but this would make the idea of innate knowledge redundant.
 

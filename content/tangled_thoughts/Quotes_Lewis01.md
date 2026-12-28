@@ -1,7 +1,7 @@
 ---
 title: 'The Christian way'
 date: 2025-07-15 12:00:00
-tags: ["quotes", "C.S Lewis"]
+tags: ["Quotes", "C.S. Lewis"]
 ---
 
 > Christ says "Give me All. I don't want so much of
@@ -12,4 +12,4 @@ tags: ["quotes", "C.S Lewis"]
 > as well as the ones you think wicked—the whole outfit. I will give you a new self instead. In fact, I
 > will give you Myself: my own will shall become yours."
 >
-> ~ C.S Lewis, Is Christianity Hard Or Easy?, Mere Christianity
+> ~ C.S. Lewis, Is Christianity Hard Or Easy?, Mere Christianity

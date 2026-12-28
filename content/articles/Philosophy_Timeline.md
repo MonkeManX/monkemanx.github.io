@@ -6,7 +6,7 @@ tags: ["Philosophy"]
 
 {{< info "Info" >}}
 
-Disclaimer: I have not read the primary works of most philosophers on this list. If I have, I will list an review of their works under *articles*.
+Disclaimer: I have not read the primary works of most philosophers on this list. If I have, I will list a review of their works under *articles*.
 
 {{< /info >}}
 
@@ -77,7 +77,7 @@ Sophists would say they didn’t teach people *more true* knowledge but *more us
 
 
 **430 BC – [Plato](https://en.wikipedia.org/wiki/Plato)**<br>
-**Articles:** [What is Love?](/articles/symposium/), [Euthyphro Dilemma](/tangled_thoughts/philosophy_euthyphro_dillema/)<br>
+**Articles:** [What is Love?](/articles/symposium/), [Euthyphro Dilemma](/tangled_thoughts/philosophy_euthyphro_dilemma/)<br>
 **Summary:**<br>
 Student of Socrates. He founded the first philosophical academy, which, in some form, survived for around 900 years.
 Like Empedocles and Democritus, Plato thought that everything in the sensory world is in constant flux, but that there is still something infinite and unchangeable. For Plato, this unchanging reality was the *Forms* — leading to his famous *Theory of Forms*.
@@ -134,7 +134,7 @@ On death, Epicurus famously said: *"Death is nothing to us, since when we are, d
 They believed in the existence of gods, but thought that the gods had no concern for the material world — they existed apart from human affairs.
 
 
-**270 BC – [Neoplatonism](https://en.wikipedia.org/wiki/Neoplatonism)**:<br>
+**270 CE – [Neoplatonism](https://en.wikipedia.org/wiki/Neoplatonism)**:<br>
 **Key Figures:** [Plotinus](https://en.wikipedia.org/wiki/Plotinus), [Porphyry](https://en.wikipedia.org/wiki/Porphyry_of_Tyre)<br>
 **Articles:** [Nature of God](/articles/nature_of_god/)<br>
 **Summary:**<br>
@@ -209,7 +209,7 @@ One can think of Luther's ideas as a radicalization of Saint Augustine's thought
 Luther shifted Christian doctrine from a focus on works to an incorruptible faith: salvation came not through actions, but through a change in the soul infused by God. It was no longer necessary to go to a priest to receive salvation; instead, he introduced the concept of the *priesthood of all believers*.
 Through this doctrine, Luther was the first to move away from the corporate and communal identity of people toward a more individualistic one. This paved the way for later Enlightenment thinkers, shifting moral responsibility from the group to the individual — a trajectory that eventually led to the modern concept of human rights. Luther stands as a bridge between the medieval scholastic static-self and the modern idea of the rights of man.
 
-**1599 CE – [Thomas Hobbes](https://en.wikipedia.org/wiki/Thomas_Hobbes)**<br>
+**1588 CE – [Thomas Hobbes](https://en.wikipedia.org/wiki/Thomas_Hobbes)**<br>
 **Articles:** [Selected Chapters of Hobbes' *Leviathan*](/paper-summary/leviathan/)<br>
 **Summary:**<br>
 Most famous for writing *Leviathan*, in which he argues about the nature of government and society. Hobbes believed the natural state of humanity is chaos — a *"war of all against all."* Only through the establishment of an absolute sovereign, to whom all power is transferred, can peace and order be maintained.
@@ -248,7 +248,7 @@ God is intimately present within our consciousness and calls forth all the ideas
 
 
 **1711 CE [David Hume](https://en.wikipedia.org/wiki/David_Hume)**<br>
-**Articles:** [An Enquiry Concerning Human Understanding and Other Writings: Sceptical doubts](/paper-summary/enquiry_human_understanding/), [David Hume and Empiricism](/tangled_thoughts/hume/)<br>
+**Articles:** [An Enquiry Concerning Human Understanding and Other Writings: Sceptical doubts](/paper-summary/enquiry_human_understanding/), [David Hume and Empiricism](/tangled_thoughts/philosophy_philosophical_ramblings_hume/)<br>
 **Summary:**<br>
 Probably the greatest empiricist. Like Locke, he believed in *composite ideas*, arguing, for example, that things like angels do not exist independently but are combinations of simpler ideas like *man* and *wings*.
 Hume was very radical in his criticism of *metaphysical* and *religious* works, famously writing:
@@ -373,7 +373,7 @@ The philosophers most influenced by Schopenhauer include Nietzsche, Freud, and W
 The Modern Age, spanning roughly from 1800 to 1950.
 
 **1813 CE [Søren Kierkegaard](https://de.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard)**<br>
-**Media:** [Angels Egg (1985)](/tangled_thoughts/movie_angles_egg/)<br>
+**Media:** [Angel's Egg (1985)](/tangled_thoughts/movie_angels_egg/)<br>
 **Summary:**<br>
 A Christian existential philosopher and partly Romantic. Kierkegaard was less concerned with this world, as most Romantics were, and more focused on the next world — the world of God. Passion, for him, was not for its own sake, but for God and faith. He responded to the Enlightenment's failure to reconcile faith and reason by choosing faith. A strong critic of European culture, particularly what he called "Sunday Christianity," Kierkegaard believed that true Christianity cannot be turned on and off; its message is so powerful that it must permeate one's whole life. Faith for him was like water and fire with reason — incompatible. He didn’t consider objective truth or reason to be very important. Instead, he focused on the truth of how one should live. For Kierkegaard, living well was the most important thing.
 
@@ -414,14 +414,14 @@ Here Nietzsche says the natural motive of all living things, including humans, i
 And if there is no God and thus no salvation, then the only serious, worthwhile thing left is art—an attempt at worldly salvation.
 
 
-**1870 CE [John Stuart Mill](https://en.wikipedia.org/wiki/John_Stuart_Mill)**<br>
+**1806 CE [John Stuart Mill](https://en.wikipedia.org/wiki/John_Stuart_Mill)**<br>
 **Summary:**<br>
 Most widely known for developing the theory of *Utilitarianism*, the belief that what is moral is what maximizes happiness and minimizes suffering. In his work *On Liberty*, he argued that society should allow individuals the maximum possible freedom unless their actions harm others.
 
 
 **1889 CE [Martin Heidegger](https://en.wikipedia.org/wiki/Martin_Heidegger)**<br>
-**Media:** [My Dinner with Andre](/tangled_thoughts/dinner_with_andre/)<br>
-**Articles:** [The Eiffel Tower is NOT in Paris!](/articles/where_the_eiffel_tower_is_is_not_obejctive/)<br>
+**Media:** [My Dinner with Andre](/tangled_thoughts/movie_dinner_with_andre/)<br>
+**Articles:** [The Eiffel Tower is NOT in Paris!](/articles/where_the_eiffel_tower_is_is_not_objective/)<br>
 **Summary:**
 Although Heidegger himself was not an existentialist, existentialism can be seen as a child of his philosophy. He borrowed concepts from Kierkegaard but reformulated them in a unique way. Heidegger’s greatest work, *Being and Time*, focuses on the fundamental question: what does "being" mean? Instead of looking outward at the external world, he approached the problem by turning inward, focusing on human experience.
 
@@ -445,7 +445,7 @@ Thus, Heidegger suggests: it is not *what* you do that matters most, but *how* y
 
 
 **1905 CE [Jean-Paul Sartre](https://en.wikipedia.org/wiki/Jean-Paul_Sartre)**<br>
-**Media:** [Synecdoche, New York](/tangled_thoughts/synedoche_new_york/)<br>
+**Media:** Synecdoche, New York<br>
 **Summary:**<br>
 A French existentialist philosopher, Jean-Paul Sartre centered much of his work around a fundamental question: why is it that even when we are housed, fed, and comfortable, we still manage to feel dissatisfied with life?
 
@@ -493,7 +493,7 @@ This *revolt* or *rebellion* means doing things with the full knowledge that the
 
 ## Contemporary
 
-As defined, starting after the end of World War 2 or after the end of time of the major existentialist.
+As defined, starting after the end of World War 2, or after the era of the major existentialists.
 
 **1919 CE [G. E. M. Anscombe](https://en.wikipedia.org/wiki/G._E._M._Anscombe)**<br>
 **Articles:** [The Meaning of Ought](/articles/the_meaning_of_ought/)<br>
@@ -507,7 +507,7 @@ Famous for his theory of justice, Rawls argued that a just society would be one 
 
 
 
-## Less Relevant Philosopher
+## Less Relevant Philosophers
 
 **1646 CE [Gottfried Wilhelm Leibniz](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz)**<br>
 **Summary:**<br>
@@ -557,9 +557,9 @@ Finally, it must be said that Stirner’s philosophy struggles with the concept 
 ---
 
 References:
-- *Book: Sophies World*
+- *Book: Sophie's World*
 - *Podcast: Philosophize This!*
-- *Professor: Michaeal Sugrue*
+- *Professor: Michael Sugrue*
 - *Lecture at the KIT: "Introduction to Philosophy"*
 - *YouTube: UnsolicitedAdvice*
 - *TV: The Great Philosophers*

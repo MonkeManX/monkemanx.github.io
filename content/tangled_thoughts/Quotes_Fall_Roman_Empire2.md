@@ -17,7 +17,7 @@ tags: ["Quotes"]
 > But it has failed you, hasn't it?  
 > You are not prepared.  
 > Why?  
-> In all that talk did this this topic, death slip your minds?  
+> In all that talk did this topic, death slip your minds?  
 > Or did you know deep down that your wisdom would be helpless before this mystery of mysteries.  
 > But once you admit that, all other knowledge and skill only becomes trivial and meaningless.  
 > But then you would not have thought and read and talked and wondered.  

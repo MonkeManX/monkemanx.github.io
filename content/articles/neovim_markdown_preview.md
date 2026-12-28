@@ -10,7 +10,7 @@ This post isn't meant as an introduction to any of the topics discussed below. I
 
 ## Background
 
-(Neo)vim is, for the most part, the only editor I use for all my needs -— whether it's programming, editing configuration files, or taking notes. I write all of my notes in Markdown for several reasons: it's widely compatible, has easy-to-understand syntax, is very readable even without rendering, and, through various flavors, allows for additional functionality.
+(Neo)vim is, for the most part, the only editor I use for all my needs — whether it's programming, editing configuration files, or taking notes. I write all of my notes in Markdown for several reasons: it's widely compatible, has easy-to-understand syntax, is very readable even without rendering, and, through various flavors, allows for additional functionality.
 
 Even though Markdown is quite readable in plain text, it's helpful to render it for features like images and LaTeX. To do this, I use the Neovim plugin [Markdown Preview](https://github.com/iamcco/markdown-preview.nvim).
 

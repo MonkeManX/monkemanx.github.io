@@ -1,19 +1,19 @@
 ---
 title: 'On Zazen'
 date: 2026-12-23 16:00:00
-tags: ["quotes", "meditation", "zen"]
+tags: ["Quotes", "Meditation", "Zen"]
 ---
 
 
-> [...] There’s a quote from an ancient Zen text called the Eihei-koroku, where Zen master Dogen calls counting breaths a hinayana, or “small vehicle” practice. (Small vehicle practice is that done for one’s own benefit.) Dogen then quotes an ancestral teacher as saying, “It is better to have the mind of a wily fox than to follow the way of Hinayana self-control.”. [...]
+> [...] There’s a quote from an ancient Zen text called the Eihei-koroku, where Zen master Dogen calls counting breaths a hinayana, or “small vehicle” practice. (Small vehicle practice is that done for one’s own benefit.) Dogen then quotes an ancestral teacher as saying, “It is better to have the mind of a wily fox than to follow the way of Hinayana self-control.” [...]
 > 
-> So, it’s not that Dogen is saying we have be subject to wily fox mind because it’s taboo to use Hinayana self-control. He’s saying it’s better to risk having the mind of a wily fox in our zazen, and to tolerate the times when we get sucked into thinking, than it is to compromise our zazen by trying to control it. [...]
+> So, it’s not that Dogen is saying we have to be subject to wily fox mind because it’s taboo to use Hinayana self-control. He’s saying it’s better to risk having the mind of a wily fox in our zazen, and to tolerate the times when we get sucked into thinking, than it is to compromise our zazen by trying to control it. [...]
 > 
 > First, zazen has a positive effect on our lives because it’s a somatic, or embodied, practice. The most important thing is that we’re physically “just sitting” there. Even if you’re reliving last night’s TV show or worrying about all the stuff you need to get done, as long as you’re not actually doing anything but sitting there, at some level you are doing zazen. [...]
 > 
 > What tends to matter to us is what we consciously intend, consciously do, and consciously experience. Few of us believe settling our bodies into a posture and sitting still for a certain amount of time will magically transform us if we don’t also make some kind of mental and moral effort. Trusting the physical act of zazen to have a positive effect on us doesn’t seem scientific or rational. [...]
 > 
-> And yet, as Buddhism and modern science point out repeatedly, our conscious experience is only the tip of the iceberg of our whole being. It makes a big difference simply to take time out of your day to put everything aside and at least hold the intention to let yourself be instead of do. The physical enactment of calm sends a message to your subconscious and making time for zazen [...] sends a message to your internal worrier that it’s okay, things actually manageable. [...]
+> And yet, as Buddhism and modern science point out repeatedly, our conscious experience is only the tip of the iceberg of our whole being. It makes a big difference simply to take time out of your day to put everything aside and at least hold the intention to let yourself be instead of do. The physical enactment of calm sends a message to your subconscious and making time for zazen [...] sends a message to your internal worrier that it’s okay, things are actually manageable. [...]
 > 
 > The second reason zazen works is that, when we really pay attention, we realize thinking is doing. When we give up doing anything except just sitting there, in the process we give up thoughts. [...]
 > 

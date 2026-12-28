@@ -48,7 +48,7 @@ However, not all mathematical models are inherently useful. A model’s utility 
 
 Philosophy operates in a way similar to natural science. For instance, when we ask questions like *What is morality?*, philosophers develop models to explain it, such as [emotivism, naturalism, or realism](https://monkemanx.github.io/articles/what_is_morality/). These models are then tested against our existing beliefs and empirical evidence to assess how well they align with reality. Just as scientific models are imperfect and prone to errors, philosophical models have their own shortcomings. Emotivism, for example, struggles with the "Frege-Geach" problem, naturalism faces challenges highlighted by the "Open Question Argument," and realism has difficulty addressing how morality, as a property of the real world, accounts for its motivational aspect. While none of these models perfectly explain morality or are free from flaws, they serve as tools to approximate the truth, much like models in natural science.
 
-This perspective is important to me because of my journey into philosophy. When I was 14, I was inspired by the incredible book Sophie's World and developed an interest in philosophy. However, over time, I became disillusioned. Philosophy started to feel frustratingly stagnant—endless open questions debated for thousands of years, with countless proposed answers, none of which ever seemed definitive. It felt as though no progress was being made. But when I started viewing these answers as models—imperfect attempts to approximate the truth from different perspectives; philosophy became much more meaningful. Each model offers a unique lens through which to view the world, helping us understand it, and ourselves.
+This perspective is important to me because of my journey into philosophy. When I was 14, I was inspired by the incredible book Sophie's World and developed an interest in philosophy. However, over time, I became disillusioned. Philosophy started to feel frustratingly stagnant—endless open questions debated for thousands of years, with countless proposed answers, none of which ever seemed definitive. It felt as though no progress was being made. But when I started viewing these answers as models—imperfect attempts to approximate the truth from different perspectives—philosophy became much more meaningful. Each model offers a unique lens through which to view the world, helping us understand it, and ourselves.
 
 In a nutshell,
 
@@ -67,7 +67,7 @@ While I agree that falsifiability and verification are critical for meaningful t
 
 ---
 
-Ressources:
+Resources:
 - [Panpsychism](https://en.wikipedia.org/wiki/Panpsychism)
 - [Modern Panpsychism](https://en.wikipedia.org/wiki/Philip_Goff_(philosopher)#Panpsychism)
 - [More Logical Fallacies](https://en.wikipedia.org/wiki/List_of_fallacies)

@@ -26,7 +26,7 @@ How can they do this? First, I didn’t travel to Scotland with sightseeing as m
 {{< /details >}}
 
 
-A while ago, a friend of mine, someone I’ve known online for almost ten years, invited me to visit him in Scotland. The starting point for this invitation came when I told him I wanted to try mushrooms for the first time, but I was nervous and had no trip, sitter. He offered to be one for me. So, I accepted the invitation with the thought that we could hang out in person, and that I could also do a bit of sightseeing in his city, Edinburgh, and perhaps in Scotland more broadly.
+A while ago, a friend of mine, someone I’ve known online for almost ten years, invited me to visit him in Scotland. The starting point for this invitation came when I told him I wanted to try mushrooms for the first time, but I was nervous and had no trip sitter. He offered to be one for me. So, I accepted the invitation with the thought that we could hang out in person, and that I could also do a bit of sightseeing in his city, Edinburgh, and perhaps in Scotland more broadly.
 
 Since he didn’t have any strict appointments for a while, and I didn’t either, I looked up the cheapest direct flights from Stuttgart to Edinburgh. Most flights with Eurowings were around 300 euros, but I found one on July 30th, just a few days after his invitation, for only 60 euros, with the return flight on August 8th also 60 euros. So I booked them, and just a few days later, without much planning beyond my goal of spending time with him and doing some sightseeing, I was on my way to Edinburgh.
 
@@ -39,9 +39,9 @@ During the train ride I found myself in a particular mood. The main reason why I
 
 Thus, I began my philosophical inquiry, which I outlined in that article (though the system is not yet complete, I still want to build on Paul Tillich’s account of *Grund*, Nietzsche’s overcoming of *ressentiment*, and the Buddhist account of desire). And although I believe my argument in that article is sound, and on an intellectual level I hold to it, emotions do not always keep pace with reason. In other words, sometimes the emotional reality does not correspond to the intellectual reality.
 
-We all know this: we may rationally understand there is no reason to fear something, yet still we feel fear. That doesn’t mean it’s impossible to align thought and feeling. The first step in overcoming any problem is recognizing it intellectually, and then waiting for emotion to follow. For example, to overcome the fear of spiders we first have to reason that, at least here in germany, the fear is not valid (in Australia, of course, it might be a different story). With time, hopefully, the emotion follows.
+We all know this: we may rationally understand there is no reason to fear something, yet still we feel fear. That doesn’t mean it’s impossible to align thought and feeling. The first step in overcoming any problem is recognizing it intellectually, and then waiting for emotion to follow. For example, to overcome the fear of spiders we first have to reason that, at least here in Germany, the fear is not valid (in Australia, of course, it might be a different story). With time, hopefully, the emotion follows.
 
-Why do I explain all this? The reason I was in such a mood that morning was precisely because of this gap between intellect and feeling. Even though I know intellectually that all meaning and value are subjective (see my article [Where the Eiffel Tower Is Is Not Objective](/articles/where_the_eiffel_tower_is_is_not_obejctive/)), and that I myself choose [virtue as the good](/articles/how_to_live/), I couldn’t help but *feel* the meaningless of the object–subject world.
+Why do I explain all this? The reason I was in such a mood that morning was precisely because of this gap between intellect and feeling. Even though I know intellectually that all meaning and value are subjective (see my article [Where the Eiffel Tower Is Is Not Objective](/articles/where_the_eiffel_tower_is_is_not_objective/)), and that I myself choose [virtue as the good](/articles/how_to_live/), I couldn’t help but *feel* the meaninglessness of the object–subject world.
 
 I think the following words from a book I happened to be reading on the train sum it up well:
 
@@ -67,7 +67,7 @@ My friend was already waiting with his car in the parking lot. Unfortunately, be
 
 On the ride, he told me about the new UK age-restriction law on adult content ([see here](https://www.independent.co.uk/tech/uk-porn-age-verification-b2795354.html)). It doesn’t just affect pornographic sites, but also things like Discord channels. You now need to send in a picture of your ID to get access, or just use a VPN.
 
-When I arrived at his home it was already afternoon. We ordered some pizza and watched soem anime, and that was the day.
+When I arrived at his home it was already afternoon. We ordered some pizza and watched some anime, and that was the day.
 
 
 {{< img src="/attachments/scotland/IMG_20250730_185504551.jpg" width="100%" >}}
@@ -252,7 +252,7 @@ Not much to tell this day. We both got sick, probably from the Frankenstein pub 
 I watched the [LOTM](https://en.wikipedia.org/wiki/Lord_of_Mysteries) anime, which is really beautiful, and read the manhwa *Monster Child*. I love the story, also small ending spoiler, but I just want to merge into a little sphere and live happily forever inside it. *Henosis.*
 
 
-## Day 8: Pittlochry
+## Day 8: Pitlochry
 
 Even though I was still sick, I hadn’t seen much of Scotland beyond Edinburgh, so I wanted to get out one more time and explore the Highlands. At first I considered going to the Isle of Skye, but decided it was too far away. Instead, I chose Pitlochry, a small town in the middle of the Highlands, which would allow me to explore the region a bit.
 
@@ -264,7 +264,7 @@ Early in the morning I took the bus, as usual, into the center of Edinburgh. My 
 
 The first thing I did upon arriving was grab some lunch. Since I had never had fish and chips before, I decided to try it, it’s iconic in the United Kingdom. Honestly, I found it highly overrated: crispy, yes, but it tastes like all fried food and is rather bland.
 
-I then explored Pitlochry itself. The town has a very nice church, several distilleries, a huge dam with fish ladders, a theatre, and is generally very beautiful. I also checked out the neighboring forest, which has a short walk that includes a waterfall. Kinda neat, though I personally prefer my German forests, but it’s a short walk I would still recommend.
+I then explored Pitlochry itself. The town has a very nice church, several distilleries, a huge dam with fish ladders, a theater, and is generally very beautiful. I also checked out the neighboring forest, which has a short walk that includes a waterfall. Kinda neat, though I personally prefer my German forests, but it’s a short walk I would still recommend.
 
 For my place to stay, I booked a backpacker hotel that cost about 30 pounds a night. I was supposed to share a six-bed room with another guest, but they didn’t show up, so I had the whole room to myself. A funny coincidence: the Wi-Fi password was *“I love magic mushrooms.”*
 
@@ -289,7 +289,7 @@ The plan for the day was to hike Ben Vrackie. The whole trip up and down took ab
 
 That said, the landscape was absolutely beautiful. Finally, I felt like I was seeing something I couldn’t find in Germany. The mountain itself is bathed in a purple hue, and at the foot there’s a lovely little lake. I highly recommend it. Compared to other mountain climbs, it’s not particularly hard. I’ll let the images speak for the rest.
 
-After coming back down, I had lunch and bought some souvenirs for my parent: handmade soap and a wool scarf from Scotland. Then it was time to take the train back to Edinburgh.
+After coming back down, I had lunch and bought some souvenirs for my parents: handmade soap and a wool scarf from Scotland. Then it was time to take the train back to Edinburgh.
 
 
 {{< gallery2

@@ -1,7 +1,7 @@
 ---
 title: 'Deep Residual Learning for Image Recognition'
 date: 2025-10-28 07:00:00
-tags: ["paper-summary", "Deep Learning"]
+tags: ["Paper-Summary", "Deep Learning"]
 ---
 
 **Paper Title:** Deep Residual Learning for Image Recognition

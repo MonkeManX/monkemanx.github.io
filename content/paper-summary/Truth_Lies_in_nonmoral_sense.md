@@ -1,7 +1,7 @@
 ---
 title: 'On Truth and Lies in a Nonmoral Sense'
 date: 2026-01-10 10:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** On Truth and Lies in a Nonmoral Sense

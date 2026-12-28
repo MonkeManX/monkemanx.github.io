@@ -1,7 +1,7 @@
 ---
 title: 'Description Intellect'
 date: 2025-05-22 07:00:00
-tags: ["quotes", "Plotinus"]
+tags: ["Quotes", "Plotinus"]
 ---
 
 > Its [Intellect] blessedness is not acquired; rather, everything is in it eternally, and it is true eternity, which time imitates, moving around it along with Soul, dropping some things and picking up others. 

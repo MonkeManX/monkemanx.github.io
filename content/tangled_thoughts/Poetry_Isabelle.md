@@ -4,7 +4,7 @@ date: 2024-10-24
 tags: ["Poetry"]
 ---
 
-{{< poem>}}
+{{< poem >}}
 Isabel met an enormous bear,
 Isabel, Isabel, didn't care;
 The bear was hungry, the bear was ravenous,
@@ -30,12 +30,12 @@ But she turned the witch into milk and drank her.
 Isabel met a hideous giant,
 Isabel continued self reliant.
 The giant was hairy, the giant was horrid,
-He had one eye in the middle of his forhead.
+He had one eye in the middle of his forehead.
 Good morning, Isabel, the giant said,
 I'll grind your bones to make my bread.
 Isabel, Isabel, didn't worry,
 Isabel didn't scream or scurry.
-She nibled the zwieback that she always fed off,
+She nibbled the zwieback that she always fed off,
 And when it was gone, she cut the giant's head off.
 
 Isabel met a troublesome doctor,
@@ -68,5 +68,5 @@ That's how you banish a Bugaboo.
 Isabel did it and so can you!
 Boo to you!
 
-~ Adventures Of Isabel by Ogden Nash
+~ Adventures of Isabel by Ogden Nash
 {{< /poem >}}

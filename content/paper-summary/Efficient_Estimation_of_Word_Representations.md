@@ -1,7 +1,7 @@
 ---
 title: 'Efficient Estimation of Word Representations in Vector Space'
 date: 2024-02-02 06:45:29Z
-tags: ["paper-summary", "embedding"]
+tags: ["Paper-Summary", "Embedding"]
 ---
 
 **Paper Title:** Efficient Estimation of Word Representations in Vector Space  

@@ -2,10 +2,10 @@
 title: 'My Homelab Part 6: Syncthing'
 updated: 2024-01-28 17:51:53Z
 date: 2024-01-20 16:38:39Z
-tags: ["homelab"]
+tags: ["Homelab"]
 ---
 
-In this installment, I explore another valuable use case for my server - file synchronization between my various devices. This includes regular backups of the pictures taken on my phone, archiving important documents, and seamless access to notes across all devices for tasks like blogging, to-dos, projects, and university-related work. To accomplish this, I rely on the powerful capabilities of [synthing](https://syncthing.net/) a continuous file synchronization program.
+In this installment, I explore another valuable use case for my server - file synchronization between my various devices. This includes regular backups of the pictures taken on my phone, archiving important documents, and seamless access to notes across all devices for tasks like blogging, to-dos, projects, and university-related work. To accomplish this, I rely on the powerful capabilities of [syncthing](https://syncthing.net/) a continuous file synchronization program.
 
 Syncthing operates by synchronizing files between two or more devices, akin to the functionality of OneDrive synchronization on Windows. However, instead of storing files on a cloud server, Syncthing saves them locally on my home server. The software comes equipped with a user-friendly WebUI that facilitates easy management of file synchronization and connected devices.
 
@@ -18,7 +18,7 @@ Syncthing operates by synchronizing files between two or more devices, akin to t
 
 ## Installation
 
-For the installation process, I utilize Docker Compose with the following configuration in the `synthing-compose.yml` file:
+For the installation process, I utilize Docker Compose with the following configuration in the `syncthing-compose.yml` file:
 ```yml
 version: "3"
 services:
@@ -42,11 +42,11 @@ services:
 
 Remember to customize the Docker Compose file according to your preferences, particularly adjusting the `PUID` and `PGID` to match the owner ID of your Syncthing volume. To install and run the container, use the following command:
 ```sh
-docker compose -f synthing-compose.yml up -d
+docker compose -f syncthing-compose.yml up -d
 ```
-After installation, you can access the Syncthing WebUI using the URL: `http://<IP_Of_Your_Server>:Synthing_Port`.
+After installation, you can access the Syncthing WebUI using the URL: `http://<IP_Of_Your_Server>:Syncthing_Port`.
 
-## Configuration and Sychronization
+## Configuration and Synchronization
 
 For security, it's essential to set a password for the WebUI. Navigate to `Actions -> Settings -> GUI` and configure the GUI Authentication User and GUI Authentication Password fields.
 
@@ -68,7 +68,7 @@ Insert your phone's device ID in the provided field (find it in the Syncthing ap
 </figure>
 {{< /rawhtml >}}
 
-You should also add your server as device to your phone, this works very similar to how you did it above.
+You should also add your server as a device to your phone, this works very similarly to how you did it above.
 
 Create a synchronization target by pressing the "+" button, select the folder, and share it with your server.
 
@@ -91,14 +91,14 @@ That's it! Your phone pictures will now automatically upload to your server.
 
 ### Synchronize Computer with Server
 
-If you want to synchronize your Computer with your Server, you first need to install the [synthing software](https://syncthing.net/downloads/) on your computer.
+If you want to synchronize your Computer with your Server, you first need to install the [syncthing software](https://syncthing.net/downloads/) on your computer.
 
 And after that, just like with the phone you need to add your computer as device to the server and vice versa.
 Then you can again create a synchronization target.
 
 ### Things to keep in mind
 
-- **Synchronization Issues:** If you are sharing a folder among devices with different operating systems and disk formats, enable the `ignoring Permissions` setting in the `Advanced` settings section of your synchronization target.
+- **Synchronization issues:** If you are sharing a folder among devices with different operating systems and disk formats, enable the `Ignore Permissions` setting in the `Advanced` settings section of your synchronization target.
 
 {{< rawhtml >}}
 <figure>
@@ -113,4 +113,4 @@ For additional information, refer to the [Syncthing documentation](https://docs.
 ---
 References:
 - https://syncthing.net/
-- https://docs.syncthing .net/
+- https://docs.syncthing.net/

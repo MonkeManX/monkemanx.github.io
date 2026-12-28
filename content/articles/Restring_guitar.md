@@ -1,7 +1,7 @@
 ---
 title: 'Restring my Guitar'
 date: 2024-10-18
-tags: ["Music", "guitar"]
+tags: ["Music", "Guitar"]
 ---
 
 When I was a child, I regularly went to guitar practice, where I would sit with my guitar teacher and practice a variety of songs. My teacher had expertise in [Rumba flamenca](https://en.wikipedia.org/wiki/Rumba_flamenca) songs, which are fast Spanish pieces played fingerstyle rather than with chords. At that age, I was quite musically illiterate (I didn’t really listen to music), and since I had no suggestions for what to play, I mostly learned to play rumbas.
@@ -17,7 +17,7 @@ In my adolescence, around the age of 14, I stopped taking guitar lessons and, al
 
 Recently, about six months ago, I became more invested in music, deciding to actively listen to different genres, albums, and musicians. With this newfound interest came the desire to pick up my old guitar again. This time, instead of playing rumbas, I wanted to learn more contemporary songs I liked—mainly in the rock and classical genres.
 
-However, by now, the strings on my guitar were more than 10 years old and had significantly degraded. After playing for a while, I decided to restring the guitar, the results I want to show below.
+However, by now, the strings on my guitar were more than 10 years old and had significantly degraded. After playing for a while, I decided to restring the guitar. The results I want to show below.
 
 {{< rawhtml >}}
 <div style="display: flex; justify-content: center; gap: 10px;">
@@ -27,7 +27,7 @@ However, by now, the strings on my guitar were more than 10 years old and had si
             Your browser does not support this embedded video.
         </video>
         <figcaption style="text-align:center; margin-top: 10px;">
-            This videos shows my old strings, as you can see they are very much rusted and degraded.
+            This video shows my old strings, as you can see they are very much rusted and degraded.
         </figcaption>
     </figure>
     <figure style="text-align: center; margin: 0px">
@@ -36,7 +36,7 @@ However, by now, the strings on my guitar were more than 10 years old and had si
             Your browser does not support this embedded video.
         </video>
         <figcaption style="text-align:center; margin-top: 10px;">
-            This video shows my new strings in comparsion to the old string they look much nicer.
+            This video shows my new strings in comparison to the old strings; they look much nicer.
         </figcaption>
     </figure>
 </div>

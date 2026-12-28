@@ -68,7 +68,7 @@ tags: ["Quotes", "Philosophy", "Meditation", "Goenka"]
 > It started with these six sense doors."
 >
 >
-> ## Mind and matter <- Conciousness 
+> ## Mind and matter <- Consciousness 
 >
 > "Why this mind and matter, life started like this?
 >

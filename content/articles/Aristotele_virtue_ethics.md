@@ -11,7 +11,7 @@ I’m unhappy with this article. As such, the text needs to be reworked. Please 
 In this article, based on the book Nicomachean Ethics by Aristotle and the
 companion book from Cambridge, I aim to reconstruct the argument for virtue
 ethics from first principles, meaning from basic axioms, into a single, cohesive
-argument structure, which I failed to do so.
+argument structure, which I failed to do.
 
 The central thesis of this article is that by cultivating virtues, one attains a
 state of eudaimonia, a deep sense of happiness, which is equivalent to being
@@ -37,7 +37,7 @@ good is to be a goal.
 **Definition of "better":** When X and Y are goals, and X is for the sake of Y,
 then Y is better than X.
 
-- For instance, a carpenter will build a better house than a non, carpenter. Why?
+- For instance, a carpenter will build a better house than a non-carpenter. Why?
   Because while building the house, the carpenter performs actions and movements
   _for the sake of the house_. They understand the effects of their actions and
   choose them accordingly. It is because their actions are guided by the goal of
@@ -78,7 +78,7 @@ However, from a cognitive perspective, this statement holds significant
 validity.
 
 All actions we take, including our engagement in disciplines, are carried out
-and interpreted by us as humans. Fundamentally, humans are goal, seeking agents,
+and interpreted by us as humans. Fundamentally, humans are goal-seeking agents,
 as understood in the framework of reinforcement learning. Every action we
 perform has an underlying goal, no matter how trivial it may seem.
 
@@ -360,7 +360,7 @@ virtues, their respective vices, and the "golden mean" between the extremes.
 
 <figure>
 <img style="display: block; margin-left: auto; margin-right: auto; width: 60%" src="/attachments/Aristotelian-Virtues.png">
-</figcaption>
+
 </figure>
 {{< /rawhtml >}}
 

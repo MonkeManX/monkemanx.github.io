@@ -1,7 +1,7 @@
 ---
 title: Selected Chapters of Hobb's Book Leviathan
 date: 2024-12-07
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 {{< info "Info" >}}  

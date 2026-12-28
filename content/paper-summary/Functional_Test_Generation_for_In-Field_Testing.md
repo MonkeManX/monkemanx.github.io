@@ -1,7 +1,7 @@
 ---
 title: 'Functional Test Generation for In-Field Testing of Deep Learning Models with Test Storage Constraints'
 date: 2026-06-19 14:00:00
-tags: ["paper-summary", "Project-ATPG"]
+tags: ["Paper-Summary", "Project-ATPG"]
 ---
 
 **Paper Title:** Functional Test Generation for In-Field Testing of Deep Learning Models with Test Storage Constraints

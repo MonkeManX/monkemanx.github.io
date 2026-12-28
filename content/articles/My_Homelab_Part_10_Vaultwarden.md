@@ -2,7 +2,7 @@
 title: 'My Homelab Part 10: Vaultwarden'
 updated: 2024-01-29 09:37:21Z
 date: 2024-01-25 11:30:36Z
-tags: ["homelab"]
+tags: ["Homelab"]
 ---
 
 Vaultwarden is an unofficial implementation of the Bitwarden password manager. One of its primary advantages is its lower resource intensity for hosting compared to the official implementation, along with the support of a robust community.
@@ -27,7 +27,7 @@ Here's how Vaultwarden operates: the Vaultwarden software is hosted on your serv
 
 ## Installation
 
-As with my previous blog posts, I'll use Docker Compose to install Vaultwarden, employing the following Docker Compose file(vaultwarden-compose.yml):
+As with my previous blog posts, I'll use Docker Compose to install Vaultwarden, employing the following Docker Compose file (vaultwarden-compose.yml):
 ```yml
 version: '3'
 services:

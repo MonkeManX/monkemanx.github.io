@@ -1,7 +1,7 @@
 ---
 title: 'Selected Writings from Saint Augustine'
 date: 2026-07-23 14:00:00
-tags: ["paper-summary", "Philosophy", "Theology"]
+tags: ["Paper-Summary", "Philosophy", "Theology"]
 ---
 
 This summary and critic was created in the context of the seminar “Introduction to Saint Augustine,” which I attended at the *Karlsruhe Institute of Technology*. It is not a summary of a single work, but rather a summary of selected chapters from various works by him, such as *The City of God* or *Confession*.

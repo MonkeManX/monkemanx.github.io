@@ -1,7 +1,7 @@
 ---
 title: 'Virtues and Vices'
 date: 2026-01-13 10:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** Virtues and Vices

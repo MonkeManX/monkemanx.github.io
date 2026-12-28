@@ -1,7 +1,7 @@
 ---
 title: '‘Conspiracy Theory’ as a Tonkish Term: Some Runabout Inference-Tickets from Truth to Falsehood'
 date: 2026-01-03 10:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** ‘Conspiracy Theory’ as a Tonkish Term: Some Runabout Inference-Tickets from Truth to Falsehood

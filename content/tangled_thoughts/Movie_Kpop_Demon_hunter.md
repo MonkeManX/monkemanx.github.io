@@ -1,5 +1,5 @@
 ---
-title: "Kpop Demon Hunter (2025)"
+title: "K-Pop Demon Hunter (2025)"
 date: 2025-08-27
 tags: ["Movie", "Philosophy"]
 ---
@@ -92,7 +92,7 @@ The world returns to normal, and Rumi reconciles with her friends. But the patte
 
 As C.S. Lewis wrote:
 
-> “And that is precisely what Christianity is about. This world is a great sculptor’s shop. We are the statues, and there is a rumour going round the shop that some of us are some day going to come to life.”
+> “And that is precisely what Christianity is about. This world is a great sculptor’s shop. We are the statues, and there is a rumor going round the shop that some of us are some day going to come to life.”
 >
 > ~ C.S. Lewis, *Mere Christianity*
 

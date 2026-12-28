@@ -5,7 +5,7 @@ tags: ["Poetry"]
 ---
 
 Today is one of *those* days.  
-Nothing that I do not believe exist, is real.  
+Nothing that I do not believe exists is real.  
 I feel my sanity is slipping.   
 Who have I to blame but me?  
 
@@ -21,12 +21,12 @@ Will I smoke, until the sleep takes me?
 > "I sometimes have moments of such despair, such despair … Because in those moments I start to think that I will never be capable of beginning to live a real life; because I have already begun to think that I have lost all sense of proportion, all sense of the real and the actual; because, what is more, I have cursed myself; because my nights of fantasy are followed by hideous moments of sobering!"  
 > ~ Dostoyevsky
 
-I wish I was the monke from bloons tower defense 6.  
+I wish I was the monke from Bloons Tower Defense 6.  
 Popping one balloon after another.     
 Poop! Poop! Poop! Poop! Poop!     
 Poop! Poop! Poop! Poop! Poop!     
-Conciousness was a cruel misstake, of the universe mistress.  
+Consciousness was a cruel mistake of the universe's mistress.  
 
-> "Time is like a dream. It's impossible to tell wat is true and what is false. When you dream, you see  others. Perhaps, in the world of others, the dream version of you appears.
+> "Time is like a dream. It's impossible to tell what is true and what is false. When you dream, you see  others. Perhaps, in the world of others, the dream version of you appears.
 Or perhaps, our lives are like an invisible bubble that could pop at any time and cause us to awaken."  
 > ~ ISSTH  

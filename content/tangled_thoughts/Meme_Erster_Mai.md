@@ -12,7 +12,7 @@ tags: ["Meme"]
         Your browser does not support this embedded video.
     </video>
     <figcaption style="text-align:center; margin-top: 10px;">
-        Today ist <a href="https://en.wikipedia.org/wiki/International_Workers%27_Day">Erster Mai</a>!
+        Today is <a href="https://en.wikipedia.org/wiki/International_Workers%27_Day">Erster Mai</a>!
     </figcaption>
 </figure>
 {{< /rawhtml >}}

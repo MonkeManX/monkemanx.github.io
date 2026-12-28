@@ -11,7 +11,7 @@ tags: ["Book"]
 
 However, this review focuses only on *Consider Phlebas*, not the entire series.
 
-The story follows a character named Horza, a member of a species called the Changers; shapeshifters capable of altering their appearance to resemble anyone. Horza works for the Idirans, a religious, warlike species in conflict with the Culture. He's sent on a mission to a forbidden planet, one off-limits to both the Culture and the Idirans, to recover a stranded Culture AI (a "Mind") that crash-landed there after a space battle. Only Changers are allowed on the planet, making Horza a suitable candidate for the mission.
+The story follows a character named Horza, a member of a species called the Changers, shapeshifters capable of altering their appearance to resemble anyone. Horza works for the Idirans, a religious, warlike species in conflict with the Culture. He's sent on a mission to a forbidden planet, one off-limits to both the Culture and the Idirans, to recover a stranded Culture AI (a "Mind") that crash-landed there after a space battle. Only Changers are allowed on the planet, making Horza a suitable candidate for the mission.
 
 I **absolutely hated** the book for several reasons.
 
@@ -51,7 +51,7 @@ It’s frustrating that Horza’s beliefs are almost never seriously questioned 
 
 The story feels like it jumps from one scene to the next with no real consequences or reflection. Scenes come and go rapidly, without deeper character development or thematic payoff. A lot of potential is wasted.
 
-Take, for example, the cannibal island, also called “Eaters’ Island.” This could have been a brilliant moment to challenge Horza’s loyalty to the Idirans. The cannibals, like the Idirans, are violent religious fanatics. After surviving the ordeal, Horza could have reflected on the dangers of fanaticism and drawn parallels between the Eatery’s madness and his employers’. But this never happens. The scene ends, and we move on, as if nothing happened.
+Take, for example, the cannibal island, also called “Eaters’ Island.” This could have been a brilliant moment to challenge Horza’s loyalty to the Idirans. The cannibals, like the Idirans, are violent religious fanatics. After surviving the ordeal, Horza could have reflected on the dangers of fanaticism and drawn parallels between the Eaters’ madness and his employers’. But this never happens. The scene ends, and we move on, as if nothing happened.
 
 I’m of the opinion that **every scene and every fight should matter**. When something significant happens, a character should change, either positively or negatively. But that doesn’t happen here. Events pass without impact. There’s no real arc or evolution.
 

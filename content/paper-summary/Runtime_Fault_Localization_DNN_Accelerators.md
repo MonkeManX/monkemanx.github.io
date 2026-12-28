@@ -1,7 +1,7 @@
 ---
 title: 'Runtime Fault Localization in Deep Neural Network Accelerators'
 date: 2026-05-11 07:00:00
-tags: ["paper-summary", "Project-ATPG"]
+tags: ["Paper-Summary", "Project-ATPG"]
 ---
 
 **Paper Title:** Runtime Fault Localization in Deep Neural Network Accelerators

@@ -1,7 +1,7 @@
 ---
 title: "Reflections on the Psalms"
 date: 2026-01-14 14:00:00
-tags: ["Book", "c.s-lewis"]
+tags: ["Book", "C.S. Lewis"]
 ---
 
 {{< book image="/attachments/81Qrz01vIuL-3374212971.jpg" >}}

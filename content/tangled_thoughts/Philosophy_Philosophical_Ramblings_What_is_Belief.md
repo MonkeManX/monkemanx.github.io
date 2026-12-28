@@ -1,5 +1,5 @@
 ---
-title: "Philosophical Ramblings #06: Heidegger, Beliefs and Choosing Ones Values"
+title: "Philosophical Ramblings #06: Heidegger, Beliefs and Choosing One's Values"
 date: 2025-07-03 16:00:00
 tags: ["Philosophy", "Philosophical-Ramblings"]
 ---
@@ -18,7 +18,7 @@ In **dispositionalism**, we face the issue that sometimes we seem to have belief
 In **representationalism**, we encounter the problem that beliefs can weaken over time, for instance due to illness (e.g., Alzheimer’s) or simply because we have seen evidence contrary to the belief. In dispositionalism, this makes sense: a weaker belief means weaker dispositions, i.e. we act upon the belief less or more hesitantly. But in representationalism, it’s unclear what it means to have a “weaker” representation. Either you have the mental mapping or you don’t.
 
 
-## 2. Changing Ones Beleif
+## 2. Changing One's Belief
 
 There is another dimension to the philosophy of belief: **how much control we have over our beliefs**, i.e. to what extent we can change them. For this, we can distinguish between:
 
@@ -34,7 +34,7 @@ There is a **third method of control** called **[long-range voluntary control](h
 
 ## 3. Heidegger and Belief
 
- How does this relate to [Heidegger’s concept of Dasein](/articles/where_the_eiffel_tower_is_is_not_obejctive/)?
+ How does this relate to [Heidegger’s concept of Dasein](/articles/where_the_eiffel_tower_is_is_not_objective/)?
 
 Heidegger argues that all meaning, purpose, and belief presuppose **Dasein**, i.e. human existence. This means that, as humans, we cannot believe the same things that an animal or alien might believe, our modes of existence are too different. This affects how we live in the world, how we think about the world, and what our beliefs presuppose.
 
@@ -56,7 +56,7 @@ Let’s begin with representationalism. Central to Heidegger’s thesis of Dasei
 
 This, however, introduces the problem that we no longer share a single objective world we can reference when using language.
 
-Dispositionalism aligns more naturally with Heidegger. Just as meaning and purpose arise from Dasein, so too does belief. And what is Dasein? It is human existence, **how** we exist in the world, **how** we live in it, and, most importantly for dispositionalism, **how we act** in it, i.e, our dispositions toward the world.
+Dispositionalism aligns more naturally with Heidegger. Just as meaning and purpose arise from Dasein, so too does belief. And what is Dasein? It is human existence, **how** we exist in the world, **how** we live in it, and, most importantly for dispositionalism, **how we act** in it, i.e., our dispositions toward the world.
 
 
 The second problem is the idea of **long-range voluntary control**, which remains controversial. However, for the Heideggerian worldview to make sense, this form of control seems necessary. If we cannot change our beliefs by changing how we act in the world, then we cannot claim that Dasein is a presupposition of belief in the sense that it informs our belief structure.
@@ -64,4 +64,4 @@ The second problem is the idea of **long-range voluntary control**, which remain
 Personally, I don’t think this is a difficult pill to swallow. Empirical studies on things like positive self-suggestion or self-reinforcement support this idea.
 
 
-A related article, is Donald Davidson’s paper [*Rational Animals*](/paper-summary/rational_animals/), in which he proposes that **language** is a requirement for belief. His argument, that beliefs cannot exist independently, but only as part of a network of other beliefs, has clear parallels to the Heideggerian concept of Dasein discussed above. Namely, this network is the product of the human mode of existence and includes all beliefs that are necessitated by human life.
+A related article is Donald Davidson’s paper [*Rational Animals*](/paper-summary/rational_animals/), in which he proposes that **language** is a requirement for belief. His argument, that beliefs cannot exist independently, but only as part of a network of other beliefs, has clear parallels to the Heideggerian concept of Dasein discussed above. Namely, this network is the product of the human mode of existence and includes all beliefs that are necessitated by human life.

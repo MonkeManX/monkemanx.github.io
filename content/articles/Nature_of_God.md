@@ -64,8 +64,8 @@ I want to continue with the second issue, which is the problem of divine hiddenn
 
 A theist might respond to this question in several ways. One common response from Christians is that some people may have [hardened their hearts](https://chab123.wordpress.com/2015/03/02/the-dangers-of-a-hardened-heart-2/), preventing them from perceiving God’s presence. This hardening could be a subconscious or conscious rejection of God. The theist may also point out that God wants us to have freedom, and revealing Himself would take away our ability to choose.
 
-Both responses raise complications. First, while it may be true that some people have hardened hearts and reject God, it is sufficient for a single person to exist—earnestly seeking God with an open heart—to not perceive God, to undermines the Christian rebuttal.
-Second, it is true that if God acted like a helicopter parent, watching over us all the time to make sure we are never hurt, it would take away our choices. But most people are not asking for that. Simply revealing Himself once—making His presence known, would for many be enough.
+Both responses raise complications. First, while it may be true that some people have hardened hearts and reject God, it is sufficient for a single person to exist—earnestly seeking God with an open heart—to not perceive God, is enough to undermine the Christian rebuttal.
+Second, it is true that if God acted like a helicopter parent, watching over us all the time to make sure we are never hurt, it would take away our choices. But most people are not asking for that. Simply revealing Himself once, making His presence known, would for many be enough.
 
 Just like with the problem of evil, theist responses will be offered to the arguments above. But the point is that some explanation must be given.
 
@@ -257,7 +257,7 @@ Neoplatonism offers a solution to the realist’s problem: where the Forms come 
 
 The process continues as the Intellect overflows, producing the Soul and, eventually, the material world. Everything: apples, trees, humans—derives from this chain of emanation. Each thing in the world reflects the Forms within the Intellect, which in turn reflect the unity of the One.
 
-Thus, Neoplatonism explains the origin and presence of universals(also called "Ideas") as part of a structured, hierarchical reality that flows from the divine source.
+Thus, Neoplatonism explains the origin and presence of universals (also called "Ideas") as part of a structured, hierarchical reality that flows from the divine source.
 
 > Often he calls Being and the Intellect "Idea", which shows that Plato understood that the Intellect comes from the Good, and the Soul comes from the Intellect.
 >
@@ -267,7 +267,7 @@ Thus, Neoplatonism explains the origin and presence of universals(also called "I
 
 
 You might be confused when you remember back to a prior section where I used the act of creation as a criticism towards a personal God, arguing that an all-loving God would not create things knowing that this would produce evil.
-Since the non-agentic God is still defined as the greatest being, He too should be all-loving and be effected by the same criticism.
+Since the non-agentic God is still defined as the greatest being, He too should be all-loving and be affected by the same criticism.
 Importantly, this criticism does not work for a non-agentic God, as this is impersonal, more like a force of nature. It doesn’t consciously create creation because it chooses to do so; instead, creation happens as a natural process of overflowing.
 
 I want to take one point from the prior section that connects neatly with the question, "Why are things the way they are and not different?" That point is: Why were the first things in creation created with different levels of distance from God?
@@ -304,8 +304,8 @@ Asking whether logic applies to God is a [category mistake](https://en.wikipedia
 
 ### 4. Conclusion
 
-There is alot that I have left out; any arguments that I provided in this article have numerous citicism and numerous rebuttals to them, and then rebuttals of the rebtuals and so on.
-But I hope I've made it clear that there is another way of thinking about god besides the agentic and personnel that is so familiar to us.
+There is a lot that I have left out; any arguments that I provided in this article have numerous criticisms and numerous rebuttals to them, and then rebuttals of the rebuttals and so on.
+But I hope I've made it clear that there is another way of thinking about god besides the agentic and personal that is so familiar to us.
 
 {{< rawhtml >}}
 <figure>

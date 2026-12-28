@@ -1,5 +1,5 @@
 ---
-title: "Ghost in Cell (2026)"
+title: "Ghost in the Cell (2026)"
 date: 2026-09-17 22:00:00
 tags: ["Movie"]
 ---

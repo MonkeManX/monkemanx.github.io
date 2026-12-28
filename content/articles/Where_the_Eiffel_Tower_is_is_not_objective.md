@@ -3,6 +3,7 @@ title: 'The Eiffel Tower is NOT in Paris!'
 date: 2025-06-01 08:00:00
 tags: ["Philosophy", "Metaphysics"]
 pinned: True
+aliases: ["/articles/where_the_eiffel_tower_is_is_not_obejctive/"]
 ---
 
 {{< info "Info" >}}
@@ -174,7 +175,7 @@ Thus, even the matter of fact “The Eiffel Tower is in Paris” is dependent on
 
 ## Conclusion
 
-To put it simply: **“The Eiffel Tower is in Paris” seems objective**, but it only makes sense within a world in which landmarks, places, and spatial relations show up as meaningful. That world is disclosed through *Dasein, through human existence.
+To put it simply: **“The Eiffel Tower is in Paris” seems objective**, but it only makes sense within a world in which landmarks, places, and spatial relations show up as meaningful. That world is disclosed through *Dasein*, through human existence.
 
 Different kinds of beings, aliens, ants disclose different worlds, in which even concepts like “location” or “fact” may not appear at all. And if what counts as a “fact” depends on the kind of being, then there are no pure matters of fact. There is only **meaning**, grounded in the structures of the respective being.
 

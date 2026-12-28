@@ -1,7 +1,7 @@
 ---
 title: "Advaita Vedānta: A Philosophical Reconstruction"
 date: 2026-03-26 20:00:00
-tags: ["book"]
+tags: ["Book"]
 ---
 
 {{< book image="/attachments/524257.jpg" >}}
@@ -45,15 +45,15 @@ Ultimately, Brahman is the “content” of non-dual experience: a direct realiz
 
 ## 2. Levels of Being
 
-**Subration** is the process of overturning a previous belief or experience through a more valid one.
+**Sublation** is the process of overturning a previous belief or experience through a more valid one.
 
 **Key principle:**
-* The more something can be subrated, the less real it is.
-* The less it can be subrated, the more real it is.
+* The more something can be sublated, the less real it is.
+* The less it can be sublated, the more real it is.
 
 ### Reality (Ultimate Reality)
 
-* **Definition:** That which can never be subrated by any experience.
+* **Definition:** That which can never be sublated by any experience.
 * Identified with non-dual experience (Brahman):
   * No subject–object distinction
   * Pure unity, consciousness, and bliss
@@ -61,20 +61,20 @@ Ultimately, Brahman is the “content” of non-dual experience: a direct realiz
 
 ### Appearance (Relative Reality)
 
-* **Definition:** That which can be subrated by a higher experience.
+* **Definition:** That which can be sublated by a higher experience.
 * Includes all ordinary experience: the world, relationships, and thoughts.
 
 It has three sub-levels:
 1. **Real Existent (Highest within Appearance)**
-   * Can only be subrated by ultimate Reality, not by ordinary experience
+   * Can only be sublated by ultimate Reality, not by ordinary experience
    * Examples: deep love or religious experience, great art, fundamental logical principles
    * These feel ultimate within human experience but are surpassed by non-dual realization
 2. **Existent (Everyday Reality)**
-   * Can be subrated by higher experiences within the world
+   * Can be sublated by higher experiences within the world
    * Examples: superficial relationships replaced by deeper ones, isolated objects replaced by understanding of interconnection, conventional ideas replaced by necessary truths
    * Represents the bulk of everyday life
 3. **Illusory Existent (Lowest level)**
-   * Can be subrated by almost any correct experience
+   * Can be sublated by almost any correct experience
    * Examples: illusions (mistaking a log for an alligator), dreams, hallucinations, errors
    * These lack practical or empirical validity
 
@@ -90,7 +90,7 @@ This hierarchy (**Reality → Appearance → Unreality**) is valid only from the
 
 From the standpoint of ultimate Reality (non-duality), these distinctions disappear: only Reality exists.
 
-Advaita uses subration as a criterion for truth and being. The highest reality is found in an experience that cannot be overturned—the non-dual unity beyond all distinctions. All other levels are progressively less real, culminating in sheer impossibility.
+Advaita uses sublation as a criterion for truth and being. The highest reality is found in an experience that cannot be overturned—the non-dual unity beyond all distinctions. All other levels are progressively less real, culminating in sheer impossibility.
 
 ## 3. Brahman and the World
 
@@ -113,7 +113,7 @@ In direct realization (**nirvikalpa samadhi**):
 
 The world is:
 
-* **Not fully real** (because it can be subrated)
+* **Not fully real** (because it can be sublated)
 * **Not unreal** (because it appears)
 
 Therefore, it has **empirical reality** (**vyavaharika**): a practical, provisional reality within experience, ultimately indescribable (**anirvacaniya**).

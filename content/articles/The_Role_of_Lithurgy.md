@@ -1,23 +1,23 @@
 ---
-title: 'Concepts in Religion Part 2: The Role of Lithrugy'
+title: 'Concepts in Religion Part 2: The Role of Liturgy'
 date: 2026-08-01 10:00:00
 tags: ["Religion"]
 draft: True
 ---
 
-The quesito nis what is the propsose of Holy Mass?
+The question is: what is the purpose of Holy Mass?
 
-I was in three kind of chruhces:
-- classic evangelicial, luthean
+I was in three kinds of churches:
+- classic evangelical, Lutheran
     - Educate 
     - focus on language 
-- pentecostal
+- Pentecostal
     - outwards, 
-    - charsismatic, evry doomsy, choose now or be dammned forever
+    - charismatic, every doomsy, choose now or be damned forever
     - focus on language 
-- Catholism 
-    - Inwards, god, rituals 
+- Catholicism 
+    - Inwards, God, rituals 
         - homily
 
 
-- I am suspisious of words that we arrive at any turht with it
+- I am suspicious of words that we arrive at any truth with it

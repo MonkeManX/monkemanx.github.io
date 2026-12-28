@@ -32,7 +32,7 @@ This usage aligns with how *Elizabeth Anscombe* defines "ought" in her essay *[M
 
 ### 1.1. Meaning and Value Depends on *Dasein*
 
-The first point is that [all meaning and purpose we as humans assign to things is **subjective**](/articles/where_the_eiffel_tower_is_is_not_obejctive/). That means there is no meaning or purpose that is objectively true for all things or for all beings. Instead, meaning, purpose, [belief](/paper-summary/do_animals_have_beliefs/), and value, depends on the concept of **Dasein**, as formulated by Heidegger.
+The first point is that [all meaning and purpose we as humans assign to things is **subjective**](/articles/where_the_eiffel_tower_is_is_not_objective/). That means there is no meaning or purpose that is objectively true for all things or for all beings. Instead, meaning, purpose, [belief](/paper-summary/do_animals_have_beliefs/), and value, depends on the concept of **Dasein**, as formulated by Heidegger.
 
 Dasein refers to the special kind of existence that we human beings have. What is meant by this “special kind” of existence is that we possess certain built-in characteristics that shape how we experience the world.
 
@@ -168,7 +168,7 @@ So why choose the virtuous middle and not one of the extremes?
 
 In short: because virtue is more in line with human nature, or as Heidegger might say, with our mode of being. Practicing virtue aligns with our nature and requires less existential friction than pursuing extremes of vice, which demand more internal conflict and are less sustainable.
 
-A clarification: just because something goes “against” human nature doesn’t make it morally wrong (e.g., opening a beer with a knife instead of a bottle opener isn’t “immoral,” just inefficient). But since we’ve already chosen to value intentions and since that valuation is free for us to define, we should value in such a way that makes practising the intentions the most easiest for us, that is by aligning them with our being.
+A clarification: just because something goes “against” human nature doesn’t make it morally wrong (e.g., opening a beer with a knife instead of a bottle opener isn’t “immoral,” just inefficient). But since we’ve already chosen to value intentions and since that valuation is free for us to define, we should value in such a way that makes practicing the intentions the easiest for us, that is by aligning them with our being.
 
 
 #### 2.2.4  Human Nature and the Core of Morality
@@ -206,7 +206,7 @@ Thus, the more deeply a value harmonizes with our existential structure, the eas
 
 ### 2.3  An Honest Subjective Leap
 
-This entire argument, from valuing intention to valuing virtuous intention, remains a subjective leap. It is not logically necessary; rather, it is an existential choice. One could imagine a person who is consistently malevolent, someone who finds it “easier” to act in selfish or destructive ways. But even then, I would urge such a person to make the leap: to deliberately train themselves toward virtue, as one might train the tastebuds to enjoy spinach despite disliking it.
+This entire argument, from valuing intention to valuing virtuous intention, remains a subjective leap. It is not logically necessary; rather, it is an existential choice. One could imagine a person who is consistently malevolent, someone who finds it “easier” to act in selfish or destructive ways. But even then, I would urge such a person to make the leap: to deliberately train themselves toward virtue, as one might train the taste buds to enjoy spinach despite disliking it.
 
 We choose virtue, not because it is metaphysically mandated, but because it is more deeply human.
 

@@ -1,7 +1,7 @@
 ---
 title: 'The Urge to Transcend'
 date: 2025-10-14 12:00:00
-tags: ["quotes", "Philosophy", "Door of Perception" ]
+tags: ["Quotes", "Philosophy", "Door of Perception"]
 ---
 
 > The urge to transcend self-conscious selfhood is, as I have said, a principal
@@ -38,4 +38,4 @@ tags: ["quotes", "Philosophy", "Door of Perception" ]
 > and the inner world, not as they appear to an animal obsessed with survival or
 > to a human being obsessed with words and notions.
 >
-> ~ Doors of Perception
+> ~ Door of Perception

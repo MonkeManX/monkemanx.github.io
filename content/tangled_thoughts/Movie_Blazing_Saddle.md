@@ -1,5 +1,5 @@
 ---
-title: "Blazing Saddle(1974)"
+title: "Blazing Saddles (1974)"
 date: 2025-04-10 21:00:00
 tags: ["Movie"]
 ---

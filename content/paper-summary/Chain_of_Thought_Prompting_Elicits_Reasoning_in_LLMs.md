@@ -2,7 +2,7 @@
 title: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
 updated: 2024-02-04 13:54:25Z
 date: 2024-02-01 13:16:08Z
-tags: ["paper-summary", "LLM", "alignment"]
+tags: ["Paper-Summary", "LLM", "Alignment"]
 ---
 
 **Paper Title:** Chain-of-Thought Prompting Elicits Reasoning in Large Language Models  

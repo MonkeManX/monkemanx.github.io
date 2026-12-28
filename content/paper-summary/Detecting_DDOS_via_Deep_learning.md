@@ -1,7 +1,7 @@
 ---
 title: 'Detecting Tunneled Flooding Traffic via Deep Semantic Analysis of Packet Length Patterns'
 date: 2024-12-22
-tags: ["paper-summary", "InfoSec", "Deep Learning"]
+tags: ["Paper-Summary", "InfoSec", "Deep Learning"]
 ---
 
 {{< warning "warning" >}}

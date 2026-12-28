@@ -69,7 +69,7 @@ Consider a [famous case](https://www.newscientist.com/article/dn2943-brain-tumou
 
 This case illustrates that even deeply personal thoughts and desires can be dictated by physical processes beyond one's control. How, then, can we speak of freedom when actions and intentions are so easily manipulated?  
 
-This section draws inspiration from Sam Harris's aweasome book, *[Free Will](https://en.wikipedia.org/wiki/Free_Will_(book)).*
+This section draws inspiration from Sam Harris's awesome book, *[Free Will](https://en.wikipedia.org/wiki/Free_Will_(book)).*
 
 
 ## 5. There is no "Freedom"
@@ -119,7 +119,7 @@ Critics might argue that these common themes are simply storytelling devices, di
 
 The reluctant hero’s journey can be viewed through the lens of [archetypes](https://en.wikipedia.org/wiki/Jungian_archetypes), representing universal patterns of human experience. These stories have evolved in an almost *Darwinian* sense, distilling human wisdom into enduring narratives. By teaching such stories to successive generations, cultures pass on core ideas about responsibility and morality, ensuring survival and societal cohesion. This process resembles the [Baldwin effect](https://en.wikipedia.org/wiki/Baldwin_effect), which suggests that learned behaviors—such as telling archetypal stories—can indirectly shape evolutionary outcomes if they improve survival. For instance, the stories emphasize responsibility because it ensures the survival of the tribe, unlike the chaos that would ensue if everyone acted solely for themselves.  
 
-In this way, these stories serve as a metaphysical "battle space," where abstract ideas of fears and desire are tested and debated. Through this cultural evolution, humans are guided toward a better path.  
+In this way, these stories serve as a metaphysical "battle space," where abstract ideas of fears and desires are tested and debated. Through this cultural evolution, humans are guided toward a better path.  
 
 ### 8.2 On the Evolution of Archetypes  
 

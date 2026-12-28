@@ -3,7 +3,7 @@ title: Computer
 date: 2024-11-17
 ---
 
-Computer Broke. This is the first time that, through my own actions, I not only nuked the operating system (as I did with Debian, Arch, and FreeBSD) but also the entire computer.  
+Computer broke. This is the first time that, through my own actions, I not only nuked the operating system (as I did with Debian, Arch, and FreeBSD) but also the entire computer.  
 
 The background is that I was booting NixOS and wanted to switch from `systemd-boot` to `grub` because it looks "nicer." While executing the command for switching, I got a warning: "`/boot` not found." I decided to try rebooting my computer to see if the issue would resolve.  
 

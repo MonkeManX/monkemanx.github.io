@@ -2,10 +2,10 @@
 title: 'My Homelab Part 2: DietPi'
 updated: 2024-01-27 20:40:27Z
 date: 2024-01-19 11:30:08Z
-tags: ["homelab"]
+tags: ["Homelab"]
 ---
 
-Like mentioned in my last blog post in the "Homelab" series, I choose DietPi as operating system for my server.
+Like mentioned in my last blog post in the "Homelab" series, I chose DietPi as operating system for my server.
 In this post I want to give a short overview on the installation process and other miscellaneous aspects related to it.
 
 ## Installation
@@ -22,7 +22,7 @@ Ensure that your server computer is connected to the internet via Ethernet befor
 Visit the [official website](https://dietpi.com/#downloadinfo) and download the DietPi image for your hardware.
 
 2. **Create Bootable Media:**  
-Use [popsicle](https://github.com/pop-os/popsicle) on Linux or [rufus](https://rufus.ie/en/) for windows to flash the image onto a USB stick or on a SD card when installing on a Raspberry Pi.
+Use [popsicle](https://github.com/pop-os/popsicle) on Linux or [rufus](https://rufus.ie/en/) for Windows to flash the image onto a USB stick or on an SD card when installing on a Raspberry Pi.
 
 3. **Insert Bootable Media:**  
 Insert the flashed SD card or USB stick into your server computer.
@@ -35,7 +35,7 @@ In the BIOS, locate the "Boot" option and select your USB stick as the first boo
 {{< rawhtml >}}
 <figure>
     <img loading="lazy" style="display: block; margin-left: auto; margin-right: auto; width:80%" src="/attachments/7c7cc39ad53f15d60dd0ceed04c95322.png">
-    <figcaption style="text-align:center">"Example of an MSI BIOS/UEFI, with the boot loader option marked.</figcaption>
+    <figcaption style="text-align:center">Example of an MSI BIOS/UEFI, with the boot loader option marked.</figcaption>
 </figure>
 {{< /rawhtml >}}
 
@@ -47,14 +47,14 @@ If SSH doesn't work, use the IP address of your server computer instead (you can
 {{< rawhtml >}}
 <figure>
     <img loading="lazy" style="display: block; margin-left: auto; margin-right: auto; width:80%" src="/attachments/2b6a04bcb492405f041c6cacf6deb07b.png">
-    <figcaption style="text-align:center">"Example of my Rasperry device appearing on my rotuers website with the IP-Address 192.168.12.100</figcaption>
+    <figcaption style="text-align:center">Example of my Raspberry Pi appearing on my router's website with the IP address 192.168.12.100</figcaption>
 </figure>
 {{< /rawhtml >}}
 
 Enter the password when prompted (default is dietpi).
 
 {{< info "Info" >}}
-SSH(Secure Shell Protocol) is a network protocol for accessing services and computer over an unsecured network.
+SSH (Secure Shell Protocol) is a network protocol for accessing services and computers over an unsecured network.
 {{< /info >}}
 
 6. **Installation Process:**  
@@ -96,9 +96,9 @@ If you want to exit your ssh session you can press `strg + d`.
 
 ## Useful Linux Commands
 
-In general If you are not sure on how a Linux command works exactly, I would recommend looking into the [man pages](https://man7.org/linux/man-pages/index.html).
+In general, if you are not sure on how a Linux command works exactly, I would recommend looking into the [man pages](https://man7.org/linux/man-pages/index.html).
 
-Here are some essential Linux commands that can help you perform various task's on your system, these are especially important when maintaining your server via ssh:
+Here are some essential Linux commands that can help you perform various tasks on your system, these are especially important when maintaining your server via ssh:
 - If you type `ls` you will see all the files in the current working directory. If you type `ls -l` you will in addition see the permissions and the owner of the files.
 
 {{< rawhtml >}}
@@ -107,7 +107,7 @@ Here are some essential Linux commands that can help you perform various task's 
 </figure>
 {{< /rawhtml >}}
 
-- To change the current working direction you can use the command `cd path/to/which/you/want/to/go`. If you enter `cd ..` you will move to the parent folder.
+- To change the current working directory you can use the command `cd path/to/which/you/want/to/go`. If you enter `cd ..` you will move to the parent folder.
 - If you want to change the permission of a file you can use the command `chmod permission file_name`, options for permission are:
 	- "r" which stands for read	
 	- "w" which stands for write
@@ -129,8 +129,8 @@ Here are some essential Linux commands that can help you perform various task's 
 </figure>
 {{< /rawhtml >}}
 
-To save you written content you can press `ctrl + o` and then `enter`, to exit `nano` you can press `ctrl + x`.
-- If you want to sent a file from your computer to the server computer you can use the following command:
+To save your written content you can press `ctrl + o` and then `enter`, to exit `nano` you can press `ctrl + x`.
+- If you want to send a file from your computer to the server computer you can use the following command:
 `scp /path/to/file/file_name root@dietpi:/path/saving/location`.
 
 Other useful commands are:
@@ -138,8 +138,8 @@ Other useful commands are:
 - `rm file_name` to delete a file.
 - `mv file_name path/to/location` to move a file or directory.
 - `cp file_name path/to/location` to copy a file or directory.
-- `mkdir direcory_name` to create a directory.
-- `./file_name` to execute a executable file.
+- `mkdir directory_name` to create a directory.
+- `./file_name` to execute an executable file.
 - `htop` to see the current resource consumption by process.
 - `wget https://url` to download a file from the internet.
 

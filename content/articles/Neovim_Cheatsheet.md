@@ -1,7 +1,7 @@
 ---
 title: 'Neovim Tricks'
 date: 2024-04-04
-tags: ["neovim"]
+tags: ["Neovim"]
 ---
 
 This is a short cheat sheet for important keybindings in vim more specific for neovim. I am using [NVChad](https://nvchad.com/) as such not all keybindings are applicable to standard vim/nvim.
@@ -20,7 +20,7 @@ Capitalization is important!
     - `l`, to the right.
     - `j`, downwards.
     - `k`, upwards.
-    - Example: `10j` jumps 10 lines downwards, `5k` jumps 4 lines upwards.
+    - Example: `10j` jumps 10 lines downwards, `5k` jumps 5 lines upwards.
 - `_` or `0`, beginning of the line.
 - `$`, to the end of the line.
 - `e`, one word forward.
@@ -57,8 +57,8 @@ Capitalization is important!
 **Editing**:
 - `d` + `POSTFIX`, stands for delete depends on postfix.
     - `d`, deletes whole line
-    - `$`, deletes from current postion up to *last* character in the line.
-    - `_`, deletes from current postion up to *first* character in the line.
+    - `$`, deletes from current position up to *last* character in the line.
+    - `_`, deletes from current position up to *first* character in the line.
     - `e`, deletes next word.
     - `b`, deletes previous word.
 - `D`, same as `d$`.
@@ -90,10 +90,10 @@ Capitalization is important!
 **Misc:**
 - `vsp`, vertically splits screen.
 - `hsplit`, horizontal splits screen.
-- In visual mode `>`, intends marked lines in the *right* direction.
-- In visual mode `<`, intends marked lines in the *left* direction.
+- In visual mode `>`, indents marked lines in the *right* direction.
+- In visual mode `<`, indents marked lines in the *left* direction.
 - `z` + `=`, correct spelling mistake.
-- `.`, repeast the last command.
+- `.`, repeats the last command.
 
 **Telescope File Browser**
 - `<leader>` + `fb`, opens the telescope file browser.
@@ -106,9 +106,9 @@ Capitalization is important!
     - `g`, goes to parent folder.
 
 **Search and Replace**
-- `:%s/foo/bar/gc`, changes all occurence of `foo` in the current file to `bar`, asks for confirmation
-- `:%s/foo/bar/g`, changes all occurence of `foo` in the current file to `bar`, doesn't asks for confirmation
-- `:%s/<foo>/bar/gc`, Changes only whole wors exactly matching `foo`.
+- `:%s/foo/bar/gc`, changes all occurrence of `foo` in the current file to `bar`, asks for confirmation
+- `:%s/foo/bar/g`, changes all occurrence of `foo` in the current file to `bar`, doesn't ask for confirmation
+- `:%s/<foo>/bar/gc`, Changes only whole words exactly matching `foo`.
 - Example: `:%s/\$\([^$]*\)\$/\\(\1\\)/g``, match text enclosed in dollar signs (e.g., $some random text$) and replace it with LaTeX-style \(some random text\)`.
 
 # Debugging Neovim

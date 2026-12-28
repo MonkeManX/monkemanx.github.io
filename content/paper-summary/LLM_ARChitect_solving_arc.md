@@ -1,7 +1,7 @@
 ---
 title: 'The LLM ARChitect: Solving the ARC Challenge Is a Matter of Perspective'
 date: 2024-12-02
-tags: ["paper-summary", "Deep Learning"]
+tags: ["Paper-Summary", "Deep Learning"]
 ---
 
 **Paper Title:** The LLM ARChitect: Solving the ARC Challenge Is a Matter of Perspective  

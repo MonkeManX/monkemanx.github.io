@@ -1,5 +1,5 @@
 ---
-title: "Guardians of Galaxy Vol 3 (2023)"
+title: "Guardians of the Galaxy Vol. 3 (2023)"
 date: 2025-12-09 19:00:00
 tags: ["Movie"]
 ---

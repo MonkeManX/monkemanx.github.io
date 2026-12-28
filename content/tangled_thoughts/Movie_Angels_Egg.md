@@ -1,7 +1,8 @@
 ---
-title: Angles Egg (1985)
+title: Angel's Egg (1985)
 date: 2025-01-12 23:00:00
 tags: ["Movie"]
+aliases: ["/tangled_thoughts/movie_angles_egg/"]
 ---
 
 {{< thought_image image="/attachments/angle_egg.png" >}}
@@ -10,7 +11,7 @@ I have no idea what I just watched.
 
 Amazing non-traditional soundtrack consisting of chants with classical and ambient elements. It doesn’t follow the modern anime style; instead, it has a unique look, which I appreciate. The color palette is also worth noting. It’s extremely cold, with many dark tones and shades. Only a few things in the movie have warmer colors, like the heroine and her companion. The movie feels very desolate and lonely—the streets of the city are empty and abandoned. When we do see other people, they resemble stone statues, more automata than human. 7/10.
 
-**EDIT 1:** Because of this [Inerpretation](https://www.youtube.com/watch?v=FFy8cn9TlZc&t=939) "Angles Egg as Religious Crisis" up the score to 8/10.
+**EDIT 1:** Because of this [Interpretation](https://www.youtube.com/watch?v=FFy8cn9TlZc&t=939) "Angel's Egg as Religious Crisis" up the score to 8/10.
 
 **EDIT 2:** Another [interpretation](https://rodrovich.wordpress.com/2017/10/17/angels-egg-a-surreal-engrossing-and-ambiguous-visual-discussion-on-faith-existentialism/). Very roughly, the movie can be interpreted through the lens of the central question in Kierkegaard’s *Either/Or*: faith and reason are fundamentally incompatible, and one must ultimately choose between them.
 The girl takes a leap of faith and chooses to believe. The boy, faced with a desolate world and the apparent absence or abandonment of God, chooses reason instead.
@@ -24,6 +25,6 @@ This can also be understood in light of [Paul Tillich’s Dynamics of Faith](/ta
 
 If we now apply this to the movie: the boy represents the rational side of faith, skepticism, doubt, and uncertainty, and shows how being purely rational leads to being left behind, because one cannot relate to anything. The ultimate skeptic who is certain of nothing is condemned to wander the world forever, never finding something he can call home.
 
-On the other side, the girl represents the purely emotional side: pure feeling and absolute certainty, the dogmatic “I know the egg will hatch an angel.” The movie shows how this certainty, driven entirely by emotion, can lead one to the wrong places, because in the end the eggs do not produce angels but birds of death. She is not saved by an invigorating, life-affirming God, but by a lifeless machine. In the final scene, God ascends into the air along with all the believers, recall that all the belivers are literally made of stone. Is this the God we wish for?
+On the other side, the girl represents the purely emotional side: pure feeling and absolute certainty, the dogmatic “I know the egg will hatch an angel.” The movie shows how this certainty, driven entirely by emotion, can lead one to the wrong places, because in the end the eggs do not produce angels but birds of death. She is not saved by an invigorating, life-affirming God, but by a lifeless machine. In the final scene, God ascends into the air along with all the believers, recall that all the believers are literally made of stone. Is this the God we wish for?
 
 In this way, the movie demonstrates how both extremes, absolute certainty and absolute uncertainty, pure emotion and pure rationality, fail. Only by incorporating both, by uniting them, can something great be achieved.

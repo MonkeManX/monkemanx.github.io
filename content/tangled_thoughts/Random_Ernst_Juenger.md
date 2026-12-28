@@ -15,7 +15,7 @@ All the while, he was also pursuing his many other interests: taking war photogr
 
 He went on to write a book about how Germany should be dealt with after the war, narrowly escaped death once again, this time at the hands of the communists, and eventually became one of the most prominent figures associated with the literary genre of magical realism. He wrote numerous books, experimented with various drugs, including cocaine, ether and LSD, and even took LSD with Albert Hofmann, its inventor, personally.
 
-And he was still travelling around the world in his seventies, continuing to write. He lost both of his sons: one died by the SS after being sent to a penal battalion, the other by suicide. Throughout his life, he corresponded with and interacted with some of the most famous intellectuals of his time, including Heidegger.
+And he was still traveling around the world in his seventies, continuing to write. He lost both of his sons: one died by the SS after being sent to a penal battalion, the other by suicide. Throughout his life, he corresponded with and interacted with some of the most famous intellectuals of his time, including Heidegger.
 
 Even after turning 70, he continued writing on an extraordinary scale. His *Siebzig verweht* alone spans roughly 2,500 pages, and he kept writing until his death at the age of 102.
 

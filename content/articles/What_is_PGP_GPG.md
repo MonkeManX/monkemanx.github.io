@@ -16,9 +16,9 @@ It is widely used for sending encrypted emails, encrypting sensitive files and d
 The popularity of PGP can be attributed to multiple factors, two of which I want to note: the software was originally spread as freeware, and its encryption method which employs symmetric-key cryptography and public-key cryptography.
 
 Building upon the original PGP, a standard was established called **OpenPGP**. 
-Today there exist many product which comply with the OpenPGP standard, and one such software is GNU Privacy Guard ([GPG](https://en.wikipedia.org/wiki/GNU_Privacy_Guard)), a free and open source implementation of PGP. GPG is commonly included as standard on many Linux operating systems.
+Today there exist many products which comply with the OpenPGP standard, and one such software is GNU Privacy Guard ([GPG](https://en.wikipedia.org/wiki/GNU_Privacy_Guard)), a free and open source implementation of PGP. GPG is commonly included as standard on many Linux operating systems.
 
-From this point onward, my focus will be on GPG,although many, if not most, of the aspects discussed also apply to PGP.
+From this point onward, my focus will be on GPG, although many, if not most, of the aspects discussed also apply to PGP.
 
 # How does GPG work?
 
@@ -28,9 +28,9 @@ When user **A** intends to send a message **m** to a user **B** using GPG, both 
 
 Following the key generation, user **B** needs to share their public key with user **A**. 
 Subsequently, user **A** utilizes the provided public key from user **B** to encrypt the message **m**.
-One encrypted user **A** can sent their encoded message to user **B**.
+Once the message is encrypted, user **A** can send it to user **B**.
 
-To decrypt the received message, user **B** employs their private key, which only known by them.
+To decrypt the received message, user **B** employs their private key, which is only known by them.
 Upon the finish of the decryption process, the original message **m** sent by user **A** will be revealed.
 
 {{< rawhtml >}}
@@ -48,16 +48,16 @@ For instance, how can you make sure the program you downloaded really is the pro
 
 **Digitally Signatures** provide a solution for this problem by incorporating a string of bits generated from a hash algorithm and a cryptographic key.
 
-A Hash function takes some kind of input(like some text or a file) and outputs a unique string that identifies this input.
+A hash function takes some kind of input (like some text or a file) and outputs a unique string that identifies this input.
 For example, altering a single bit of the original file will result in a completely different hash output.
 By comparing the hash output of the received file and the hash of the original file, users can verify that the downloaded file has not been tampered with.
 
-Digitally signatures of GPG go one step further they also take also take in consideration an cryptographic key. This allows users to cross verify the digital signature against the cryptographic key associated with the person or organization they believe the file originates from.
+Digital signatures in GPG go one step further: they also take into consideration a cryptographic key. This allows users to cross verify the digital signature against the cryptographic key associated with the person or organization they believe the file originates from.
 This step ensures that the file truly comes from the expected source.
 
 Here's how the algorithm works:
-1. User **A** want to digitally sign a file **m**, and user **B** wants to verify if their downloaded file matches the file **m** and comes from user **A**.
-2.  User **A** creates a hash of the file **m** to be sent. This hash in then encrypted with the private key of user **A** and sent along the original file.
+1. User **A** wants to digitally sign a file **m**, and user **B** wants to verify if their downloaded file matches the file **m** and comes from user **A**.
+2.  User **A** creates a hash of the file **m** to be sent. This hash is then encrypted with the private key of user **A** and sent along the original file.
 3.  To verify the file, user **B** decrypts the received hash using the public key of user **A**. After which, user **B** creates a hash of the downloaded file and compares it with the decrypted hash.
 4. If the message has been altered the hash value will not match.
 
@@ -74,8 +74,8 @@ An important thing for GPG to function properly, is obtaining the public key of 
 However, this introduces a challenge: how can you be certain that the received public key truly belongs to the intended person and not a malicious actor?
 
 There are several methods that address this:
-- **In-Person Key Exchange:** Exchanging the keys in Person allows for checking the identify of the the person the keys belongs to.
-- **Centralized Verification Organizations:** Another approach is to utilize a central organization which is tasked with verifying public keys. These organization can authenticate users, to make sure that a public key relong belongs to the Person. Other User can then retrieve public keys from these trusted sources.
+- **In-Person Key Exchange:** Exchanging the keys in person allows for checking the identity of the person the keys belong to.
+- **Centralized Verification Organizations:** Another approach is to utilize a central organization which is tasked with verifying public keys. These organizations can authenticate users, to make sure that a public key really belongs to the person. Other users can then retrieve public keys from these trusted sources.
 
 # Application
 
@@ -83,13 +83,13 @@ Next up, I want to explore some practical application on using GPG. While GPG is
 
 ## Generating and Exporting GPG Keys
 
-To generate a GPG, follow thesese steps:
+To generate a GPG key, follow these steps:
 1. Open your terminal or command prompt
-2. Run the following command to initalize the key generation process:
+2. Run the following command to initialize the key generation process:
     ```sh
     gpg --gen-key
     ```
-3. You will be prompted to enter your name and email address that will associated with your GPG key. Additionally, you will need to create and enter a passphrase which protects your private key. It is crucial to securely store both your private key and your passphrase and not loosing them. If lost, there's no way to recover them. Also, make sure to never share your private key with others; this key should only be seen and used by you.
+3. You will be prompted to enter your name and email address that will be associated with your GPG key. Additionally, you will need to create and enter a passphrase which protects your private key. It is crucial to securely store both your private key and your passphrase and not losing them. If lost, there's no way to recover them. Also, make sure to never share your private key with others; this key should only be seen and used by you.
 4. After generating a key, you can list your created GPG keys along with its ID using:
     ```sh
     gpg --list-secret-keys --keyid-format=long
@@ -98,7 +98,7 @@ To generate a GPG, follow thesese steps:
     ```sh
     gpg --export --armor --output exported_keys.asc
     ```
-6. If, you need to export your **private** GPG key, use:
+6. If you need to export your **private** GPG key, use:
     ```sh
     gpg --export-secret-keys --armor --output private_key.asc
     ```
@@ -106,11 +106,11 @@ Note: You will be prompted to enter your passphrase to execute this command.
 
 Personally I would recommend making a backup of the private key and securely storing it on a hard drive or other offline storage media.
 
-## Singning Blog Bost and Git commit with PGP
+## Signing Blog Posts and Git Commits with GPG
 
 After getting into GPG, I was curious for which practical(or not so practical) application I could use it for.
 As mentioned earlier, there are two big usage cases for GPG: encryption and digital signatures.
-This lead me thinking, "What could I digitally sign?" - two application that came to my mind was signing git commits and blog posts(emails are an option too).
+This led me to think, "What could I digitally sign?" Two applications that came to my mind was signing git commits and blog posts(emails are an option too).
 
 {{< rawhtml >}}
 <figure>
@@ -119,7 +119,7 @@ This lead me thinking, "What could I digitally sign?" - two application that cam
 </figure>
 {{< /rawhtml >}}
 
-Assuming you have already generated your GPG key in the device from whiich you intend to sign, the GPG key should already be imported into your credential/encryption key manager. 
+Assuming you have already generated your GPG key in the device from which you intend to sign, the GPG key should already be imported into your credential/encryption key manager. 
 If not, you first need to import your GPG key:
 ```sh
 gpg --import private_key.asc
@@ -147,7 +147,7 @@ Once added your commits should appear as verified.
 ### Signing Blog Posts
 
 As previously mentioned in one of my blog posts, I utilize Hugo, a static site generator, to create my website and host it as GitHub Page.
-I decided to enhance the trustworthiness of my posts by incoperating digital signatures. This involves automatically creating and displaying GPG signatures for each post, allowing users to verify the authenticity of the content:
+I decided to enhance the trustworthiness of my posts by incorporating digital signatures. This involves automatically creating and displaying GPG signatures for each post, allowing users to verify the authenticity of the content:
 
 {{< rawhtml >}}
 <figure>
@@ -225,7 +225,7 @@ To display the signatures on each blog post, I created a template file named `pg
 {{ with .File }}
   <style>
     #signature {
-      color: #007BFF; /
+      color: #007BFF;
     }
    .span-class {
       font-size: 18px;
@@ -234,6 +234,7 @@ To display the signatures on each blog post, I created a template file named `pg
       border-radius: 5px; /* Add rounded corners */
       padding: 10px;
       display: inline-block;
+    }
   </style>
   <!-- Create a link to the static file -->
   <span class="span-class"> 
@@ -249,7 +250,7 @@ To display the signatures on each blog post, I created a template file named `pg
 
 Ensure to move your public key into the `static` folder and update the href in the `pgp-key.html` file with the correct name of your public key.
 
-Finally, I added the following code sniped to the `signle.html` page in the `/themes/PaperMod/layouts/_default` folder, just above the `<footer>`:
+Finally, I added the following code sniped to the `single.html` page in the `/themes/PaperMod/layouts/_default` folder, just above the `<footer>`:
 ```sh
  <!-- custom code-->
     <span>
@@ -262,9 +263,9 @@ Following these steps correctly will lead to a seamlessly integrated GPG signatu
 
 # Conclusion
 
-This post dived into the world of GPG keys, exploring their functionality, application and significance. I covered the basics of how GPG key works, their uses in encryption and digital signatures, and examined practical applications.
+This post dived into the world of GPG keys, exploring their functionality, application and significance. I covered the basics of how a GPG key works, their uses in encryption and digital signatures, and examined practical applications.
 
-Notable was especially the integration of GPG signatures into both blog posts and Git commits. By automating the signing process and showcasing the cryptographic signatures alongside the content, some level of extra authenticity and trust can be archived.
+Notable was especially the integration of GPG signatures into both blog posts and Git commits. By automating the signing process and showcasing the cryptographic signatures alongside the content, some level of extra authenticity and trust can be achieved.
 
 ---
 References:

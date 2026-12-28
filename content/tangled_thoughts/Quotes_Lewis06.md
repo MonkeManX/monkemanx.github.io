@@ -1,7 +1,7 @@
 ---
 title: 'What is Real?'
 date: 2025-07-23 09:00:00
-tags: ["quotes", "C.S Lewis"]
+tags: ["Quotes", "C.S. Lewis"]
 ---
 
 > You will notice that we have got them completely fogged about the meaning of the word “real”.
@@ -38,7 +38,7 @@ tags: ["quotes", "C.S Lewis"]
 > peace and plenty are mere physical facts about which men happen to have certain sentiments.
 >
 > The creatures are always accusing one another of wanting “to eat the cake and have it”;
-> but thanks to our labours
+> but thanks to our labors
 > they are more often in the predicament of paying for the cake and not eating it.
 >
-> ~ C.S Lewis, Screwtape Letters
+> ~ C.S. Lewis, Screwtape Letters

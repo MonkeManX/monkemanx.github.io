@@ -1,7 +1,7 @@
 ---
 title: 'Do Animals have Belief'
 date: 2025-07-10 14:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 {{< info "Info">}}

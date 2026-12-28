@@ -1,7 +1,7 @@
 ---
 title: Loved Ones
 date: 2025-02-11 13:00:00
-tags: ["quotes", "Seneca"]
+tags: ["Quotes", "Seneca"]
 ---
 
 > You may judge it the most grievous of ills to lose any of those you love; while all the same this would be no less foolish than weeping because the trees which charm your eye and adorn your home lose their foliage.   

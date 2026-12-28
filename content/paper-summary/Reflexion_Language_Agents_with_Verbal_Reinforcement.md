@@ -2,7 +2,7 @@
 title: 'Reflexion: Language Agents with Verbal Reinforcement Learning'
 date: 2024-02-04 13:54:38Z
 created: 2024-02-04 10:51:29Z
-tags: ["paper-summary", "LLM", "LLM-Agent"]
+tags: ["Paper-Summary", "LLM", "LLM-Agent"]
 ---
 
 **Paper Title:** Reflexion: Language Agents with Verbal Reinforcement Learning  

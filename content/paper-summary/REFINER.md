@@ -2,7 +2,7 @@
 title: 'REFINER: Reasoning Feedback on Intermediate Representations'
 date: 2024-02-04 14:29:16Z
 created: 2024-02-04 13:53:34Z
-tags: ["paper-summary", "LLM"]
+tags: ["Paper-Summary", "LLM"]
 ---
 
 **Paper Title:** REFINER: Reasoning Feedback on Intermediate Representations  

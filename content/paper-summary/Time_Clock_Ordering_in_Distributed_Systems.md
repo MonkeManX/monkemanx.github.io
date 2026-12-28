@@ -2,7 +2,7 @@
 title: 'Time, Clocks, and the Ordering of Events in a Distributed System    
 '
 date: 2025-05-13 14:00:00
-tags: ["paper-summary", "Decentralized Systems"]
+tags: ["Paper-Summary", "Decentralized Systems"]
 ---
 
 **Paper Title:** Time, Clocks, and the Ordering of Events in a Distributed System    

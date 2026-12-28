@@ -1,7 +1,7 @@
 ---
 title: 'Idealism and the Mind-Body Problem'
 date: 2026-02-15 12:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** Idealism and the Mind-Body Problem

@@ -6,4 +6,4 @@ tags: ["Movie"]
 
 {{< thought_image image="/attachments/Groundhog-Day-Feature-1024x683.webp" >}}
 
-Cute Movie. **7/10**
+Cute movie. **7/10**

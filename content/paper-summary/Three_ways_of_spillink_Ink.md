@@ -1,7 +1,7 @@
 ---
 title: 'Three Ways of Spilling Ink'
 date: 2025-05-08 10:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 {{< info "Info" >}}  

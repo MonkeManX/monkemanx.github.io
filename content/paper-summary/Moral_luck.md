@@ -1,7 +1,7 @@
 ---
 title: 'Moral Luck'
 date: 2026-01-12 14:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 {{< warning "Warning">}}

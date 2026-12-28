@@ -1,7 +1,7 @@
 ---
 title: "Epictetus: Discourses and Selected Writings"
 date: 2025-02-03 20:00:00
-tags: ["Book", "epictetus"]
+tags: ["Book", "Epictetus"]
 ---
 
 {{< book image="/attachments/epictetus_discourses.jpg" >}}

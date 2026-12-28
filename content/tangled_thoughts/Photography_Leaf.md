@@ -1,5 +1,5 @@
 ---
-title: "Leaft"
+title: "Leaf"
 date: 2026-11-23 07:00:00
 tags: ["Photography"]
 ---

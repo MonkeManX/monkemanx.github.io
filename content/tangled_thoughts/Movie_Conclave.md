@@ -11,7 +11,7 @@ Paul Tillich’s notion of faith, as described in The Dynamics of Faith, is used
 
 > In the course of a long
 > life in the service of our Mother
-> th e Church, let me tell you that
+> the Church, let me tell you that
 > there is one sin I have come to
 > fear above all others. Certainty.
 > Certainty is the great enemy of

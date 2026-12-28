@@ -35,12 +35,12 @@ Below are some of my thoughts on the book and on certain passages in it. It isn�
   * Is it because they are more interesting?
   * The fact that some things matter more than others likely comes from evolutionary pressures and from the limitations of time, a god wouldn't have that, for him a stone would be as interesting as a human.
   * Heidegger: Being as confrontation with finitude.
-  * The book *Heaven and Hell* (or similar ideas): it doesn’t need to value things differently; it just *is*. Neutral. Buddhism. Echkahrt: issigkeit.
+  * The book *Heaven and Hell* (or similar ideas): it doesn’t need to value things differently; it just *is*. Neutral. Buddhism. Eckhart: issigkeit.
 * **Things like UFOs, reincarnation, and God. What are they about?**
   * They tell us more about *human nature* than about the things-in-themselves.
   * Heidegger: ontics vs. phenomenology.
 * **“The only challenge for God would be to kill Himself.”**
-  * Interesting thought, but again too human. It imagines God as a subject who has challenges. A stone has no “challenges.” why should god be more similar to use humans than to a stone?
+  * Interesting thought, but again too human. It imagines God as a subject who has challenges. A stone has no “challenges.” why should god be more similar to us humans than to a stone?
   * Plotinus: God is beyond Being; Being comes *from* Him.
   * Experiencing “not-being” makes no sense for such a principle.
   * "Killing itself" Interpreted differently, this resembles analytic idealism: the universe “wants to kill itself” = the universe wants to observe itself. How can it do that? Through us. When we die, we return that information to the universe.
@@ -82,7 +82,7 @@ Below are some of my thoughts on the book and on certain passages in it. It isn�
   * Heraclitus: everything flows.
 * **Why does this matter? Should one pray to God?**
   * Everyone contributes to society/economy and thereby to the realization of God.
-  * Same idea in AGI, everyone contributes to ralize AGI, which then will usher in utopia.
+  * Same idea in AGI, everyone contributes to realize AGI, which then will usher in utopia.
   * The problem is finding meaning in something greater doesn't work. See Ayers paper: Claims of Philosophy
 * **Why care about a replica? Why not care only about myself?**
   * Because identity is an illusion.

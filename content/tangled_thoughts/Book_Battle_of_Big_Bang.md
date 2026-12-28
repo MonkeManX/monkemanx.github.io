@@ -24,7 +24,7 @@ Finally, the fourth assumption is almost certainly incorrect because it contradi
 
 In other words, the theorem that scientists relied on to argue for a beginning of the universe rests on several shaky assumptions.
 
-If the universe didn’t start with a Big Bang, what then? The honest answer is: we don’t really know. There are many competing theories, each with advantages and disadvantages. Some believe the universe is cyclic, instead of a Big Bang, there is a “bounce.” Others propose the “Big Rip,” in which the universe tears itself apart and is reborn. Some theories suggest the universe is past- and future-eternal. Others propose that it arose through a process of cosmic natural selection, or that it emerged through quantum tunneling from literally nothing. And there are many more possibilities.
+If the universe didn’t start with a Big Bang, what then? The honest answer is: we don’t really know. There are many competing theories, each with advantages and disadvantages. Some believe the universe is cyclic; instead of a Big Bang, there is a “bounce.” Others propose the “Big Rip,” in which the universe tears itself apart and is reborn. Some theories suggest the universe is past- and future-eternal. Others propose that it arose through a process of cosmic natural selection, or that it emerged through quantum tunneling from literally nothing. And there are many more possibilities.
 
 Personally, **aesthetically**, I like the *ekpyrotic* model best. Not only is it poetic, it also pays homage to the first philosophers, such as the Stoics and Heraclitus, who proposed a similarly named model:
 
@@ -68,7 +68,7 @@ $$
 Hence:
 
 $$
-P(A_n) = 1 - P(A_n^c) = 1 - (1 - p)^n \leq 1 - (e^{-p})^n = 1 - e^{-pn} \to^{n \to \infty} 1 - 0 = 1
+P(A_n) = 1 - P(A_n^c) = 1 - (1 - p)^n \geq 1 - (e^{-p})^n = 1 - e^{-pn} \to^{n \to \infty} 1 - 0 = 1
 $$
 
 Thus, with infinitely many trials, the probability of (E) occurring at least once converges to \(1\).

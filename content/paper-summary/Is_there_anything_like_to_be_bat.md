@@ -1,7 +1,7 @@
 ---
 title: 'Is There Anything it is Like to be a Bat?'
 date: 2026-01-07 10:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** Is There Anything it is Like to be a Bat?

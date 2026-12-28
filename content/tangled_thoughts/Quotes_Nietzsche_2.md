@@ -1,7 +1,8 @@
 ---
-title: 'Best Nitzsche Quote'
+title: 'Best Nietzsche Quote'
 date: 2025-11-18 12:00:00
-tags: ["quotes", "Nitzsche"]
+tags: ["Quotes", "Nietzsche"]
+aliases: ["/tangled_thoughts/quotes_nitzsche_2/"]
 ---
 
 > Ich gebe ein Paar Proben von dem, was sich diese kleinen
@@ -16,4 +17,4 @@ tags: ["quotes", "Nitzsche"]
 > ist gross im Himmel. Desgleichen thaten ihre Väter den Prophe­
 > ten auch“ ((Luc. 6, 23)) U n v e r s c h ä m t e s  Gesindel! Es ver­gleicht sich bereits mit den Propheten ...
 >
-> ~ Antichrist § 45, Nitzsche
+> ~ Antichrist § 45, Nietzsche

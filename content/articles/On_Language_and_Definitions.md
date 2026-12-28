@@ -15,7 +15,7 @@ Yet, even though it is so important, we understand very little about it and ofte
 
 But in order to do that, we first need to understand certain things about language. First and foremost: what is the goal of language, and how can we achieve this goal? The goal of language, to put it plainly, is to communicate with each other. For this communication to be possible, it is essential that we share meanings for words. This means that when I speak a certain word, I evoke in you roughly the same images as the ones I have in my head; otherwise, communication becomes impossible.
 
-For example, if I say, “Can you buy an apple for me?” and what I understand by “apple” is a round fruit that is red, slightly sour but also sweet, while the other person understands it as a yellow, sweet, long, and curved fruit (commonly known as a banana), then they will buy that fruit for me. I will be surprised and will not have what I wanted, communication has failed. The shared meaning we have for words is exactly what allows us to avoid this failure.
+For example, if I say, “Can you buy an apple for me?” and what I understand by “apple” is a round fruit that is red, slightly sour but also sweet, while the other person understands it as a yellow, sweet, long, and curved fruit (commonly known as a banana), then they will buy that fruit for me. I will be surprised and will not have what I wanted. Communication has failed. The shared meaning we have for words is exactly what allows us to avoid this failure.
 
 But with that, the question becomes: how does this shared meaning develop? How can we be sure that it develops properly and that our understanding of words does not diverge?
 
@@ -25,7 +25,7 @@ As we grow, from toddlers, to children, to teenagers, to adults, we are constant
 
 These associations are roughly similar within a culture because we acquire them from our parents and the media. As we grow up, we participate in this shared web of meaning by communicating and by using words when the same associations arise. So the reason we have shared meaning is that we associate certain things with words, and these associations are, within a society, relatively homogeneous.
 
-However, these associations are not universal; they differ from society to society. Each society has a slightly different understanding of words. This does not mean we cannot communicate across societies, we can use translation to map words from one language to another, but this translation will always be imperfect. Because of differences in history and culture, different societies associate different things with what may seem like the same concept.
+However, these associations are not universal; they differ from society to society. Each society has a slightly different understanding of words. This does not mean we cannot communicate across societies; we can use translation to map words from one language to another, but this translation will always be imperfect. Because of differences in history and culture, different societies associate different things with what may seem like the same concept.
 
 To make this more concrete, consider the English word “home” and its German counterpart “Heimat.” Although they appear to have the same meaning, there are important differences. Because Germany was not unified for a long time, poets used the word “Heimat” to advocate for German unification, and this gave the word associations that do not exist in English, where this historical process did not occur.
 
@@ -69,7 +69,7 @@ I do not want to elaborate on his argument in full detail here; if you are inter
 
 One way is to introduce a meta-time, a time about time. We move from “I am now eating an apple” to “Yesterday, I said ‘I am now eating an apple.’” But now change occurs at the level of this meta-time as well, which would require a meta-meta-time, and so on. This leads to an infinite regress. From this, McTaggart concludes that the concept of time is contradictory and therefore unreal.
 
-But the argument itself is not what matters here. What matters is what just happened. Let’s take a step back. We tried to explain time by constructing two rivalry systems, the A-series and the B-series, each driven by a different intuition: that time is categorical and that time is relational. These intuitions pull us in different directions, and from each we build a theory. These theories then conflict or lead to contradictions. Each has its own problems (e.g., no change in the B-series, contradiction in the A-series), and to resolve these problems we must make our theories more complex or introduce additional assumptions.
+But the argument itself is not what matters here. What matters is what just happened. Let’s take a step back. We tried to explain time by constructing two rival systems, the A-series and the B-series, each driven by a different intuition: that time is categorical and that time is relational. These intuitions pull us in different directions, and from each we build a theory. These theories then conflict or lead to contradictions. Each has its own problems (e.g., no change in the B-series, contradiction in the A-series), and to resolve these problems we must make our theories more complex or introduce additional assumptions.
 
 This is exactly the process described earlier. We start with a set of associations tied to a word, extract particular intuitions, and then build systems around them. But the problem did not arise at the level of argumentation or conclusion, it arose at the very first step: we tried to systematize something that cannot be fully systematized.
 
@@ -101,7 +101,7 @@ It is like trying to assemble a puzzle where the pieces do not quite fit. Instea
 
 I like to call this “the game of bitter pill swallowing.” What we are doing, even though we claim to be searching for truth, is constructing worldviews that minimize the problems we personally find most troubling. It becomes a competition to adopt the theory that requires us to swallow the fewest “bitter pills”, whether that means abandoning truth for coherence in emotivism, or positing mysterious faculties to perceive moral facts in realism. To a certain extent, adopting different philosophical positions reveals more about ourselves than about the nature of reality; rather than accepting the position that is closest to the truth, we tend to accept the one that fits us best.
 
-There is another way of understanding what is happening, besides the “set of associations” framework I have used so far. We can instead say that we have certain concepts: like time, morality (or identity), that are not singular, unified entities, but are constituted by many different phenomena.
+There is another way of understanding what is happening, besides the “set of associations” framework I have used so far. We can instead say that we have certain concepts, like time or morality (or identity), that are not singular, unified entities, but are constituted by many different phenomena.
 
 Take time as an example. When we talk about time, we are actually referring to several distinct phenomena. One of them is **change**: we observe how things around us transform, leaves turn from green to brown and fall from trees, food spoils, objects decay. We group these observations under the concept of time. But there is also another phenomenon: **memory**. We can remember things we did in the past, like the apple we ate yesterday or playing in the sand as a child. This too is a phenomenon we associate with time, yet it is clearly distinct from change.
 
@@ -111,7 +111,7 @@ What we humans do is observe these different phenomena and group them together u
 
 One way to avoid the problems with models discussed earlier is to stop focusing on these high-level terms like “time” or “morality” and instead focus on the underlying phenomena themselves, as suggested in the paper *The Unimportance of Identity*. Instead of speaking about time and building models around it, we speak about change and memory. Instead of speaking about morality, we speak about emotion and deliberation.
 
-This has two advantages. First, it simplifies our models, we have fewer “bitter pills” to swallow. Second, we do not lose anything in doing so. Whenever we would talk about the broader concept, we can instead refer to the specific phenomenon that is relevant in that context. This makes our thinking more precise and less confusing.
+This has two advantages. First, it simplifies our models; we have fewer “bitter pills” to swallow. Second, we do not lose anything in doing so. Whenever we would talk about the broader concept, we can instead refer to the specific phenomenon that is relevant in that context. This makes our thinking more precise and less confusing.
 
 
 ## 5. The Role of Models in Understanding the World
@@ -131,5 +131,5 @@ Models, then, have their proper use and should not be abandoned. But we should a
 Source:
 - [The Unimportance of Identity](/paper-summary/unimportance_of_identity/)
 - [The Unreality of Time](/paper-summary/the_unreality_of_time/)
-- [Disagreement and the Semantics of Normative and Evaluative Terms](/paper-summary/disagreements_semantics_ofnormative_terms/)
+- [Disagreement and the Semantics of Normative and Evaluative Terms](/paper-summary/disagreements_semantics_of_normative_terms/)
 - My thoughts

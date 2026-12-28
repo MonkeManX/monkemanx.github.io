@@ -7,7 +7,7 @@ tags: ["Philosophy", "Theology"]
 {{< info "Info">}}
 This is a follow-up to the article ["Nature of God"](/articles/nature_of_god/), discussing why it makes sense to imagine God as an entity that possesses all attributes in their maximal form—and why this view is ultimately inadequate to fully describe God.  
 
-The topic, of this article, is already addressed in Aquinas's *Summa Theologiae*, though I have not yet read it, so take everything in here with a grain of salt.
+The topic of this article is already addressed in Aquinas's *Summa Theologiae*, though I have not yet read it, so take everything in here with a grain of salt.
 {{< /info >}}
 
 {{< info "Info">}}
@@ -76,7 +76,7 @@ So why don’t we accept these arguments, but are sometimes tempted to accept th
 To address this, I want to draw two important distinctions that show why the ontological argument, as presented above, ultimately falls short:
 
 1. *The difference between contingency and necessity.*
-2. *The homogeneity of the divine nature.* i.e. Divine Simplicity
+2. *The homogeneity of the divine nature.* i.e., Divine Simplicity
 
 These distinctions help show why a perfect island (which is contingent) or an imperfect being (which is not fully divine) do not fit the same logical structure as the God of classical theism.
 
@@ -91,7 +91,7 @@ If we imagine the existence of multiple possible worlds or universes, then a thi
 
 On the other hand, in all possible worlds, 2 + 2 = 4. This mathematical truth is often considered **necessary**—although even that is not entirely uncontroversial ([see here](https://philosophy.stackexchange.com/questions/37969/why-is-22-4-a-necessary-truth)).
 
-{{< details "Another Argument for God being Nessecary" "false" >}}
+{{< details "Another Argument for God being Necessary" "false" >}}
 
 Let’s now consider God: is God contingent or necessary?
 
@@ -278,7 +278,7 @@ Does this make logical sense? No—but that’s the point.
 
 Kant differentiates between the **noumenal world** and the **phenomenal world**. The noumenal world is the world as it truly is—the pure essence and form—while the phenomenal world is how we, as humans, experience the world. But why is there this differentiation? Why don't we perceive the world as it truly is?
 
-There are many reasons for this. Our sense organs are imperfect: some humans are color blind, others can see [better or worse](https://ismy.blue/). Even if we had perfect eyes, we would still only be able to see visible light. Animals like bees or dogs can, for example, see ultraviolet light. But it's not just that our sense organs are imperfect—we also bring biases with us. Our experiences shape what we expect to see, and if parts of the visual field are concealed, our brain [fills in the gaps](https://en.wikipedia.org/wiki/Amodal_completion). We can even consider more foundational issues, such as humans perceiving time and space, being built directly in our brain.
+There are many reasons for this. Our sense organs are imperfect: some humans are color blind, others can see [better or worse](https://ismy.blue/). Even if we had perfect eyes, we would still only be able to see visible light. Animals like bees can, for example, see ultraviolet light. But it's not just that our sense organs are imperfect—we also bring biases with us. Our experiences shape what we expect to see, and if parts of the visual field are concealed, our brain [fills in the gaps](https://en.wikipedia.org/wiki/Amodal_completion). We can even consider more foundational issues, such as humans perceiving time and space, being built directly in our brain.
 
 All these imperfections, biases, and many more prevent us from perceiving things as they really are. We can never know things in the noumenal world but only as filtered through our senses and consciousness—like looking through colored sunglasses.
 
@@ -288,7 +288,7 @@ This presents a problem when considering God. There are three possibilities rega
 2. **Phenomenal:** If God belongs to the phenomenal world, we would end up with a Stoic or Schopenhauerian view of God—God as a force or will that permeates the cosmos, rather than a personal, agentic God. This view fits all of Kant's criteria for a thing to be in the phenomenal world: it has a spatiotemporal component (since God is the cosmos), it is mind-dependent (since we perceive God through nature), and it is epistemologically accessible (because we can perceive nature, and with that, God directly).
 3. **Before noumenal and phenomenal:** God transcends both the noumenal and phenomenal realms, existing *before logic*, *before metaphysical distinctions*, and is *predicate-free*. This is the view of God that I described in the previous section.
 
-In none of these realms can the God be fully described using properties. We can either agree that God is indescribable, or we can adopt a more Stoic or Schopenhauerian perspective (which I plan to write more about), but in doing so, we lose the personal aspect of God.
+In none of these realms can God be fully described using properties. We can either agree that God is indescribable, or we can adopt a more Stoic or Schopenhauerian perspective (which I plan to write more about), but in doing so, we lose the personal aspect of God.
 
 
 ### 4.3 Limitation of God
@@ -335,7 +335,7 @@ Importantly, we do not say that God is **predicate-free** and then assign the pr
 > 
 > For surely there is no way in which the Good can be either Intellect or fullness [a state that contains all Forms and complete knowledge], but **is prior** to Intellect and fullness. For Intellect and fullness are after it, since they have need of it to be filled and to complete their thought. And they are close to what has no needs and does not in any way need to think, but they possess true fullness and intellection, because they have it primarily. But what is before them neither needs nor possesses anything; otherwise, it would not be the Good.
 >
-> ~ Plotnius: On Nature, Contemplations, and the One
+> ~ Plotinus: On Nature, Contemplations, and the One
 
 ## 5. Conclusion
 

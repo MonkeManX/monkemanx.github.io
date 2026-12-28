@@ -1,7 +1,7 @@
 ---
 title: 'Resilience Assessment of Large Language Models under Transient Hardware Faults'
 date: 2026-05-08 08:00:00
-tags: ["paper-summary", "Project-ATPG"]
+tags: ["Paper-Summary", "Project-ATPG"]
 ---
 
 **Paper Title:** Resilience Assessment of Large Language Models under Transient Hardware Faults

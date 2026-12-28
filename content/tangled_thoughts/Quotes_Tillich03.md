@@ -1,7 +1,7 @@
 ---
 title: "What faith is not"
 date: 2025-11-27 06:00:00
-tags: ["quotes", "Tillich"]
+tags: ["Quotes", "Tillich"]
 ---
 
 > The most ordinary misinterpretation of faith is to consider it an act of knowledge that has a low degree of evidence. [...]
@@ -28,4 +28,4 @@ It was not only religion which could not accept the restriction of faith to feel
 > Certainly faith, as an act of the whole personality, has strong emotional elements within it. [...] But emotion is not the source of faith. Faith is definite in its direction and concrete in its content. [...]
 It is directed towards the unconditional and appears in a concrete reality that demands and justifies such commitments.
 >
-> ~ Paul Tillich, Dynamics of Faith, Chapter2
+> ~ Paul Tillich, Dynamics of Faith, Chapter 2

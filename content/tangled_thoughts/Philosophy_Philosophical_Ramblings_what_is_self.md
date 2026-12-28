@@ -44,7 +44,7 @@ I tend to favor this fourth definition. Why?
 
 One empirical reason comes from cases of split-brain patients. In rare, extreme cases (e.g., due to epilepsy), the connection between the brain’s hemispheres is severed. The result seems to be *two* separate centers of consciousness within one body. Consciousness, in other words, appears divisible. Similarly, if we connected two brains with a high-bandwidth interface, it's plausible we could *merge* two consciousnesses into one.
 
-In either case, splitting or merging, I would argue that a *new* consciousness emerges, with a fundamentally different experience of being. That means it is not *you*. (See [Sam Harris’s account in *Waking Up*](https://monkemanx.github.io/articles/killing_dream_people/#motivation-biological-imperative-to-simulate-conciousness) for more.)
+In either case, splitting or merging, I would argue that a *new* consciousness emerges, with a fundamentally different experience of being. That means it is not *you*. (See [Sam Harris’s account in *Waking Up*](https://monkemanx.github.io/articles/killing_dream_people/#motivation-biological-imperative-to-simulate-consciousness) for more.)
 
 However, there’s a problem with this model too: conscious experience is constantly shifting. How it feels to be you now is different from how it feels after a meal, or when waking up, or when falling asleep.
 

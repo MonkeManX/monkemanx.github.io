@@ -1,9 +1,17 @@
 <!DOCTYPE html>
 <html>
   <head>
-      {{ with .OutputFormats.Get "rss" -}}
-        {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
+      {{- /* Main feed on every page, then the feed of the current list or section */ -}}
+      {{ with site.Home.OutputFormats.Get "rss" -}}
+        {{ printf `<link rel="alternate" type=%q href=%q title=%q>` .MediaType.Type .Permalink site.Title | safeHTML }}
       {{ end }}
+      {{- $feedPage := . -}}
+      {{- if .IsPage }}{{ $feedPage = .CurrentSection }}{{ end -}}
+      {{- if and $feedPage (in (slice "section" "term") $feedPage.Kind) -}}
+        {{ with $feedPage.OutputFormats.Get "rss" -}}
+          {{ printf `<link rel="alternate" type=%q href=%q title=%q>` .MediaType.Type .Permalink (partial "feed-title.html" $feedPage) | safeHTML }}
+        {{ end }}
+      {{- end }}
       <a id="top"></a>
       <meta charset="utf-8">
       <meta name="viewport"

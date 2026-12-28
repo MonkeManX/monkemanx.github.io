@@ -6,7 +6,7 @@ draft: True
 ---
 
 Sources of inauthenticity:
-- meditated experineces
+- mediated experiences
     - taking pictures trivial example, porn
     - looking through your home at the concert while recording
 - algorithmic dependence recommender systems
@@ -16,13 +16,13 @@ Sources of inauthenticity:
     - thinking or saying I am already .... old, I have to be married/job/studied/own house.
     - doing a job because it's stable
     - virtue signaling
-    - laughing at a unfunny joke
-    - crying when it's exspected to e.g. Grandpa funeral, this as motivational example
+    - laughing at an unfunny joke
+    - crying when it's expected, e.g. at Grandpa's funeral, this as motivational example
 - Simulacras
     - Troopish Media/Stories
-     - ai generated content e.g. chat got stable difussion
+     - AI generated content e.g. ChatGPT, Stable Diffusion
 - performative emotion belief
-    - ovwrl emotional music in movies tells you how to feel
-    - holding same political belief as group
+    - overly emotional music in movies tells you how to feel
+    - holding the same political belief as the group
 
-- gifts, should be somethign that is given t osomeone withotu any expsctenctymcy of return, this includs the other beign thankfull for it or wanting to see some reaction from them for the gift, being thakful bcs society sepecty it is performative and not authnethic
+- gifts should be something that is given to someone without any expectancy of return; this includes the other being thankful for it or wanting to see some reaction from them for the gift, being thankful because society expects it is performative and not authentic

@@ -1,7 +1,7 @@
 ---
 title: 'Byte Latent Transformer: Patches Scale Better Than Tokens'
 date: 2024-12-23
-tags: ["paper-summary", "LLM"]
+tags: ["Paper-Summary", "LLM"]
 ---
 
 **Paper Title:** Byte Latent Transformer: Patches Scale Better Than Tokens  

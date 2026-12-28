@@ -1,5 +1,5 @@
 ---
-title: "Eric by Terry Pratchet"
+title: "Eric by Terry Pratchett"
 date: 2025-05-22 17:00:00
 tags: ["Book", "Discworld"]
 ---
@@ -10,7 +10,7 @@ Part of the *Discworld* series, but it's pretty standalone and can be read witho
 
 It’s a whimsical story, very much focused on comedy, satirizing everything from classic wizard tropes to the concept of Christian hell.
 
-Random side thought: why did the demon from the myth of Sisyphus sound like the fat girl from *Derry Girls* in the audiobook version? Maybe it's because, both are irish.
+Random side thought: why did the demon from the myth of Sisyphus sound like the fat girl from *Derry Girls* in the audiobook version? Maybe it's because they are both Irish.
 
 Also, how the fuck does hell work? If you get promoted for being incompetent or doing something otherwise bad, does that mean all the top guys in hell are literally useless?
 

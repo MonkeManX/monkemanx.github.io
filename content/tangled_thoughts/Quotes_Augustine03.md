@@ -1,7 +1,7 @@
 ---
 title: 'How little of it my tongue could put into words.'
 date: 2025-12-18 18:00:00
-tags: ["quotes", "augustine"]
+tags: ["Quotes", "Augustine"]
 ---
 
 > As in silence I vigorously pursued my quest, inarticulate sufferings of my

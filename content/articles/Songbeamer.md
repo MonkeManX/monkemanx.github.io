@@ -1,7 +1,7 @@
 ---
 title: 'God Said Let There Be Light, Not Audio or: Running SongBeamer on Linux Without Losing Your Faith or: I Want My Tuesday Back'
 date: 2026-12-08 18:00:00
-tags: ["Nixos"]
+tags: ["NixOS"]
 ---
 
 Did you ever have to help a fellow church brother display church gospel songs? Have you ever been asked to play some obscure song presentation format that nobody has ever heard of, simply because "you're studying computer science, so obviously you can do computer stuff"?

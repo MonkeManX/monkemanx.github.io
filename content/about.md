@@ -21,7 +21,7 @@ This section is a work in progress, and I will add entries to it whenever I writ
 
 **Value Theory**
 - What deserves *moral consideration*? A: [Capability to deploy consciousness](/articles/when_does_a_something_deserve_moral_considerations/) and [Capacity to experience Suffering](/tangled_thoughts/philosophy_philosophical_ramblings_pain_conciousness_animals/)
-- What do we *value*? A: [Value arises from Subjectivity](/articles/where_the_eiffel_tower_is_is_not_obejctive/).
+- What do we *value*? A: [Value arises from Subjectivity](/articles/where_the_eiffel_tower_is_is_not_objective/).
 
 **Ethics**
 - What does *ought* mean? A: [Ought as an outdated concept](/articles/the_meaning_of_ought/)

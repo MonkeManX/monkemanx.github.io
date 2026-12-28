@@ -1,7 +1,7 @@
 ---
 title: 'The Stoic Sage'
 date: 2025-03-23 09:00:00
-tags: ["quotes", "epictetus"]
+tags: ["Quotes", "Epictetus"]
 ---
 
 > Observe yourselves thus in your actions and you will find out to what sect of the philosophers you belong. You will find that most of you are [Epicureans, some few Peripatetics](/tangled_thoughts/philosophy_ancient_philosophy/), but these without any backbone; for wherein do you in fact show that you consider virtue equal to all things else, or even superior?   

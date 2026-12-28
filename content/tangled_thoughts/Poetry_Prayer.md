@@ -23,5 +23,5 @@ and become a story I forgot to tell.
 Help me. Even as I write these words I am planning
 to rise from the chair as soon as I finish this sentence.
 
-~ Prayer,  Marie Howe
+~ Prayer, Marie Howe
 {{< /poem >}}

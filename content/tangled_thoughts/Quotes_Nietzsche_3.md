@@ -1,7 +1,8 @@
 ---
 title: 'Die Heerde und die Moralität'
 date: 2026-01-12 12:00:00
-tags: ["quotes", "Nitzsche"]
+tags: ["Quotes", "Nietzsche"]
+aliases: ["/tangled_thoughts/quotes_nitzsche_3/"]
 ---
 
 > **So lange die Nützlichkeit, die in den moralischen Werth-

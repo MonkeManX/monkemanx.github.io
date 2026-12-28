@@ -1,5 +1,5 @@
 ---
-title: His Mothers House (1974)
+title: His Mother's House (1974)
 date: 2025-01-11 20:00:00
 tags: ["Movie", "Smut"]
 ---
@@ -14,4 +14,4 @@ This movie had the worst quality ever. The sound was choppy, and there was const
     "350 cubic meter penalty."
     "Visit without coffee cup. Do you wish to stay?"
 
-But even if the quality weren’t so terrible, the movie itself is hot garbage, it doesn't have a single reddeming quality. 2/10.
+But even if the quality weren’t so terrible, the movie itself is hot garbage, it doesn't have a single redeeming quality. 2/10.

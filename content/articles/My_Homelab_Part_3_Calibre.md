@@ -2,7 +2,7 @@
 title: 'My Homelab Part 3: Calibre'
 updated: 2024-01-27 22:27:05Z
 date: 2024-01-19 11:30:23Z
-tags: ["homelab"]
+tags: ["Homelab"]
 ---
 
 In my free time, I enjoy reading books. For a long time, I organized the books I read on physical paper notes. However, as the list grew longer and paper deteriorated over time, I realized it was impractical. To address this, I decided to switch to a digital organization strategy, and for that, I chose the software Calibre.
@@ -38,7 +38,7 @@ In Docker, to start a container, you typically use a long command with configura
 A better option is Docker Compose, where all the configurations are placed in a `compose.yaml` file, making it clearer and easier to reproduce.
 
 In general the docker compose file uses [YAML](https://en.wikipedia.org/wiki/YAML) as a file format, which is a human readable data language.
-The Compose files uses some predefined keys that can be used to configure how docker should behave, to read more [check this out](https://docs.docker.com/compose/).
+The Compose file uses some predefined keys that can be used to configure how docker should behave, to read more [check this out](https://docs.docker.com/compose/).
 
 The Docker Compose file for Calibre I used is as follows:
 ```yaml
@@ -54,7 +54,7 @@ services:
       - TZ=Europe/Berlin
     volumes:
       - /root/calibre/config:/config
-      - /mnt/externalDisk/calibre/libary:/books
+      - /mnt/externalDisk/calibre/library:/books
     ports:
       - 8083:8083
     restart: unless-stopped
@@ -104,7 +104,7 @@ To install Calibre on your server, follow these steps:
     {{< /rawhtml >}}
     Should the default login data have changed, you should be able to find them on the [image doc site](https://docs.linuxserver.io/images/docker-calibre-web/#version-tags) of calibre.
 
-7. After login in you should get greeted by a window similar to the image below.
+7. After logging in you should get greeted by a window similar to the image below.
 
     {{< rawhtml >}}
     <figure>
@@ -113,28 +113,28 @@ To install Calibre on your server, follow these steps:
     {{< /rawhtml >}}
 
 In order to function properly Calibre-Web will need a virtual library, which is a databank that saves all the information about your books.
-Unfortunately Calibre-Web, doesn't let you create new  libraries from scratch, instead it only works with already created existing libraries.
+Unfortunately Calibre-Web doesn't let you create new libraries from scratch, instead it only works with already created existing libraries.
 For that you can either:
-- Download Calibre on your computer create an empty library and export it or
+- Download Calibre on your computer, create an empty library and export it or
 - You can download an already created database, via the command: 
 	```sh
-	weget sempervieo.de/metadata.db
+	wget sempervieo.de/metadata.db
 	```  
-	If you do download this file make sure to make yourself the owner of the file and give you full permission on this file(see "My Homelab Part 2: DietPi").
+	If you do download this file make sure to make yourself the owner of the file and give yourself full permission on this file(see "My Homelab Part 2: DietPi").
 	
 After you have downloaded or created the file move the file into your books volume, that you have defined in your `compose` file. Following that, you should be able to select the books folder as database folder in the Calibre-Web application.
 
 The last thing you should do, is enabling uploads of books via Calibre-Web and change your password. To do that navigate to
-- `Configuration -> Edit Basic Confguration -> Feature Configuration -> Enable Uploads`
+- `Configuration -> Edit Basic Configuration -> Feature Configuration -> Enable Uploads`
 - `admin -> edit user`
 
 ## OPDS
 
-The Open Publication Distribution System (OPDS) is an electronic catalog format for electronic publications. OPDS can be used on the server to enable clients, such as e-readers or programs with ODPS support, to discover and download e-books.
+The Open Publication Distribution System (OPDS) is an electronic catalog format for electronic publications. OPDS can be used on the server to enable clients, such as e-readers or programs with OPDS support, to discover and download e-books.
 
-I use ODPS to download books to my e-reader (which uses Koreader software) or to my computer (which uses Calibre) whenever I want to read an e-book.
+I use OPDS to download books to my e-reader (which uses Koreader software) or to my computer (which uses Calibre) whenever I want to read an e-book.
 
-To configure ODPS for Koreader:
+To configure OPDS for Koreader:
 1. Open the menu by tapping on the top of the screen
 2. Navigate to the magnifying glass.
 
@@ -144,7 +144,7 @@ To configure ODPS for Koreader:
     </figure>
     {{< /rawhtml >}}
 
-3. Press the ODPD Catalog option, and press the + Button in the top left corner to add an ODPS Catalogue.
+3. Press the OPDS Catalog option, and press the + Button in the top left corner to add an OPDS catalog.
 
     {{< rawhtml >}}
     <figure>
@@ -152,8 +152,8 @@ To configure ODPS for Koreader:
     </figure>
     {{< /rawhtml >}}
 
-4. Choose a catalogue name; the catalogue URL should be: `http://<Server_IP>:Calibre_Port/opds`. Enter the username and password defined in your Calibre-Web server.
-5. To connect to your OPDS catalogue, press the newly added catalogue.
+4. Choose a catalog name; the catalog URL should be: `http://<Server_IP>:Calibre_Port/opds`. Enter the username and password defined in your Calibre-Web server.
+5. To connect to your OPDS catalog, press the newly added catalog.
 
 As a last piece of advice,[Annas Archive](https://annas-archive.org/) has an enormous library of e-books available for free download. However, please keep in mind that supporting authors is crucial for them to continue producing their awesome works.
 

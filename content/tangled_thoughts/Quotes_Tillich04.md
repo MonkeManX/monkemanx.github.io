@@ -1,7 +1,7 @@
 ---
 title: "Symbols and Signs"
 date: 2025-11-27 12:00:00
-tags: ["quotes", "Tillich"]
+tags: ["Quotes", "Tillich"]
 ---
 
 > Man's ultimate concern must be expressed symbolically, because symbolic language alone is able to express the ultimate [...]

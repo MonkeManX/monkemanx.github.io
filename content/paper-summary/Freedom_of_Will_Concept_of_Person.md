@@ -1,7 +1,7 @@
 ---
 title: 'Freedom of the Will and the Concept of a Person'
 date: 2025-05-27 13:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** Freedom of the Will and the Concept of a Person  

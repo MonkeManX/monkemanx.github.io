@@ -15,7 +15,7 @@ While businessman Zsa-Zsa Korda is multiple times confronted with near-death exp
 We can see her fall into vice through first her acceptance of gifts from her father, such as the rosary made of diamonds, a dagger, and a pipe decorated with diamonds (vice: greed), her consumption of first beer then cocktails and, in the end, whiskey (vice: indulgence), killing a pilot with a hand grenade (thou shalt not kill), and, in her love interest with the spy, reading pornographic books (vice: lust).
 This battle is not only fought in the actions of the businessman throughout the film, but also in his flashbacks/dreams where he sees himself being judged before a divine court, with his defender being the adversary (i.e., Satan). Each divine court scene represents a different vice/virtue: the first trial is about his greed for money, represented by the deer full of money that he offered as a sacrifice in the court; the second is about his lust for women, represented by his daughter accusing him; and the third concerns the virtue of hope, the belief in a better tomorrow, the belief in Jesus Christ and God.
 
-Quick thought: with his brother trying to kill him, do we have an Cain/Able story?
+Quick thought: with his brother trying to kill him, do we have a Cain and Abel story?
 
 Another interesting interpretation, beside the biblical one, is the Stoic one: if one wants to become a virtuous man one should surround oneself with virtuous men; if one surrounds oneself with viceful men one will become viceful.
 

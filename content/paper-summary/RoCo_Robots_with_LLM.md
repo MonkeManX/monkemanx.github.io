@@ -1,7 +1,7 @@
 ---
 title: 'RoCo: Dialectic Multi-Robot Collaboration with Large Language Models'  
 date: 2024-04-14 09:30:00+0200
-tags: ["paper-summary", "LLM", "Robots"]
+tags: ["Paper-Summary", "LLM", "Robotics"]
 ---
 
 **Paper Title:** RoCo: Dialectic Multi-Robot Collaboration with Large Language Models    

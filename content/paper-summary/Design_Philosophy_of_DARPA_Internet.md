@@ -1,7 +1,7 @@
 ---
 title: 'The Design Philosophy of the DARPA Internet Protocols'
 date: 2025-05-07 10:00:00
-tags: ["paper-summary", "telematics"]
+tags: ["Paper-Summary", "Telematics"]
 ---
 **Paper Title:** The Design Philosophy of the DARPA Internet Protocols   
 **Link to Paper:** https://dl.acm.org/doi/10.1145/52325.52336   

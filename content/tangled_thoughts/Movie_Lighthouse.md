@@ -19,6 +19,6 @@ The light of the lighthouse symbolizes the kind of salvation both men hope to fi
 >
 > That trouble once removed, all change of scene will become pleasant; though you may be driven to the uttermost ends of the earth, in whatever corner of a savage land you may find yourself, that place, however forbidding, will be to you a hospitable abode. The person you are matters more than the place to which you go; for that reason we should not make the mind a bondsman to any one place.
 >
-> ~ Senneca, On Travel as a Cure for Discontent
+> ~ Seneca, On Travel as a Cure for Discontent
 
 That’s all I got. 7/10.

@@ -2,7 +2,7 @@
 title: 'My Homelab Part 5: HomeAssistant with Zigbee2MQTT'
 updated: 2024-01-28 17:31:32Z
 date: 2024-01-19 11:34:15Z
-tags: ["homelab"]
+tags: ["Homelab"]
 ---
 
 As I hinted in my initial post of this series, "My Homelab Part 0: Prologue," my motivation for incorporating Home Assistant into my server revolves around dynamically scheduling the lights in my room. This functionality enables me to wake up gradually with softly illuminated surroundings and help me fall asleep with lights that gradually fade away. However, Home Assistant's capabilities extend beyond light control.
@@ -18,7 +18,7 @@ Home Assistant is a free and open-source software designed for home automation. 
 
 Smart homes integrate IoT devices, allowing them to connect to a central hub and exchange data. Examples of these devices include:
 - Smart bulbs
-- Sensors (e.g., smoke detectors, power detectors, air quality measure's)
+- Sensors (e.g., smoke detectors, power detectors, air quality measures)
 - Smart buttons and switches
 - Home appliances (e.g., fridge, freezer, microwave, washing machine)
 - Home thermostat
@@ -114,7 +114,7 @@ docker compose -f HomeAssistant-compose.yml up -d
 
 You should find the service at the following URL: `http://Server_IP:Service_Port_Number` after creating an account.
 
-After you have create an account your portal should look similar(without the lights and automation's) to this:
+After you have created an account, your portal should look similar (without the lights and automations) to this:
 
 {{< rawhtml >}}
 <figure>
@@ -163,7 +163,7 @@ To display Zigbee2MQTT devices in Home Assistant, enable the MQTT integration by
 
 Following these steps, you should be able to see all your Zigbee2MQTT devices integrated into Home Assistant.
 
-## Automation's in Home Assistant
+## Automations in Home Assistant
 
 Congratulations on successfully installing Home Assistant and Zigbee2MQTT, enabling you to control your smart devices. However, the true power of Home Assistant lies in its Automation capabilities, allowing you to define schedules and sequences of actions tailored to your preferences.
 
@@ -181,9 +181,9 @@ You have the option to create automations using nodes in the web interface or by
 </figure>
 {{< /rawhtml >}}
 
-The first thing you asked it to select a `trigger`, a trigger defines when you automation should be executed this could be something as simple as a certain time or something much more complex.
+The first thing you have to do is select a `trigger`. A trigger defines when your automation should be executed this could be something as simple as a certain time or something much more complex.
 Next up is a `condition`, this is a limitation on the trigger if the condition is not met the automation will not execute, you do not need to use a condition.
-The last thing is a `action`, this defines what should happen after the trigger is triggered and the condition is met.
+The last thing is an `action`, this defines what should happen after the trigger is triggered and the condition is met.
 
 Here's an example automation that gradually turns on lights in the morning:
 {{< details "Click here to show it" >}}

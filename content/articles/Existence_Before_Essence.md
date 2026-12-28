@@ -14,13 +14,13 @@ In my last few articles, I identified various problems with contemporary analyti
 
 In [*On Language and Definitions*](/articles/on_language_and_definitions/), I argued that philosophical debates about "what is" questions go wrong because we try to systematize something that cannot be fully systematized. Meaning, I claimed, arises from a loose set of associations, not from strict rules. We build elaborate theories around single intuitions, ignoring the messiness of how words actually work. I identified the cause as language itself.
 
-In [*The Eiffel Tower is NOT in Paris!*](/articles/where_the_eiffel_tower_is_is_not_obejctive/), I argued that even seemingly objective statements like "The Eiffel Tower is in Paris" contain elements of subjectivity, in how they are expressed, how they are interpreted, and even in the underlying spatial concepts that depend on *Dasein* for their meaning.
+In [*The Eiffel Tower is NOT in Paris!*](/articles/where_the_eiffel_tower_is_is_not_objective/), I argued that even seemingly objective statements like "The Eiffel Tower is in Paris" contain elements of subjectivity, in how they are expressed, how they are interpreted, and even in the underlying spatial concepts that depend on *Dasein* for their meaning.
 
 In [*Stop Asking What Things Are*](/articles/against_essentialism/), I rejected essentialism entirely. I argued that concepts do not have an inner essence waiting to be discovered, and that papers like *On Bullshit* or *Is Justified True Belief Knowledge?* proceed as if there were a single thing called "bullshit" or "knowledge" whose ultimate nature we could uncover. I called myself a non-essentialist.
 
 In [*An Argument for Veganism and an Argument for Amoralism*](/articles/argument_for_veganism/), I traced the problem with morality to normative force: morality binds us only as strongly as we desire it to. We can opt out. The authority of morality depends on a desire that can be changed.
 
-All of these analyses are, I think, not wrong. But they are incomplete. They identify mechanisms: language, subjectivity, anti-essentialism and desire, without identifying what drives the whole machine.
+All of these analyzes are, I think, not wrong. But they are incomplete. They identify mechanisms: language, subjectivity, anti-essentialism and desire, without identifying what drives the whole machine.
 
 ## 3. What I Missed: The Root Cause
 
@@ -32,7 +32,7 @@ We assume that **essence comes before existence**. Here is how this assumption p
 
 This is the mistake that runs through all of the problems I identified earlier. It is, to borrow a phrase from [Max Stirner](https://en.wikipedia.org/wiki/Max_Stirner), a *spook*, a mental abstraction that has taken on a life of its own and now haunts us.
 
-Consider the seminar on Augustine I am currently participating in. The topic of grace came up, and the group was asked to characterize grace. To answer the question "What is grace?" Various answers were given. Some said the definition involves someone more powerful than you granting something that is not societal expected. Then the argument turned on whether grace necessarily involves some kind of moral wrongdoing on the part of the recipient. One side argued it did; the other argued it did not.
+Consider the seminar on Augustine I am currently participating in. The topic of grace came up, and the group was asked to characterize grace. To answer the question "What is grace?" Various answers were given. Some said the definition involves someone more powerful than you granting something that is not socially expected. Then the argument turned on whether grace necessarily involves some kind of moral wrongdoing on the part of the recipient. One side argued it did; the other argued it did not.
 
 From my perspective, the whole argument was going wrong from the start. It is not that we *cannot* give an account of the essence of grace, we can, we humans are perfectly capable of creating definitions. The problem is that there is not, and will never be, a definition that is completely objective and universal. Not because our language is imprecise, not because we are bad at thinking, but because the meaning of grace is subject to constant negotiation. It changes over time, across cultural periods, and between communities. The essence of the word is not fixed, it is being created and recreated as we speak.
 

@@ -1,7 +1,7 @@
 ---
 title: 'PRISONBREAK: Jailbreaking Large Language Models With at Most Twenty-Five Targeted Bit-flips'
 date: 2026-05-08 14:00:00
-tags: ["paper-summary", "Project-ATPG"]
+tags: ["Paper-Summary", "Project-ATPG"]
 ---
 
 **Paper Title:** PRISONBREAK: Jailbreaking Large Language Models With at Most Twenty-Five Targeted Bit-flips

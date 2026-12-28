@@ -1,7 +1,7 @@
 ---
 title: On a Peaceful Life
 date: 2025-02-03 15:00:00
-tags: ["quotes", "epictetus"]
+tags: ["Quotes", "Epictetus"]
 ---
 
 > "But I was hoping to lead a peaceful life."  

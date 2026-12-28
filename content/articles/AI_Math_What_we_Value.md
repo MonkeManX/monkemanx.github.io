@@ -123,7 +123,7 @@ But these preferences also shape what we consider worth exploring. They influenc
 
 When we imagine exploring a physical landscape, we might think of climbing the highest mountain, exploring a deep cave, or discovering an unfamiliar region. These are the kinds of things that humans tend to find interesting.
 
-But there is no reason to assume that every form of intelligence would [find the same things interesting](/articles/where_the_eiffel_tower_is_is_not_obejctive/). For an insect, the space beneath a particular rock might be a hundred times more significant than a mountain. What looks beautiful to us might look ugly to another being, while something we regard as ugly might be beautiful to it.
+But there is no reason to assume that every form of intelligence would [find the same things interesting](/articles/where_the_eiffel_tower_is_is_not_objective/). For an insect, the space beneath a particular rock might be a hundred times more significant than a mountain. What looks beautiful to us might look ugly to another being, while something we regard as ugly might be beautiful to it.
 
 Our way of existing in the world shapes what we find interesting and worth pursuing. Other forms of intelligence may have entirely different preferences.
 
@@ -150,7 +150,7 @@ AI now holds up a mirror to us. That mirror can produce a lot of anxiety.
 
 ## 3. The joy of mathematics and the value of the process
 
-I agree that humans often focus too much on results and outcomes, and that learning to enjoy the process is important (much about my writing is about that, see [this](/articles/how_to_live/) and [this](/tangled_thoughts/philosophy_philosophical_ramblings_morality/) as example)). However, the rise of AI has not fundamentally changed our ability to enjoy solving mathematical problems ourselves.
+I agree that humans often focus too much on results and outcomes, and that learning to enjoy the process is important (much about my writing is about that, see [this](/articles/how_to_live/) and [this](/tangled_thoughts/philosophy_philosophical_ramblings_morality/) for example). However, the rise of AI has not fundamentally changed our ability to enjoy solving mathematical problems ourselves.
  
 At least in a recreational setting, nobody is forcing you to use a tool you dislike. If you enjoy solving mathematical puzzles, exploring ideas, and discovering things for yourself, you can still do all of that by hand.
 
@@ -272,7 +272,7 @@ First, the claim that these achievements are important when humans accomplish th
 
 Second, although I have discussed AI and LLMs throughout this article as if they were a single entity, they are not. New models are constantly being released by different labs, including Anthropic, OpenAI, DeepSeek, Mistral, and Z.ai. Each new model needs to be evaluated to understand what it can and cannot do.
 
-One difficulty with existing [AI benchmarks is that they can become saturated or contaminated](https://www.jeannelizabeth.com/blog/benchmaxxing-the-ugly-art-of-optimising-for-leaderboards). A model may have encountered benchmark questions or very similar material during training, either deliberately or incidentally. This makes it difficult to determine whether a strong score reflects genuine generalization or familiarity with the material.
+One difficulty with existing [AI benchmarks is that they can become saturated or contaminated](https://www.jeannelizabeth.com/blog/benchmaxxing-the-ugly-art-of-optimizing-for-leaderboards). A model may have encountered benchmark questions or very similar material during training, either deliberately or incidentally. This makes it difficult to determine whether a strong score reflects genuine generalization or familiarity with the material.
 
 Mathematics provides an interesting way to evaluate these systems. There are many open problems for which no accepted solution is known, so a genuinely new result can provide evidence of a model's capabilities beyond its performance on familiar benchmark questions.
 
@@ -284,6 +284,6 @@ There is also a separate question about how AI companies should publish their re
 
 ## Conclusion
 
-Thats it. Make of this what you will.
+That’s it. Make of this what you will.
 
 {{< img src="/attachments/world_as_chill_recreation.jpg" width="60%" >}}

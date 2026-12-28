@@ -1,7 +1,7 @@
 ---
 title: 'Religious Redaction in Qohelet in Light of Mesopotamian Vanity Literature'
 date: 2026-10-29 14:31:35
-tags: ["paper-summary", "biblical studies", "ancient near east", "wisdom literature"]
+tags: ["Paper-Summary", "Biblical Studies", "Ancient Near East", "Wisdom Literature"]
 ---
 
 **Paper Title:** Religious Redaction in Qohelet in Light of Mesopotamian Vanity Literature  

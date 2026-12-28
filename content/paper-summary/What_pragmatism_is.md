@@ -1,7 +1,7 @@
 ---
 title: 'What pragmatism is'
 date: 2026-01-05 10:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** What pragmatism is

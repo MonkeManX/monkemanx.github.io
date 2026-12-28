@@ -1,7 +1,7 @@
 ---
 title: "Confessions (Augustine)"
 date: 2026-02-23 10:00:00
-tags: ["Book", "augustine"]
+tags: ["Book", "Augustine"]
 ---
 
 {{< book image="/attachments/81kMWeENuVL.jpg" >}}

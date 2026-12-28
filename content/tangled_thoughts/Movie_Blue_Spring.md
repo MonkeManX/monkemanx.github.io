@@ -6,4 +6,4 @@ tags: ["Movie"]
 
 {{< thought_image image="/attachments/blue_spring.png" >}}
 
-Thats a movie.
+That's a movie.

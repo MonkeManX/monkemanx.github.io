@@ -1,10 +1,10 @@
 ---
 title: "On Being a Slave to Life"
 date: 2025-05-04 14:30:00
-tags: ["quotes", "Seneca"]
+tags: ["Quotes", "Seneca"]
 ---
 
-> There are times when we ought to die and are unwilling; sometimes we die and are unwilling.No one is so ignorant as not to know that we must at some time die; nevertheless, when one draws near death, one turns to flight, trembles, and laments.      
+> There are times when we ought to die and are unwilling; sometimes we die and are unwilling. No one is so ignorant as not to know that we must at some time die; nevertheless, when one draws near death, one turns to flight, trembles, and laments.      
 > Would you not think him an utter fool who wept because he was not alive a thousand years ago? And is he not just as much of a fool who weeps because he will not be alive a thousand years from now? It is all the same; you will not be, and you were not. Neither of these periods of time belongs to you.  You have been cast upon this point of time; if you would make it longer, how much longer shall you make it? Why weep? Why pray? You are taking pains to no purpose.
 >
 > You think, I suppose, that it is now in order for me to cite some examples of great men. No, I shall cite rather the case of a boy.  

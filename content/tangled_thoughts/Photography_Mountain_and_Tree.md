@@ -1,7 +1,7 @@
 ---
 title: "Mountain"
 date: 2026-07-08 14:00:00
-tags: ["photography"]
+tags: ["Photography"]
 ---
 
 

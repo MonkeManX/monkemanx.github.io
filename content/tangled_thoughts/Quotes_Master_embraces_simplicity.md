@@ -1,7 +1,7 @@
 ---
 title: 'The Master who embraces Simplicity'
 date: 2026-07-03 18:00:00
-tags: ["quotes"]
+tags: ["Quotes"]
 ---
 
 > Honor, position, power, and wealth are like visitors, since they are not eternal things, and once they go, they cannot be retained. It is like the case of flowers in the spring, which must necessarily die and fall to the ground. In attaining them, one is not delighted; in losing them, what sadness is there?

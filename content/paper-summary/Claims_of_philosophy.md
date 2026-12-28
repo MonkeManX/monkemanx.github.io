@@ -1,7 +1,7 @@
 ---
 title: Claims of Philosophy by Ayer A. J
 date: 2024-10-30
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 {{< info "Info" >}}  

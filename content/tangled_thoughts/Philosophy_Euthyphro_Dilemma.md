@@ -2,6 +2,7 @@
 title: Euthyphro Dilemma
 date: 2025-01-07
 tags: ["Philosophy", "Theology"]
+aliases: ["/tangled_thoughts/philosophy_euthyphro_dillema/"]
 ---
 
 1. Do the gods love good actions because they are good?  

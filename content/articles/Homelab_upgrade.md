@@ -1,7 +1,7 @@
 ---
 title: 'Server Upgrade or Documentation of my new Homelab'
 date: 2024-10-05 21:00:00
-tags: ["homelab", "proxmox", "zfs"]
+tags: ["Homelab", "Proxmox", "ZFS"]
 pinned: false
 markup:
   tableOfContents:
@@ -19,20 +19,20 @@ List of Changes Made of This Article:
 
 **15.10.24:** Fixed Typo.
 **23.01.25:** Added a Spacer to the Article.
-**23.05.25:** Added a new Section to Notification Managment.
+**23.05.25:** Added a new Section to Notification Management.
 **28.05.25:** Added a small Section for Quality Control of Radarr.
 
 ## 1. Introduction
 
-For a while now I have been running a Homelab (:= A server that is running at home, often with low budget hardware, hosting several applications.) using a weak Raspberry 3b, originally I was using it to better [regulate my sleep schedule](/articles/my_homelab_part_0_prologue/) using HomeAssistant. But over time the motivation for running my Homelab changed, I wanted to experiment more, learn about various new technologies and more philosophical I wanted to be less dependented on centralized services -- Like, google drive for backups, netflix for entertainment, one drive for syncing devices and many more.
+For a while now I have been running a Homelab (:= A server that is running at home, often with low budget hardware, hosting several applications.) using a weak Raspberry 3b, originally I was using it to better [regulate my sleep schedule](/articles/my_homelab_part_0_prologue/) using HomeAssistant. But over time the motivation for running my Homelab changed, I wanted to experiment more, learn about various new technologies and more philosophical I wanted to be less dependent on centralized services -- Like, google drive for backups, netflix for entertainment, one drive for syncing devices and many more.
 
-And with this change of motivation my demand for my Homelab increased no longer did I want to run a single application, I wanted to run several applications all at once all containerized and virtualized, my two meager external hard drives dangling of my Rasperry Pi was not adequate anymore for my storage need, I wanted more drives and I wanted them in a
-RAID setup for redudancy and with ZFS to prevent bit rot.
-Sadly, my trusted Rasberry 3b was no longer powerfull enough to fullfill my needs, so it was time to upgarde my Homelab to something more powerfull.
+And with this change of motivation my demand for my Homelab increased. No longer did I want to run a single application, I wanted to run several applications all at once all containerized and virtualized, my two meager external hard drives dangling off my Raspberry Pi was not adequate anymore for my storage need, I wanted more drives and I wanted them in a
+RAID setup for redundancy and with ZFS to prevent bit rot.
+Sadly, my trusted Raspberry 3B was no longer powerful enough to fulfill my needs, so it was time to upgrade my Homelab to something more powerfull.
 
-This post is a documentation of this upgrading undertaking, first going over the acquirement of the hardware of my homelab, then the proces of choosing a operating system, and finally through the different applications that I selfhosted with it and the different technologies they interface with.
+This post is a documentation of this upgrading undertaking, first going over the acquirement of the hardware of my homelab, then the process of choosing an operating system, and finally through the different applications that I selfhosted with it and the different technologies they interface with.
 
-This post will probably rather long, because of the sheer amount of software I decided to selfhost, so grab a cup of coffee or tea and enjoy the reading (or not since this will be a bit dry, I'll try to add some semi funny images).
+This post will probably be rather long, because of the sheer amount of software I decided to selfhost, so grab a cup of coffee or tea and enjoy the reading (or not since this will be a bit dry, I'll try to add some semi funny images).
 
 {{< img src="/attachments/Love.jpg" width="50%" >}}
 
@@ -73,12 +73,12 @@ As such I will analyze the requirements of these two functionalities first.
 
 {{< img src="/attachments/it_server.jpg" width="50%" >}}
 
-First of for the NAS, since I want to use my homelab as a media server for movies, tv-shows, music and photos, the most important aspect to consider for the NAS aspect of my server are the storage requirements.
-The biggest bulk of required storage will come from my media server, specfically movies and tv-shows. The size of tv-shows is really hard to compare from series to series, they have different amount of seasons, different amount of episodes per season, different length per episode.
-Movies on the other side, are a lot more handy, they all have roughtly the same length, making the average file size of a movie fairly repsresentetive.
+First off, for the NAS, since I want to use my homelab as a media server for movies, tv-shows, music and photos, the most important aspect to consider for the NAS aspect of my server are the storage requirements.
+The biggest bulk of required storage will come from my media server, specifically movies and TV shows. The size of tv-shows is really hard to compare from series to series, they have different number of seasons, a different number of episodes per season, a different length per episode.
+Movies on the other side, are a lot more handy, they all have roughly the same length, making the average file size of a movie fairly representative.
 Allowing me to estimate my required storage needs, by estimating the average file size of movie first and the extrapolate from there.
 
-So I created a table of various popular movies and their file size, by picking some well known movies and search for them on Piratebay, which reports for each torrent various statistics about it such as: used encoding, resolution, Video-Bitrate and many more.  You can see the table below:
+So I created a table of various popular movies and their file size, by picking some well known movies and searching for them on Piratebay, which reports for each torrent various statistics about it such as: used encoding, resolution, Video-Bitrate and many more.  You can see the table below:
 
 {{< table "movie_data" "Source: Piratebay, August. 2024" >}}
 | Movie Name                         | Release Year   | Movie Length | Encoding | Resolution | File Size(GB) |
@@ -115,13 +115,13 @@ You can skip the following boring python code section, which calculates the aver
 {{< details "Calculating the Average Movie Length" "true" >}}
 
 {{< info "Info" >}}
-For the subsequent calulcations it is important to note, that they are only rough estimates. For example we can have two times the same movie which both use the same encoding, but drastically different file size based on the quality preset choosen when the movie was encoded.
-Another example, I have seen a fair number of movies with the same resolution where they differ in encoding one using `x264` and the other one `x265` and even though `x265` is supposed the more efficient one, the file with the `x264` encoding ends up having a smaller file size (this too is the fault of the set quality preset when encoding).
+For the subsequent calculations it is important to note, that they are only rough estimates. For example we can have two times the same movie which both use the same encoding, but drastically different file size based on the quality preset chosen when the movie was encoded.
+Another example, I have seen a fair number of movies with the same resolution where they differ in encoding one using `x264` and the other one `x265` and even though `x265` is supposed to be the more efficient one, the file with the `x264` encoding ends up having a smaller file size (this too is the fault of the set quality preset when encoding).
 {{< /info >}}
 
-I could have used an calculator to quickly crunch the numbers, but because I like doing it harder than it already is; I used python in combination with pandas, a data anlaysis libary.
+I could have used an calculator to quickly crunch the numbers, but because I like doing it harder than it already is; I used python in combination with pandas, a data analysis library.
 
-The first thing we do is importing the pandas libary and/cap importing our data into python:
+The first thing we do is importing the pandas library and then importing our data into python:
 
 ```python
 import pandas as pd
@@ -133,7 +133,7 @@ Which will return in the following output:
 
 {{< img src="/attachments/homelab_jupyter_1.jpg" width="100%" >}}
 
-As you can see, there are multiple issues: for one we have two weird columns titld `unamed: 0` and `unamed 7` and second our first row is also weird, we should remove both.
+As you can see, there are multiple issues: for one we have two weird columns titled `Unnamed: 0` and `Unnamed: 7` and second our first row is also weird, we should remove both.
 
 ```python
 df = df.dropna(how="all", axis="columns") # drops the columns
@@ -146,7 +146,7 @@ Which will result in the following output:
 
 {{< img src="/attachments/homelab_jupyter_2.jpg" width="70%" >}}
 
-There are still one issue persisting, we have whitespaces in the column names and in the data fields, you can see that through the following command:
+There is still one issue, we have whitespaces in the column names and in the data fields, you can see that through the following command:
 
 
 ```python
@@ -192,7 +192,7 @@ dtypes: object(6)
 memory usage: 1.3+ KB
 ```
 
-As we can see the the column `File Size(GB)` is from type `object`, with which we can't calculate, so we need to transform it into the `float` dtype:
+As we can see, the column `File Size(GB)` is from type `object`, with which we can't calculate, so we need to transform it into the `float` dtype:
 
 ```python
 df["File Size(GB)"] = pd.to_numeric(df["File Size(GB)"])
@@ -243,7 +243,7 @@ With that in mind, 1TB should be sufficient for my movie media needs. However, i
 
 ### 2.2 Processor Requirements
 
-For my processor, there were three important aspects that I needed to consider:
+For my processor, there were four important aspects that I needed to consider:
 - **Number of Cores**: Since the processor would run in a server environment, more cores would help with concurrency.
 - **Power Usage**: Power costs where I live in Germany are rather expensive, so I wanted to minimize them as much as possible.
 - **Integrated Graphics Card**: This would help when streaming movies and TV shows from my server to a client.
@@ -251,7 +251,7 @@ For my processor, there were three important aspects that I needed to consider:
 
 I quickly decided that the processor should be from Intel. Intel processors are great for media streaming due to [Quick Sync Video (QSV)](https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video), Intel's video encoding and decoding engine, which excels at handling video formats like movies. Another reason is that Intel processors come with integrated graphics cards, which QSV uses for the encoding/decoding process. Additionally, Intel’s i3 and i5 processors, particularly from the later generations, are very power efficient—perhaps not as efficient as ARM processors, but still quite close.
 
-It was also fairly easy to decide on which generation of CPU I wanted. Anything beyond the 13th generation was a no-go due to [instability issues](https://www.xda-developers.com/intel-13th-gen-14th-gen-crashes/) with the newer models. Anything older than the 5th generation was out of the question because they don’t support QSV. The 9th generation was ideal, as it was the first to support HVEC codecs, making any generation beyond that a solid choice.
+It was also fairly easy to decide on which generation of CPU I wanted. Anything beyond the 13th generation was a no-go due to [instability issues](https://www.xda-developers.com/intel-13th-gen-14th-gen-crashes/) with the newer models. Anything older than the 5th generation was out of the question because they don’t support QSV. The 9th generation was ideal, as it was the first to support HEVC codecs, making any generation beyond that a solid choice.
 
 An added benefit of processors from the 8th generation onwards is that the default number of cores increased from 4 to 6, which improves performance a lot for multi task workloads. The 9th generation processors use the UHD 630 as their integrated graphics chip, with the next major performance jump arriving in the 11th generation. For more details on codec support for Intel CPUs, you can refer to the [Media Capabilities Supported by Intel Hardware List](https://www.intel.com/content/www/us/en/docs/onevpl/developer-reference-media-intel-hardware/1-1/overview.html#ENCODE-OVERVIEW-9TH).
 
@@ -311,7 +311,7 @@ I thought I had taken a photo when the machine first arrived, but I didn’t, so
 
 {{< img src="/attachments/server_imgs/IMG_20240927_204550120.jpg" width="50%" >}}
 
-Below you can see how I installed the disks into the machine. The ProDesk 600 G5 has exactly four SATA connectors, which is just enough for the disks I needed. I had to get a bit creative with the mounting spots -— Yes, I did use duct tape to mount them.
+Below you can see how I installed the disks into the machine. The ProDesk 600 G5 has exactly four SATA connectors, which is just enough for the disks I needed. I had to get a bit creative with the mounting spots — Yes, I did use duct tape to mount them.
 
 {{< rawhtml >}}
 <figure style="display: flex; justify-content: center;" height="235px">
@@ -321,7 +321,7 @@ Below you can see how I installed the disks into the machine. The ProDesk 600 G5
 {{< /rawhtml >}}
 
 
-## 5. My Storage Situtation
+## 5. My Storage Situation
 
 Before discussing the operating system I chose, I want to first touch on my storage setup. As mentioned earlier, I purchased two 10TB hard drives and a 256GB SSD, in addition to the 256GB SSD that came with the computer. I also had two 1TB external disks lying around that I wanted to use.
 
@@ -365,7 +365,7 @@ There are many more RAID systems than the ones I’ve introduced, but these are 
 
 There are many file systems available to choose from, ranging from long-established ones like EXT4 and Windows-compatible NTFS to more modern options like Btrfs and the relatively new [drama-infested](https://www.phoronix.com/news/Linus-Torvalds-Bcachefs-Regrets) file system, Bcachefs. Each of these file systems has its own strengths and weaknesses.
 
-However, I want to briefly discuss a special file system called **Zettabyte File System (ZFS)**. ZFS has been around in some shape or form since 2001, but it only became widely available on Linux in 2010. It offers some really powerful features. While I won’t provide a comprehensive overview, there are many guides that do a far better job than I ever could, I want like to highlight some of its cool features:
+However, I want to briefly discuss a special file system called **Zettabyte File System (ZFS)**. ZFS has been around in some shape or form since 2001, but it only became widely available on Linux in 2010. It offers some really powerful features. While I won’t provide a comprehensive overview, there are many guides that do a far better job than I ever could, I would like to highlight some of its cool features:
 - **Natively supports RAID storage.**
 - **Prevents [bit rot](https://en.wikipedia.org/wiki/Data_degradation)** through automatic checksum calculation, enabling silent self-healing of data.
 - **Allows for automatic backups and version rollback** through snapshots.
@@ -403,7 +403,7 @@ For the Operating System, I decided to use [Proxmox](https://www.proxmox.com/en/
 
 I'm glad you asked, there are numerous benefits:
 
-- **Increased Security:** Virtualization which containers your programs, enhances security. If one container is compromised, it’s very difficult for an attacker to escalate the breach to the entire system.
+- **Increased Security:** Virtualization, which puts your programs in containers, enhances security. If one container is compromised, it’s very difficult for an attacker to escalate the breach to the entire system.
 - **Avoiding Dependency Conflicts:** If you install everything directly on bare metal, you might run into a major issue: different programs may have conflicting dependencies. This can land you in "dependency hell," resulting in a bloated system. For instance, have you ever (accidentally, of course) installed some programs that depend on [Wayland](https://en.wikipedia.org/wiki/Wayland_(protocol)) and others that depend on [X.Org](https://en.wikipedia.org/wiki/X.Org_Server)? Then, when you try to remove one of them, you find yourself having to reinstall everything. Not fun, right?
 - **Impact of Failure:** Virtualization ensures that if one of your containers fails, whether due to an update or something else, it won’t affect the rest of your system. This minimizes the impact a single program failure can have.
 - **Ease of Management:** Managing your software becomes much simpler. You can start or stop containers in seconds, configure them to start on boot, duplicate them easily, and even limit how many resources each container is allowed to use.
@@ -419,7 +419,7 @@ You could also get all these benefits without using Proxmox by running an operat
 
 Setting up Proxmox is fairly straightforward. First, download the [ISO](https://www.proxmox.com/en/downloads/proxmox-virtual-environment/iso) and create a bootable medium. I recommend using a USB stick, and one tool you can use for this is [Popsicle](https://github.com/pop-os/popsicle).
 
-Next, ramm the USB stick with all the force you can into the correct port of your newly purchased computer (trust me, it helps!). Boot up the computer, enter the BIOS/EFI settings, and select the USB stick as the boot device. Then, follow the [installation guide](https://pve.proxmox.com/wiki/Installation). You’ll need a monitor, keyboard, and mouse during the installation process, but once it's done, you can safely disconnect them.
+Next, ram the USB stick with all the force you can into the correct port of your newly purchased computer (trust me, it helps!). Boot up the computer, enter the BIOS/EFI settings, and select the USB stick as the boot device. Then, follow the [installation guide](https://pve.proxmox.com/wiki/Installation). You’ll need a monitor, keyboard, and mouse during the installation process, but once it's done, you can safely disconnect them.
 
 When you reach the screen where you need to choose the installation destination and if you’re following the same set-up as me, select ZFS with RAID 1 and choose the two SSDs as the target disks. We’ll deal with the external disks and hard drives later.
 
@@ -437,7 +437,7 @@ After the installation is complete, you can remove all peripherals and connect t
 
 ### 6.2 Proxmox: Post Installation Steps
 
-After connecting to Proxmox via the web app, you’ll be prompted to log in. Use the login credentials you created during the installation process, and make sure to write them down somewhere —- It would really suck to forget them. The default username is `root`. When logging in, ensure that `PAM` is selected as the *realm*, or you won’t be able to connect.
+After connecting to Proxmox via the web app, you’ll be prompted to log in. Use the login credentials you created during the installation process, and make sure to write them down somewhere — It would really suck to forget them. The default username is `root`. When logging in, ensure that `PAM` is selected as the *realm*, or you won’t be able to connect.
 
 #### 6.2.1 Activating No-Subscription Repo
 
@@ -461,13 +461,13 @@ If you are finished, this should look like this:
 
 #### 6.2.3 Check Disks S.M.A.R.T Settings
 
-Next, we want to check if [S.M.A.R.T. monitoring](https://en.wikipedia.org/wiki/Self-Monitoring,_Analysis_and_Reporting_Technology) is enabled and functioning. S.M.A.R.T. is a vital monitoring service that performs checks to detect the health of HDDs and SSDs, which is crucial when running a server, as disk failures can happen easily through the constant disk usage. Navigate to: `machine (pve) -> Disks` you can then select the disks and press the `Show S.M.A.R.T values` button. This should similar to this:
+Next, we want to check if [S.M.A.R.T. monitoring](https://en.wikipedia.org/wiki/Self-Monitoring,_Analysis_and_Reporting_Technology) is enabled and functioning. S.M.A.R.T. is a vital monitoring service that performs checks to detect the health of HDDs and SSDs, which is crucial when running a server, as disk failures can happen easily through the constant disk usage. Navigate to: `machine (pve) -> Disks` you can then select the disks and press the `Show S.M.A.R.T values` button. This should look similar to this:
 
 {{< img src="/attachments/proxmox_smart_values.jpg" width="80%" >}}
 
 #### 6.2.4 IOMMU
 
-If you plan to use a graphics card or other PCIe devices inside your containers and VMs, you'll need to enable *IOMMU*. This can be done in your computer's BIOS. The exact steps vary depending on the manufacturer, so I won’t provide further details here. Later, when this is really important I will say more to this.
+If you plan to use a graphics card or other PCIe devices inside your containers and VMs, you'll need to enable *IOMMU*. This can be done in your computer's BIOS. The exact steps vary depending on the manufacturer, so I won’t provide further details here. Later, when this is really important I will say more about this.
 
 ## 7. Creating Our Data Vault with OpenMediaVault NAS
 
@@ -481,7 +481,7 @@ The first step is to download the OpenMediaVault [ISO](https://www.openmediavaul
 
 {{< img src="/attachments/proxmox_upload.jpg" width="80%" >}}
 
-After this you can press the big blue button with the text `Create VM` in the top right to create a virtual machine. For the storage choose `local` we want the VM to run on the SSDs, choose `openmediavault` as ISO image, for the hardware 1 core with 6GB RAM and 32GB disk space should be enough.
+After this you can press the big blue button with the text `Create VM` in the top right to create a virtual machine. For the storage choose `local`, as we want the VM to run on the SSDs, choose `openmediavault` as ISO image, for the hardware 1 core with 6GB RAM and 32GB disk space should be enough.
 
 {{< img src="/attachments/proxmox_nas.jpg" width="80%" >}}
 
@@ -560,7 +560,7 @@ In principle, you can add all the services you self-host that are accessible via
 
 I’ve also previously written about [Vaultwarden](https://github.com/dani-garcia/vaultwarden) in a [prior post](/articles/my_homelab_part_10_vaultwarden/). To recap, it’s a self-hosted, free, open-source password manager based on the popular Bitwarden software.
 
-Vaultwarden can be easily installed using the [Proxmox Helper Scripts by tteck](https://tteck.github.io/Proxmox/), I recommend isntalling it on the local SSD ZFS dataset. Once installed, you can add it to the list of proxy hosts in Nginx, as shown in the previous section. Just remember, when adding a service to Nginx, you should use the **internal IP address** (the one you use to access the service, which you can find using the command `hostname -I` in the container's shell), not the **external IP address**.
+Vaultwarden can be easily installed using the [Proxmox Helper Scripts by tteck](https://tteck.github.io/Proxmox/), I recommend installing it on the local SSD ZFS dataset. Once installed, you can add it to the list of proxy hosts in Nginx, as shown in the previous section. Just remember, when adding a service to Nginx, you should use the **internal IP address** (the one you use to access the service, which you can find using the command `hostname -I` in the container's shell), not the **external IP address**.
 
 ## 10. News Aggregation with FreshRSS
 
@@ -575,7 +575,7 @@ This is where RSS comes in. It gives people the power to take control back from 
 
 The installation for this setup is a bit more complicated than for Vaultwarden since there isn’t a single script available. However, we can use tteck’s [Docker LXC](https://tteck.github.io/Proxmox/#docker-lxc) script and then utilize Docker Compose. Just like with Vaultwarden, copy the command from tteck’s page and paste it into the shell of your Proxmox machine (`pve`). Be sure to use the first link, not the second one, which is based on an Alpine container. When asked whether you want to install additional software, only agree to `docker-compose`.
 
-Once the installation is complete, a new container should appear in your Proxmox sidebar. It’s a good idea to give it a more specific name, which you can do under `DNS -> Hostname`. Enter the container’s shell, as we’ll now create a `docker-compose` file to define the settings for your software. I’ve discussed this process in more detail in my posts [My Homelab Part 1: Introduction](http://localhost:1313/articles/my_homelab_part_1_introduction/) and [My Homelab Part 3: Calibre](/articles/my_homelab_part_3_calibre/), if you’d like to learn more.
+Once the installation is complete, a new container should appear in your Proxmox sidebar. It’s a good idea to give it a more specific name, which you can do under `DNS -> Hostname`. Enter the container’s shell, as we’ll now create a `docker-compose` file to define the settings for your software. I’ve discussed this process in more detail in my posts [My Homelab Part 1: Introduction](/articles/my_homelab_part_1_introduction/) and [My Homelab Part 3: Calibre](/articles/my_homelab_part_3_calibre/), if you’d like to learn more.
 
 You can create the `docker-compose.yaml` file using `vi` or `nano`. If you prefer another editor, you can install it using `apt-get`, for example, `apt-get install vim`. Once the file is created, add the following content to it:
 ```yaml
@@ -635,7 +635,7 @@ You can verify if the base URL is set correctly by going to `Settings -> System 
 
 ### 10.2 Third Party Clients
 
-You have now a central website from which you can read blog posts from, but maybe you want to read some of RSS content offline, for that you can use client that synchronizes your read articles and favourites with your server. A full list of compatible clients can be found [here](https://github.com/FreshRSS/FreshRSS?tab=readme-ov-file#apis--native-apps). I personally use [RSSGuard](https://github.com/martinrotter/rssguard) for my windows laptop and [Read You](https://github.com/Ashinch/ReadYou/) for my phone.
+You have now a central website from which you can read blog posts from, but maybe you want to read some of RSS content offline, for that you can use client that synchronizes your read articles and favorites with your server. A full list of compatible clients can be found [here](https://github.com/FreshRSS/FreshRSS?tab=readme-ov-file#apis--native-apps). I personally use [RSSGuard](https://github.com/martinrotter/rssguard) for my Windows laptop and [Read You](https://github.com/Ashinch/ReadYou/) for my phone.
 
 {{< img src="/attachments/read_you_rss.png" width="30%" >}}
 
@@ -732,7 +732,7 @@ Since the local ZFS dataset doesn't have enough space to store all the movies, w
     ```bash
     nano /etc/smbcredentials
     ```
-    The file shoud be in the following format:
+    The file should be in the following format:
     ```bash
     username=xxxx
     password=xxxx
@@ -792,56 +792,56 @@ services:
       # See https://github.com/qdm12/gluetun-wiki/blob/main/setup/servers.md#update-the-vpn-servers-list
       - UPDATER_PERIOD=24h
 
-    qbittorrent:
-        image: lscr.io/linuxserver/qbittorrent:latest
-        container_name: qbittorrent
-        env_file: arr-stack.env
-        network_mode: "service:gluetun"
-        environment:
-          - WEBUI_PORT=8085
-        volumes:
-          - ./qbittorrent/config:/config
-          - /mnt/media_root/torrents/:/data/torrents/
-        restart: unless-stopped
+  qbittorrent:
+      image: lscr.io/linuxserver/qbittorrent:latest
+      container_name: qbittorrent
+      env_file: arr-stack.env
+      network_mode: "service:gluetun"
+      environment:
+        - WEBUI_PORT=8085
+      volumes:
+        - ./qbittorrent/config:/config
+        - /mnt/media_root/torrents/:/data/torrents/
+      restart: unless-stopped
 
-    radarr:
-        image: lscr.io/linuxserver/radarr:latest
-        container_name: radarr
-        env_file: arr-stack.env
-        network_mode: "service:gluetun"
-        volumes:
-          - ./radarr/config:/config
-          - /mnt/media_root:/media_root/
-        restart: unless-stopped
+  radarr:
+      image: lscr.io/linuxserver/radarr:latest
+      container_name: radarr
+      env_file: arr-stack.env
+      network_mode: "service:gluetun"
+      volumes:
+        - ./radarr/config:/config
+        - /mnt/media_root:/media_root/
+      restart: unless-stopped
 
-    sonarr:
-        image: lscr.io/linuxserver/sonarr:latest
-        container_name: sonarr
-        env_file: arr-stack.env
-        network_mode: "service:gluetun"
-        volumes:
-          - ./sonarr/config:/config
-          - /mnt/media_root:/media_root/
-        restart: unless-stopped
+  sonarr:
+      image: lscr.io/linuxserver/sonarr:latest
+      container_name: sonarr
+      env_file: arr-stack.env
+      network_mode: "service:gluetun"
+      volumes:
+        - ./sonarr/config:/config
+        - /mnt/media_root:/media_root/
+      restart: unless-stopped
 
-    lidarr:
-        image: lscr.io/linuxserver/lidarr:latest
-        container_name: lidarr
-        env_file: arr-stack.env
-        network_mode: "service:gluetun"
-        volumes:
-          - ./lidarr/config:/config
-          - /mnt/media_root:/media_root/
-        restart: unless-stopped
+  lidarr:
+      image: lscr.io/linuxserver/lidarr:latest
+      container_name: lidarr
+      env_file: arr-stack.env
+      network_mode: "service:gluetun"
+      volumes:
+        - ./lidarr/config:/config
+        - /mnt/media_root:/media_root/
+      restart: unless-stopped
 
-    bazarr:
-        image: lscr.io/linuxserver/bazarr:latest
-        container_name: bazarr
-        env_file: arr-stack.env
-        volumes:
-          - ./bazarr/config:/config
-          - /mnt/media_root:/media_root/
-        restart: unless-stopped
+  bazarr:
+      image: lscr.io/linuxserver/bazarr:latest
+      container_name: bazarr
+      env_file: arr-stack.env
+      volumes:
+        - ./bazarr/config:/config
+        - /mnt/media_root:/media_root/
+      restart: unless-stopped
 
 
   prowlarr:
@@ -856,7 +856,7 @@ services:
     restart: unless-stopped
 
 
-flaresolverr:
+  flaresolverr:
     image: ghcr.io/flaresolverr/flaresolverr:latest
     container_name: flaresolverr
     ports:
@@ -873,20 +873,20 @@ In addition to the `docker-compose.yaml` file, you will also need a `.env` file,
 TZ=Europe/Berlin
 
 # set to your own user id and group
-# this is required for filesytem management
+# this is required for filesystem management
 # use: `$ id $(whoami)` in terminal to find out
 PUID=1000
 PGID=1000
 ```
 
 {{< warning "Warning" >}}
-It's important to note that using the user with ID `1000` for the arr-stack setup, which corresponds to the `root` user (with administrative privileges), carries certain security implications.
+It's important to note that using the user with ID `1000` for the arr-stack setup, which is the first regular user on most Linux systems and not `root`, but it can still carry administrative privileges, which has certain security implications.
 {{< /warning >}}
 
 You can now create the Docker container for the `arr-stack` by running:
 
 ```bash
-docker compose up -f arr-stack-compose.yaml up -d
+docker compose -f arr-stack-compose.yaml up -d
 ```
 
 ### 13.2 Common Issues
@@ -921,7 +921,7 @@ docker compose up -f arr-stack-compose.yaml up -d
    When trying to connect to qBittorrent, you might get an error like `app is unauthorized`. If you encounter this issue, refer to this [forum article](https://discourse.linuxserver.io/t/opening-qbittorrent-webui-via-dashboard-app-is-unauthorized-mismatched-ips/7363/3) for guidance. Following its steps should resolve the authorization problem.
 
 
-{{< img src="/attachments/500days.jpg" width="50%" figcaption="<i>Completly unrelated, another cool movie poster.</i>" >}}
+{{< img src="/attachments/500days.jpg" width="50%" figcaption="<i>Completely unrelated, another cool movie poster.</i>" >}}
 
 
 ## 13.3 Quality Control
@@ -940,7 +940,7 @@ Here you will find quality labels that a media file can have. You can use the sl
 For a more extensive elaboration on this topic, refer to the [Trash Guide](https://trash-guides.info/).
 
 
-## 14. Netflix like Media-Managment with Jellyfin
+## 14. Netflix-like Media Management with Jellyfin
 
 [Jellyfin](https://jellyfin.org/) is a free, open-source media server that allows you to manage and stream your media collection, much like Netflix. It organizes and displays all your downloaded media in a user-friendly interface, keeping track of what you've watched, your progress, and additional information like cast details, IMDb scores, and more.
 
@@ -1177,7 +1177,7 @@ Once the installation is complete, we can add our SMB share to the LXC container
 
 9. Lastly, since this LXC container depends on OMV, don’t forget to change the boot priority of this container to 2.
 
-You should now be able to add your sync folder and syncrhonize them across devices.
+You should now be able to add your sync folder and synchronize them across devices.
 
 ## 16. Document Management with Paperless-NGX
 
@@ -1189,7 +1189,7 @@ You should now be able to add your sync folder and syncrhonize them across devic
 >
 > Our powerful OCR (Optical Character Recognition) feature ensures that even scanned images are transformed into fully searchable text, allowing you to find exactly what you need, when you need it. Supporting over 100 languages, Paperless-Ngx ensures global functionality, so you’ll never be left searching aimlessly again.
 >
-> Ready to regain control over **your** documents? Download Paperless-Ngx today.Completely free and see how easy it is to take back your space and sanity.
+> Ready to regain control over **your** documents? Download Paperless-Ngx today. Completely free and see how easy it is to take back your space and sanity.
 
 {{< img src="/attachments/documents-smallcards-dark.png" width="100%" >}}
 
@@ -1258,13 +1258,13 @@ services:
 
 There are two important parameters you need to change: `WG_HOST`, which should equal the new domain you created, and `PASSWORD_HASH`. For this, use the following [guide](https://github.com/wg-easy/wg-easy/blob/master/How_to_generate_an_bcrypt_hash.md) to generate the password hash.
 
-After that, you can start the software with `docker compose up -f <name> -d`. It is important when using Nginx Proxy Manager to still use the standard domain, not the new domain, because the standard domain is for internal use.
+After that, you can start the software with `docker compose -f <name> up -d`. It is important when using Nginx Proxy Manager to still use the standard domain, not the new domain, because the standard domain is for internal use.
 
 The last thing you need to do is forward port `51820` of your `docker-wgeasy` container, not of the host machine.
 
 For more information refer to my [prior article](/articles/my_homelab_part_4_wireguard_vpn/) on this subject.
 
-## 18. Book Managment with Calibre-Web Automated and Audiobookshelvf
+## 18. Book Management with Calibre-Web Automated and Audiobookshelf
 
 [Calibre-Web Automated](https://github.com/crocodilestick/Calibre-Web-Automated), which is based on [Calibre](https://calibre-ebook.com/) and [Calibre-Web](https://github.com/janeczku/calibre-web), is a book management software that allows you to read books, rate them, view their metadata, create book lists, send books to an e-reader, and enjoy many other features.
 
@@ -1275,7 +1275,7 @@ For more information refer to my [prior article](/articles/my_homelab_part_4_wir
 {{< img src="/attachments/audiobookshelf.png" width="80%" figcaption="<i>Image is from geek-cookbook.</i>" >}}
 
 
-In addition to both of these software, I will use [Readarr](https://github.com/Readarr/Readarr), *Prowlarr*, *gluetune*, and *qBittorrent* to create a setup similar to my *Arr-Stack. This will allow me to automatically torrent e-books and audiobooks, streamlining the process just like I do with other media.
+In addition to both of these software, I will use [Readarr](https://github.com/Readarr/Readarr), *Prowlarr*, *gluetun*, and *qBittorrent* to create a setup similar to my *Arr-Stack*. This will allow me to automatically torrent e-books and audiobooks, streamlining the process just like I do with other media.
 
 ### 18.1 Calibre-Web Automated and Audiobookshelf: Installation
 
@@ -1286,7 +1286,7 @@ If you want to store your books on the *data* ZFS dataset, you can follow the sa
 When initializing Calibre, the software requires an empty library that it can populate in order to function properly, so make sure you have that ready. You can read more about this in my [old blog post](/articles/my_homelab_part_3_calibre/).
 
 You can use the following Docker Compose setup:
-{{< details "Book *Arr-Stack" "false" >}}
+{{< details "Book *Arr-Stack*" "false" >}}
 ```yaml
 services:
    gluetun:
@@ -1327,7 +1327,7 @@ services:
     volumes:
       - ./calibre/config:/config
       - ./calibre/book-ingest:/cwa-book-ingest
-      - /mnt/calibre/libary:/calibre-library
+      - /mnt/calibre/library:/calibre-library
     ports:
       - 8084:8083 # Change the first number to change the port you want to access the Web UI, not the second
     restart: unless-stopped
@@ -1393,7 +1393,7 @@ services:
 {{< /details >}}
 
 Make sure to configure the VPN settings for Gluetun or remove Gluetun from the Docker Compose file. Additionally, double-check the volumes to ensure they match your setup if you're not using the same configuration as mine.
-I set the version of qBittorrent to 4.6.6 because I was using [MyAnonamouse](https://www.myanonamouse.net/), a [private tracker](https://www.reddit.com/r/torrents/comments/174b1d/what_are_private_trackers_and_how_do_they_work/) that, at the time, didn't allow higher qBittorrent versions. I highly recommend myanommouse, it's not very hard to get into and offers a wide range of books. If you don’t plan on joining MyAnonamouse, you can replace `image: lscr.io/linuxserver/qbittorrent:4.6.6` with `image: lscr.io/linuxserver/qbittorrent:latest` in the Docker Compose file.
+I set the version of qBittorrent to 4.6.6 because I was using [MyAnonamouse](https://www.myanonamouse.net/), a [private tracker](https://www.reddit.com/r/torrents/comments/174b1d/what_are_private_trackers_and_how_do_they_work/) that, at the time, didn't allow higher qBittorrent versions. I highly recommend MyAnonamouse, it's not very hard to get into and offers a wide range of books. If you don’t plan on joining MyAnonamouse, you can replace `image: lscr.io/linuxserver/qbittorrent:4.6.6` with `image: lscr.io/linuxserver/qbittorrent:latest` in the Docker Compose file.
 
 {{< warning "Warning">}}
 I set `PUID` and `GID` to `0`, which essentially gives the container root-level access. While this simplifies permissions management, it also has significant security implications, as it could potentially expose your system to vulnerabilities or unauthorized access. If security is a priority, consider using a non-root user by setting the appropriate `PUID` and `GID` values for better isolation and protection.
@@ -1403,7 +1403,7 @@ For post-installation steps, follow the [official Calibre-Web Automated guide](h
 
 For qBittorrent, the default username is *admin*, and you’ll find the password inside the Docker logs. After logging in, make sure to change the default credentials. I also recommend setting a speed limit to prevent bandwidth issues.
 
-In Prowlarr, you need to add Readarr as a connection. You can do this by navigating to `Settings -> Apps -> Readarr`. Additionally, add qBittorrent as your download client. After this, you'll want to add some book trackers in Proxmox, which will automatically sync to Readarr.
+In Prowlarr, you need to add Readarr as a connection. You can do this by navigating to `Settings -> Apps -> Readarr`. Additionally, add qBittorrent as your download client. After this, you'll want to add some book trackers in Prowlarr, which will automatically sync to Readarr.
 
 {{< img src="/attachments/prowlarr.jpg" width="80%" >}}
 
@@ -1419,7 +1419,7 @@ The last step is to ensure that books and audiobooks are downloaded to the corre
 </figure>
 {{< /rawhtml >}}
 
-Once completed, you should see these categories on the sidebar in qBittorrent. For the audiobook category, set the download folder to `/audiobooks`, and for books, choose `/downloads`. Books saved in the `cwa-ingest` folder will be imported and deleted automatically, which means they can't be seeded.
+Once completed, you should see these categories on the sidebar in qBittorrent. For the audiobook category, set the download folder to `/audiobooks`, and for books, choose `/downloads`. Books saved in the `cwa-book-ingest` folder will be imported and deleted automatically, which means they can't be seeded.
 
 To ensure books are moved to the correct folder after downloading, go to qBittorrent's settings and add an external program to run when downloads are finished: `cp -r "%F" "/cwa-book-ingest"`. This will automatically copy the book to Calibre while still allowing you to seed it in qBittorrent.
 
@@ -1430,7 +1430,7 @@ Now, whenever you search for a book on Prowlarr, it should automatically downloa
 
 ## 19. Immich
 
-[Immich](https://immich.app/) is an open-source image management software designed for self-hosting on local servers. It provides a user experience similar to Google Photos, offering features such as automatic photo backup, organization, sharing, and search capabilities. Immich supports a range of functionalities like facial recognition, location tagging, and album creation, a versatile tool for managing personal photos without relying on cloud-based services.
+[Immich](https://immich.app/) is an open-source image management software designed for self-hosting on local servers. It provides a user experience similar to Google Photos, offering features such as automatic photo backup, organization, sharing, and search capabilities. Immich supports a range of functionalities like facial recognition, location tagging, and album creation. It is a versatile tool for managing personal photos without relying on cloud-based services.
 
 {{< img src="/attachments/immich.webp" width="80%" figcaption=" <i>Image is from elest.io</i>" >}}
 
@@ -1484,14 +1484,14 @@ photos/
 
 ### 19.1.4 Configuring the `.env` and Docker Compose Files
 
-In addition to the Docker Compose file from the official Immich guide I linked earlier, you’ll also need a `.env` file to set certain parameters, such as storage locations. If you plan to separate your photos from immich's generated data, you can use the following `.env` file:
+In addition to the Docker Compose file from the official Immich guide I linked earlier, you’ll also need a `.env` file to set certain parameters, such as storage locations. If you plan to separate your photos from Immich's generated data, you can use the following `.env` file:
 
 ```
 LIBRARY_LOCATION=/mnt/photos/Immich/
 THUMBS_LOCATION=./thumbs/
 UPLOAD_LOCATION=./upload/
 PROFILE_LOCATION=./profile/
-VIDEO_LOCATION=~./encoded-video/
+VIDEO_LOCATION=./encoded-video/
 ```
 
 You'll also need to modify the volumes section of the Docker Compose file as follows:
@@ -1656,7 +1656,7 @@ This results in an annual energy cost of approximately **€105**. By reducing t
 
 Another simple way to save power is by not leaving your server on all the time. I, for example, turn off my server at 01:00 and then turn it on again when needed.
 
-#### 21.4 Automating Server Shutdown
+### 21.4 Automating Server Shutdown
 
 To automatically turn off your server at a specific time, you can schedule a cron job. First, open crontab for editing by running `crontab -e`, and add the following line to schedule a shutdown at 01:00:
 
@@ -1736,7 +1736,7 @@ Proxmox supports several notification methods out of the box, including email. H
 
     {{< img src="/attachments/gotify_apps.jpg" width="80%" >}}
 
-With this Proxmox can now send system notifications to Gotify, but we are not finished yet, we now need to tell Gotify that it should send the message that it received to your phone.
+With this, Proxmox can now send system notifications to Gotify, but we are not finished yet. We still need to tell Gotify to forward the messages it receives to your phone.
 
 6. **Connect Your Mobile Device:** To receive push notifications on your phone:
 
@@ -1753,7 +1753,7 @@ With this Proxmox can now send system notifications to Gotify, but we are not fi
     3. You should receive the notification both in the Gotify web UI and on your phone.
 
 
-8. **Set Up Notification Filters (Optional)_** To control what types of messages you receive:
+8. **Set Up Notification Filters (Optional)** To control what types of messages you receive:
 
     1. In Proxmox, go to `Datacenter -> Notifications`.
     2. Scroll to the bottom and click **Add** under **Notification Matchers**.
@@ -1772,7 +1772,7 @@ With this Proxmox can now send system notifications to Gotify, but we are not fi
 
 {{< img src="/attachments/gotify_app_notifcation_disable.jpg" width="30%" >}}
 
-**Bonus Bonus Tipp:** There is also a cross platform [tray application](https://github.com/seird/gotify-tray) out there that you can install for your laptop or desktop PC, to receive notification from your gotfiy service.
+**Bonus Bonus Tip:** There is also a cross platform [tray application](https://github.com/seird/gotify-tray) out there that you can install for your laptop or desktop PC, to receive notifications from your Gotify service.
 
 ## 23. The End
 

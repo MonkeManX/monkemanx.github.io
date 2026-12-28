@@ -1,7 +1,7 @@
 ---
 title: 'The Unimportance of Identity'
 date: 2025-12-08 06:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** The Unimportance of Identity

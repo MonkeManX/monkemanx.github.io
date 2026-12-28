@@ -1,7 +1,7 @@
 ---
 title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
 date: 2024-02-03 10:31:09Z
-tags: ["paper-summary"]
+tags: ["Paper-Summary"]
 ---
 
 **Paper Title:** Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks 

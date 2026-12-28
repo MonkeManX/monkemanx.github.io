@@ -1,7 +1,7 @@
 ---
 title: 'Fault Sensitivity Analysis of Printed Bespoke Multilayer Perceptron Classifiers'
 date: 2025-12-03 12:00:00
-tags: ["paper-summary", "circuits"]
+tags: ["Paper-Summary", "Circuits"]
 ---
 
 **Paper Title:** Fault Sensitivity Analysis of Printed Bespoke Multilayer Perceptron Classifiers

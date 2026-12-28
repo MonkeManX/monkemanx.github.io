@@ -90,7 +90,7 @@ Although I don’t think flowcharts provide the most accurate picture of the met
 
 The chart might seem intimidating at first, but you already know some of the properties and the questions they are associated with. Once you’ve read the rest of this article, the chart should make a lot more sense.
 
-Here’s how I plan to structure the rest of the article: In the following sections, I will explain the metaethical positions shown in the chart. Additionally, I will provide links to arguments that support and challenge these positions. Please note that I won’t list every possible argument here, but rather a selection of key ones. Also keep in mind that arguments against a realism position, strengthens non-realism approaches, but I wont list them there explicitly, this goes for other positions aswell.
+Here’s how I plan to structure the rest of the article: In the following sections, I will explain the metaethical positions shown in the chart. Additionally, I will provide links to arguments that support and challenge these positions. Please note that I won’t list every possible argument here, but rather a selection of key ones. Also keep in mind that arguments against a realism position, strengthens non-realism approaches, but I won't list them there explicitly, this goes for other positions as well.
 
 By the end, you can reflect on which position makes the most sense to you and proudly declare your metaethical framework of choice!
 
@@ -364,7 +364,7 @@ Pro:
 - [Why Non-Cognitivism Instead of Realism](#why-non-cognitivism-instead-of-realism)
 
 Contra:
-- Quasi-Realism Dilemma: either quasi-realism cannot be identifies with non-cognitivism, or it can be identified with non-cognitivism, but it cannot capture all features of morality.
+- Quasi-Realism Dilemma: either quasi-realism cannot be identified with non-cognitivism, or it can be identified with non-cognitivism, but it cannot capture all features of morality.
 
 
 {{< addspace height="100px" >}}
@@ -721,7 +721,7 @@ If we do have moral progress, then this would suggest we are moving toward somet
 
 ### Conceptual Analysis Counter
 
-Jackson used the Lewis-Ramsey method to define what *goodness* is, but crucially, he only defined what it is; he didn't claim that it existed.
+Jackson used the Ramsey–Lewis method to define what *goodness* is, but crucially, he only defined what it is; he didn't claim that it existed.
 
 If I compare this to math, the Ramsey-Lewis method just gives a definition in the appropriate language, but it does not provide proof that something with this definition exists.
 
@@ -1028,4 +1028,4 @@ References:
 - [Metaethics: An Introduction](https://www.amazon.de/-/en/Andrew-Fisher/dp/1844652580)
 - [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/index.html)
 - [Metaethics: A Contemporary Introduction](https://www.routledge.com/Metaethics-A-Contemporary-Introduction/vanRoojen/p/book/9780415894425)
-- [Alex O Conner](https://www.youtube.com/@CosmicSkeptic)
+- [Alex O'Connor](https://www.youtube.com/@CosmicSkeptic)

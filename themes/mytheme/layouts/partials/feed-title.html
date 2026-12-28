@@ -1,0 +1,6 @@
+{{- /* Feed name of a page, e.g. "Tangled Thoughts on Notes from the Wired" */ -}}
+{{- $names := dict "poetry" "Poetry" "tangled_thoughts" "Tangled Thoughts" "paper-summary" "Paper Summaries" -}}
+{{- $name := .Title -}}
+{{- if .IsSection }}{{ $name = index $names .Section | default .Title }}{{ end -}}
+{{- if .IsHome }}{{ return site.Title }}{{ end -}}
+{{- return printf "%s on %s" $name site.Title -}}

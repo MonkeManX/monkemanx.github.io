@@ -1,7 +1,7 @@
 ---
 title: "On Longevity"
 date: 2025-05-04 14:00:00
-tags: ["quotes", "Seneca"]
+tags: ["Quotes", "Seneca"]
 ---
 
 > And what difference does it make how soon you depart from a place which you must depart from sooner or later? We should strive, not to live long, but to live rightly; for to achieve long life you have need of Fate only, but for right living you need the soul.   

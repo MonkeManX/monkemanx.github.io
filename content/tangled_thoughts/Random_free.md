@@ -4,8 +4,8 @@ date: 2024-09-26 13:00:00
 ---
 
 I am not sick anymore, it was some kind of bacterial infection, doctor gave me some antibiotics which helped quite a lot.
-On the 25th, was my last exam of this uni semester, so I am finally free now.
-Have a lot of stuff planned, before next semester starts.
+On the 25th was my last exam of this uni semester, so I am finally free now.
+I have a lot of stuff planned, before next semester starts.
 
 
 {{< rawhtml >}}

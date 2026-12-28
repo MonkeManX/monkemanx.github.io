@@ -1,7 +1,7 @@
 ---
 title: 'Nietzsche and Pity'
 date: 2026-11-12 10:00:00
-tags: ["quotes", "Philosophy" ]
+tags: ["Quotes", "Philosophy"]
 ---
 
 > Feeling someone else's pain does nothing to alleviate their suffering. It merely spreads that pain to another individual.

@@ -2,7 +2,7 @@
 title: 'Self-Instruct: Aligning Language Models with Self-Generated Instructions'
 date: 2024-02-02 11:02:28Z
 created: 2024-02-02 09:58:40Z
-tags: ["paper-summary", "LLM", "Alignment"]
+tags: ["Paper-Summary", "LLM", "Alignment"]
 ---
 
 **Paper Title:** Self-Instruct: Aligning Language Models with Self-Generated Instructions  

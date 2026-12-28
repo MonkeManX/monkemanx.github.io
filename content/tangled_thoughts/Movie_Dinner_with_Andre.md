@@ -2,6 +2,7 @@
 title: My Dinner with Andre (1981)
 date: 2025-02-05 23:00:00
 tags: ["Movie"]
+aliases: ["/tangled_thoughts/movie_dinner_with_andrew/"]
 ---
 
 {{< thought_image image="/attachments/dinner_with_andre.png" >}}

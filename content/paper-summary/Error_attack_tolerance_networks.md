@@ -1,7 +1,7 @@
 ---
 title: 'Error and attack tolerance of complex networks'
 date: 2024-11-20
-tags: ["paper-summary", "Networks", "InfoSec"]
+tags: ["Paper-Summary", "Networks", "InfoSec"]
 ---
 
 **Paper Title:** Error and attack tolerance of complex networks  

@@ -7,7 +7,7 @@ pinned: false
 
 A year ago, a friend of mine had the idea to visit Namibia, often referred to as the "Gems of Africa" because of its diversity of animals and biomes. I’m not entirely sure how he came up with the idea. Maybe it was due to the country’s connection to Germany during its colonial period, or perhaps some algorithmic push from the "machine gods" in his feed. Whatever the reason, he asked our friend group if we were up for joining him. Another friend said yes, but I couldn’t go because it overlapped with some exams I had to take at university. However, I promised him that next semester, I would choose modules that allowed me to have some free time, which would overlap with theirs.
 
-Luckily, our friend group is relatively small; just me and the other two. We go back to kindergarten, all being from the same village, so synchronizing our schedules was easier. Still, there were some problems because the others are at different universities, meaning our semesters don’t neatly overlap. Their exam phase finishes before mine even starts, and by the time my exams are over, they’re already a few weeks into their next semester.
+Luckily, our friend group is relatively small; just me and the other two. We have known each other since kindergarten, all being from the same village, so synchronizing our schedules was easier. Still, there were some problems because the others are at different universities, meaning our semesters don’t neatly overlap. Their exam phase finishes before mine even starts, and by the time my exams are over, they’re already a few weeks into their next semester.
 
 So, my plan was to move one major exam to my final semester, which would also be the time I’d be writing my bachelor’s thesis. In this semester, I would have two early exams and a few later ones, with a big break in between that I could use for the holiday. My second early exam was on Thursday, and we would fly out on Friday. We spent two weeks in Namibia and flew back. This second exam was in Optimization Theory (see *[Optimization Theory](/articles/optimization_theory/)* and *[More Optimization Problems](/articles/optimization_problems/)*), which I had already failed once. This exam became my “last try,” and it would come back to bite me, more on that later.
 
@@ -15,14 +15,14 @@ Back to Namibia. The plan was to rent a car and drive in a big circle around the
 
 Before the trip, we had some preparations to do, the most important being a visit to the travel medicine consultation. These can be found in major cities, such as [Karlsruhe](https://www.landkreis-karlsruhe.de/Service-Verwaltung/Themen-Projekte/Gesundheit/Reisemedizinische-Sprechstunde/), and they’ll tell you what you need to know about medical precautions. For example, they recommended vaccinations like rabies, typhus, hepatitis A, tetanus, whooping cough, and diphtheria. Some of these cost money, but my health insurance reimbursed me for the ones that did.
 
-We also bought the meat in advance, rented the car, and booked accommodation for the busier spots, like the Etosha National Park and the city of Swakopmund. It’s important to note that we traveled in the off-season. While this made many things cheaper and less crowded, it also meant fewer animals to see. This is because, in the off-season, there’s a lot of rain, which spreads the animals out. In the peak season, it’s drier, so the animals gather around the waterholes, making it easier to see them, you just have to wait at the waterhole for them to come.
+We also bought the meat in advance, rented the car, and booked accommodation for the busier spots, like the Etosha National Park and the city of Swakopmund. It’s important to note that we traveled in the off-season. While this made many things cheaper and less crowded, it also meant fewer animals to see. This is because, in the off-season, there’s a lot of rain, which spreads the animals out. In the peak season, it’s drier, so the animals gather around the waterholes, making them easier to see; you just have to wait at the waterhole for them to come.
 
 
 ## Day 0: The Flight
 
 Our plane took off in the evening, flying directly from Frankfurt to Windhoek, the capital city of Namibia, taking approximately 10 hours. We arrived a bit early, giving us enough time to grab something to eat and, of course, enjoy a beer.
 
-The plane wasn’t large; it could host maybe a hundred people. As this was my first flight, I was a bit nervous, and the turbulence, though not major, didn't help. To make matters worse, I got the worst seat possible, right in the middle. To my left were my two friends, and to my right was a stranger. This meant that, if I wanted to stand up, I had to either ask the person next to me or get both of my friends to stand up. Before the in-flight meal, this wasn’t much of a problem, but afterward, both my friends and the stranger quickly fell asleep, leaving me to deal with the rest of the night. I spent it trying to suppress the urge to pee and debating whether to wake someone up to use the toilet. I do have a weak bladder, so I barely slept (around a hour) which would catch up with me the next day.
+The plane wasn’t large; it could host maybe a hundred people. As this was my first flight, I was a bit nervous, and the turbulence, though not major, didn't help. To make matters worse, I got the worst seat possible, right in the middle. To my left were my two friends, and to my right was a stranger. This meant that, if I wanted to stand up, I had to either ask the person next to me or get both of my friends to stand up. Before the in-flight meal, this wasn’t much of a problem, but afterward, both my friends and the stranger quickly fell asleep, leaving me to deal with the rest of the night. I spent it trying to suppress the urge to pee and debating whether to wake someone up to use the toilet. I do have a weak bladder, so I barely slept (around an hour) which would catch up with me the next day.
 
 Aside from that, the flight was rather uneventful, and we arrived safely the following morning.
 
@@ -44,7 +44,7 @@ We arrived at 9 o'clock in the morning. The sun was shining at full force, and i
 <figure>
     <img loading="lazy" style="display: block; margin-left: auto; margin-right: auto; width:100%" src="/attachments/namibia/IMG_20250221_082220.jpg">
     <figcaption style="text-align:center; margin-top: 10px;">
-        Airstripe on which we landed.
+        Airstrip on which we landed.
     </figcaption>
 </figure>
 {{< /rawhtml >}}
@@ -103,7 +103,7 @@ Every street is classified into four levels: A, B, C, and D, indicating how well
 </figure>
 {{< /rawhtml >}}
 
-Importantly, when transitioning from an asphalt to a gravel road, you need to adjust the tire pressure. We originally had it at 2.5 kPa and changed it to 2 kPa. While we were doing this, some people drove by, checking to see if we needed help. We signaled that we didn’t, but they stopped anyway and advised us that if we had a flat tire, we should turn back because the road would only get worse. When we explained we were just letting out some pressure, one of them said, “Not everyone in Namibia is a rober, just because you’re European.” It felt like a racism accusation. But better safe than sorry, I thought. I also took the opportunity to take a leak—I couldn’t leave Namibia without at least peeing against one tree!
+Importantly, when transitioning from an asphalt to a gravel road, you need to adjust the tire pressure. We originally had it at 2.5 kPa and changed it to 2 kPa. While we were doing this, some people drove by, checking to see if we needed help. We signaled that we didn’t, but they stopped anyway and advised us that if we had a flat tire, we should turn back because the road would only get worse. When we explained we were just letting out some pressure, one of them said, “Not everyone in Namibia is a robber, just because you’re European.” It felt like a racism accusation. But better safe than sorry, I thought. I also took the opportunity to take a leak—I couldn’t leave Namibia without at least peeing against one tree!
 
 {{< rawhtml >}}
 <figure>
@@ -147,7 +147,7 @@ After encountering the C14, we drove to a small village called "Solitaire." As y
     loadJQuery=true
 >}}
 
-When we got on the C19 road, it was the first time I drove the car before that, my friends had been driving. It took me a while to get used to it since I had never driven an automatic car before. But after a while, it basically drove itself. The roads were in pretty good condition, and we drove for tens of kilometers without turning. We blasted some music, for which we had started collecting songs a year prior specifically for a Namibia road trip playlist. During the 2 hours I drove, I saw five cars (I counted).
+When we got on the C19 road, it was the first time I drove the car; before that, my friends had been driving. It took me a while to get used to it since I had never driven an automatic car before. But after a while, it basically drove itself. The roads were in pretty good condition, and we drove for tens of kilometers without turning. We blasted some music, for which we had started collecting songs a year prior specifically for a Namibia road trip playlist. During the 2 hours I drove, I saw five cars (I counted).
 
 
 {{< rawhtml >}}
@@ -201,7 +201,7 @@ Before going to bed, we had to lock everything up in the campsite, because appar
 
 ## Day 3: Sossusvlei, Inside the Namib Desert
 
-The plan for the day was to visit the Namibian desert, famous for its towering dunes. As such, we left the campsite as early as possible the later we went, the hotter it would get. We woke up at 6 a.m., followed the C19 to Sesriem, and were at the dunes by 9 a.m.
+The plan for the day was to visit the Namibian desert, famous for its towering dunes. As such, we left the campsite as early as possible, since the later we went, the hotter it would get. We woke up at 6 a.m., followed the C19 to Sesriem, and were at the dunes by 9 a.m.
 
 {{< rawhtml >}}
 <figure>
@@ -401,7 +401,7 @@ The day before, the kayaking guide had warned us about the gravel roads due to t
 
 Soon after, a man came out of his house, walking toward us and shouting. We weren’t sure what he wanted, so we waited for him to approach. He introduced himself as a local and began telling us how poor he was and how hard he had worked as a miner. We weren’t sure what he was expecting from us, but we offered some coins, which he declined. Just then, another car drove through the gate, distracting him long enough for us to quickly drive away.
 
-The road was muddy, but we kept going. As you might expect, we got stuck. We tried maneuvering the car, but it wouldn’t budge. We got out to assess the situation, and sure enough, the car was stuck in the mud. I used the shovel to dig around the tires, but we couldn’t get it free. Thankfully, another car that just had driven past us was occupied by tourists from South Africa. They had traction boards—these are boards that can be placed under tires to give them more grip. Further the local helped us dig, and once the car was free, the South African tourists used the boards to pull us out of the mud. Afterward, we thanked them, and as we re-inflated the tires, the local man (who had helped) started telling us his life story.
+The road was muddy, but we kept going. As you might expect, we got stuck. We tried maneuvering the car, but it wouldn’t budge. We got out to assess the situation, and sure enough, the car was stuck in the mud. I used the shovel to dig around the tires, but we couldn’t get it free. Thankfully, another car that just had driven past us was occupied by tourists from South Africa. They had traction boards—these are boards that can be placed under tires to give them more grip. Further, the local helped us dig, and once the car was free, the South African tourists used the boards to pull us out of the mud. Afterward, we thanked them, and as we re-inflated the tires, the local man (who had helped) started telling us his life story.
 
 {{< rawhtml >}}
 <figure>
@@ -516,7 +516,7 @@ On our first day, the plan was to explore everything to the left of Okaukuejo ca
 
 As we left Okaukuejo, we spotted a herd of springbok near the road. It seemed that the territory of springbok, at least at that time, was mostly around Okaukuejo.
 
-We also saw our first animal from the [Big Five](https://www.namibiaexperience.com/blog/where-can-you-see-the-big-five-in-namibia/) list—a rhinoceros. It was far away, but later we saw another one up close, so I wont show a picture here.
+We also saw our first animal from the [Big Five](https://www.namibiaexperience.com/blog/where-can-you-see-the-big-five-in-namibia/) list—a rhinoceros. It was far away, but later we saw another one up close, so I won't show a picture here.
 
 On our way to Namutoni, we encountered various animals, including ostriches, zebras, and giraffes. Upon arrival at Namutoni, we were relieved to find that the water and power were working, and we could stay there. The campsite features a restaurant, a tourist shop, and an illuminated waterhole where we could sit and watch for animals. Unfortunately, nothing came by during our visit.
 
@@ -536,9 +536,9 @@ We also explored the campsite, which has a notable structure, Fort Namutoni, a f
 
 Later in the night, the washroom area became a nightmare. Someone had left the door open, the lights on, and it was swarming with insects. There were so many grasshoppers in front of the door that they started jumping on us the moment we tried to enter. Inside, the place was filled with various creepy and dead insects. It was so bad, it still haunts my dreams.
 
-A key tip for Etosha is to start driving early in the morning and take a break around noon. Animals don’t move much during the peak heat of the day. On our first day, from noon until about 3 p.m., we didn’t see much. On the second day, we got started earlier ans as such seen much more.
+A key tip for Etosha is to start driving early in the morning and take a break around noon. Animals don’t move much during the peak heat of the day. On our first day, from noon until about 3 p.m., we didn’t see much. On the second day, we got started earlier and as such saw much more.
 
-In the afternoon of the second day. We saw our second Big Five animal, a herd of elephants crossing the road right in front of us. It was an incredible sight!
+In the afternoon of the second day, we saw our second Big Five animal, a herd of elephants crossing the road right in front of us. It was an incredible sight!
 
 {{< gallery2
     globalMatch="/namibia/etosha2/*"
@@ -555,7 +555,7 @@ Not long after, it started raining heavily. The rain was so intense, visibility 
 
 When we returned to the campsite, it was basically underwater due to the rain. We couldn’t cook, and the restaurant was already closed. So, we went to a small supermarket in the camp, bought crackers, and ate them with the leftover cheese. The only comfort was knowing that the next day we’d have an all-you-can-eat buffet at the next campsite.
 
-On our third and final day in Etosha, we got up early once again and started driving around, hoping to spot a few more animals before we left, which we did, on exiting nation cal we saw a rhinoceros with babies. Unfortunately, we didn’t manage to see any lions or leopards, which were probably located further west from Okaukuejo, an area we didn’t get to explore. However, we were still happy with the variety of animals we’d seen. Reflecting back to the second day of our trip when a German tourist warned us that they themselves hadn’t seen any Big Five animals during their three day visit, we came away pretty good.
+On our third and final day in Etosha, we got up early once again and started driving around, hoping to spot a few more animals before we left, which we did, on exiting the national park we saw a rhinoceros with babies. Unfortunately, we didn’t manage to see any lions or leopards, which were probably located further west from Okaukuejo, an area we didn’t get to explore. However, we were still happy with the variety of animals we’d seen. Reflecting back to the second day of our trip when a German tourist warned us that they themselves hadn’t seen any Big Five animals during their three day visit, we came away pretty good.
 
 {{< gallery2
     globalMatch="/namibia/etosha3/*"

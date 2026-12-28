@@ -1,7 +1,7 @@
 ---
 title: 'An Introduction to the Theory of Cellular Automata'
 date: 2024-10-14
-tags: ["Theortical Computer Science"]
+tags: ["Theoretical Computer Science"]
 ---
 
 {{< info "Info" >}}
@@ -16,7 +16,7 @@ You might have heard of [Conway's Game of Life](https://playgameoflife.com/), th
 
 It’s called the *Game of Life* because it mimics biological life, with colored tiles representing living cells and non-colored ones representing dead cells. The rules simulate conditions for survival, birth, or death of these cells.
 
-For more detail, I highly recommend checking out this aweasome [Numberphile video](https://youtu.be/R9Plq-D1gEk) with the game’s creator.
+For more detail, I highly recommend checking out this awesome [Numberphile video](https://youtu.be/R9Plq-D1gEk) with the game’s creator.
 
 {{< rawhtml >}}
 <figure>
@@ -27,9 +27,9 @@ For more detail, I highly recommend checking out this aweasome [Numberphile vide
 </figure>
 {{< /rawhtml >}}
 
-While Conway's Game of Life is interesting, as true students of theoretical computer science, the first questions we should asks are: How can we formally describe this process? How can we generalize Conway's Game of Life? These are the topics I'd like to explore in this article.
+While Conway's Game of Life is interesting, as true students of theoretical computer science, the first questions we should ask are: How can we formally describe this process? How can we generalize Conway's Game of Life? These are the topics I'd like to explore in this article.
 
-In the broadest terms, cellular automata(CA) are a computational model similar to [finite state machines](https://en.wikipedia.org/wiki/Finite-state_machine) and [Turing machines](https://en.wikipedia.org/wiki/Turing_machine). In cellular automata, we have a grid of cells, each of which can exist in a finite number of states. At each step, all cells change their state simultaneously according to a predefined set of rules. Like finite state machines and Turing machines, cellular automata can be used to perform certain computations.
+In the broadest terms, cellular automata (CA) are a computational model similar to [finite state machines](https://en.wikipedia.org/wiki/Finite-state_machine) and [Turing machines](https://en.wikipedia.org/wiki/Turing_machine). In cellular automata, we have a grid of cells, each of which can exist in a finite number of states. At each step, all cells change their state simultaneously according to a predefined set of rules. Like finite state machines and Turing machines, cellular automata can be used to perform certain computations.
 
 To fully understand the concepts presented in this article, it is required to have a basic understanding of the following prerequisites:
 
@@ -61,7 +61,7 @@ Furthermore, cellular automata are often useful in simulations, particularly in 
 ### 1.3 Basic Definition
 
 **1.3.1 Definition** -- 
-The **Space** \(R\) of a cellular automata, is defined as \(R = \mathbb{Z}_1 \times ... \times \mathbb{Z}_1\) where we call \(d\) the **dimensionality** of the Space. We can identify a given cell through the usage of **coordiantes** \(i = (i_1, ..., i_d)\). We furthmore have a set of finite states \(Q\). A **global configuration** is defined as \(c : R \to Q\) i.e. each cell gets assigned one state.
+The **Space** \(R\) of a cellular automata, is defined as \(R = \mathbb{Z}_1 \times ... \times \mathbb{Z}_1\) where we call \(d\) the **dimensionality** of the Space. We can identify a given cell through the usage of **coordinates** \(i = (i_1, ..., i_d)\). We furthermore have a set of finite states \(Q\). A **global configuration** is defined as \(c : R \to Q\) i.e. each cell gets assigned one state.
 
 **1.3.2 Example** -- 
 Our space is \(R = \mathbb{Z}_1 \times \mathbb{Z}_2\), we have four states \(Q = \{\text{Brown, Black, Beige, Purple}\}\).
@@ -72,7 +72,7 @@ Our space is \(R = \mathbb{Z}_1 \times \mathbb{Z}_2\), we have four states \(Q =
 </figure>
 {{< /rawhtml >}}
 
-In the most simple case our cellular automata works deterministic, though it can also work asynchronous or probabilistic.
+In the most simple case our cellular automata works deterministically, though it can also work asynchronously or probabilistically.
 
 **1.3.3 Definition** --
 A **neighborhood**, is a finite set \(N = \{n_1, ..., n_k\} \subset \mathbb{Z}^d\). Where \(\mathbb{Z}^d\) is not the Space \(R\). The neighborhood of a cell \(i\) is \(n(i) := n + i\), this means we can get the \(j\)-th neighbor from the cell \(i\) like this \(i + n_j\).
@@ -80,7 +80,7 @@ We call the mapping \(l : N \to Q\) a **local configuration** i.e. this describe
 
 **1.3.4 Definition** --
 The **d-dimensional Moore-Neighborhood** with radius \(r\) we call \(M_r^d\) and is defined as \(M_r^d := \{(i_1,...,i_d) | \max_j |i| \leq r \}\).
-The **d-dimensional Non-Neuman-Neighborhood** with radius \(r\) ist \(N_r^d = \{(i_1,...,i_d) | \sum |i_j| \leq r\}\).
+The **d-dimensional von Neumann neighborhood** with radius \(r\) is \(N_r^d = \{(i_1,...,i_d) | \sum |i_j| \leq r\}\).
 
 {{< rawhtml >}}
 <figure>
@@ -93,15 +93,15 @@ The **d-dimensional Non-Neuman-Neighborhood** with radius \(r\) ist \(N_r^d = \{
 {{< /rawhtml >}}
 
 **1.3.5 Definition** --
-How a *deterministic* cellular automata works, is defined through the **local transfer function** \(\sigma: Q^N \to Q\) i.e. this mapping assigns a cell based, on the state of its neighbors, a new state.
+How a *deterministic* cellular automata works, is defined through the **local transfer function** \(\sigma: Q^N \to Q\) i.e. this mapping assigns a cell, based on the state of its neighbors, a new state.
 
 **1.3.6 Definition** --
 If we have a global configuration \(c\), then we call the mapping \(c_{i + N} : N \to Q, n \mapsto c_{i+n}\) the **local configuration at i in c** i.e. \(c_{i + N}\) gives you for every neighbor for the cell i in the configuration c, its state \(c_{i + n}\). (Notice \(n\) is not \(N\)).
 
 **1.3.7 Definition** --
-The **global transfer function** is defined as \(\Delta : Q^R \to Q^R \) with \(\Delta(c)_i = \sigma(c_{i + N})\) i.e. this function assign each cell its new state.
+The **global transfer function** is defined as \(\Delta : Q^R \to Q^R \) with \(\Delta(c)_i = \sigma(c_{i + N})\) i.e. this function assigns each cell its new state.
 
-This CA is now strictly synchronous, because in each step all cell switch their state at the same time, like defined through the global transfer function.
+This CA is now strictly synchronous, because in each step all cells switch their state at the same time, like defined through the global transfer function.
 
 
 **1.3.8 Example** --
@@ -184,7 +184,7 @@ For every Turing machine \(T=(Q_T, B_T, \delta_T)\), there exists a synchronous 
 
 In a Turing machine (TM), we have a tape representing the current storage. We can simulate this using a one-dimensional cellular automaton, where the tape's contents are stored in the cells. Additionally, we mark the cell in the CA corresponding to the position of the Turing machine's head, while the other cells in the CA contain an underscore "_" to indicate that the head is not on those cells.
 
-This means we represent a TM configuration \(c_T = (s, b, p)\) through a CA configuration as follows, where \(Q_C\) is the state set of the CA defined as \(C_C = (Q_T \cup \{\_\}) \times B_T\):
+This means we represent a TM configuration \(c_T = (s, b, p)\) through a CA configuration as follows, where \(Q_C\) is the state set of the CA defined as \(Q_C = (Q_T \cup \{\_\}) \times B_T\):
 
 {{< rawhtml >}}
 <figure>
@@ -358,7 +358,7 @@ The lemma above can be proven using the [Multinomial theorem](https://en.wikiped
         Your browser does not support this embedded video.
     </video>
     <figcaption style="margin-top: 10px">
-        Shows a pattern being replicated using the the CA described in the lemma above. Animation made with the help of <a href="https://golly.sourceforge.io/">golly</a>.
+        Shows a pattern being replicated using the CA described in the lemma above. Animation made with the help of <a href="https://golly.sourceforge.io/">golly</a>.
     </figcaption>
 </figure>
 {{< /rawhtml >}}
@@ -499,9 +499,9 @@ This algorithm realizes a counter through a one-dimensional CA that "walks", inc
 
 It is also possible to implement addition, multiplication, and division with CAs, though I will not cover them here.
 
-## 7. Synchronisation
+## 7. Synchronization
 
-A good video introducing of this topic can be found [here](https://youtu.be/xV1aKUdlljU?si=8HX_lagJ0PIMHi9G).
+A good video introducing this topic can be found [here](https://youtu.be/xV1aKUdlljU?si=8HX_lagJ0PIMHi9G).
 The basic concept is that in cellular automata, all cells change their state simultaneously, which makes some algorithms difficult to implement when they require all cells to be synchronized. Thus, we want to find an algorithm that allows us to synchronize the cells.
 
 **Problem: Firing Squad Synchronization (FSSP) 6.10** --

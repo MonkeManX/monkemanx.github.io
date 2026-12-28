@@ -1,5 +1,6 @@
 baseURL = 'https://monkemanx.github.io/'
 locale = 'en-us'
+title = "Notes from the Wired"
 theme = ["mytheme", "hugo-shortcode-gallery", "hugo-embed-pdf-shortcode"]
 enableInlineShortcodes = true
 

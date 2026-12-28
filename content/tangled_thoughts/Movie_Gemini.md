@@ -6,4 +6,4 @@ tags: ["Movie", "Smut"]
 
 {{< thought_image image="/attachments/gemini.jpg" >}}
 
-Meh, is alright. What do we learn from this movie? Thats right, only fuck family members outside the family home. 4/10.
+Meh, it is alright. What do we learn from this movie? That's right, only fuck family members outside the family home. 4/10.

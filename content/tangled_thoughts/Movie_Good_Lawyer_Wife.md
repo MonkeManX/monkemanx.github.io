@@ -1,5 +1,5 @@
 ---
-title: A Good Lawyers Wife (2003)
+title: A Good Lawyer's Wife (2003)
 date: 2025-01-18 22:00:00
 tags: ["Movie"]
 ---

@@ -1,7 +1,7 @@
 ---
 title: 'Antichrist by Nitzsche'
 date: 2025-11-17 14:00:00
-tags: ["paper-summary", "philosophy", "Nitzsche"]
+tags: ["Paper-Summary", "Philosophy", "Nietzsche"]
 ---
 
 **Paper Title:** Antichrist

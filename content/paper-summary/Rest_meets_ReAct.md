@@ -1,7 +1,7 @@
 ---
 title: 'ReST meets ReAct: Self-Improvement for Multi-Step Reasoning LLM Agent'
 date: 2024-04-06
-tags: ["paper-summary", "LLM", "LLM-Agent"]
+tags: ["Paper-Summary", "LLM", "LLM-Agent"]
 ---
 
 **Paper Title:** REFINER: Reasoning Feedback on Intermediate Representations  

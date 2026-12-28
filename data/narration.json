@@ -1,16 +1,16 @@
 {
   "articles": {
     "articles/How_to_deal_with_suffering.md": {
-      "audio_sha256": "d40150987cf6fc4bce20d33fe2400c95664a9705235e5d84d2e2688aa47ed54f",
-      "duration_label": "11 min 53 sec",
-      "duration_seconds": 712.856,
+      "audio_sha256": "a22e3de4fc7cc98822279241c5c2d6fec277ba370bcb9329b122f564b468fa6b",
+      "duration_label": "11 min 50 sec",
+      "duration_seconds": 709.652,
       "engine": {
         "engine": "Audio8-Preview-0.1B-ONNX-INT8",
         "onnxruntime": "1.23.2",
         "runtime_and_voice_sha256": "c9f2668955ab8ba238722e3f3ef86f38a83d4067d36f26c947519aa4567ad455",
         "weights_revision": "317c12d4e0da83847b594fcf8bd74bf2c76615ec"
       },
-      "fingerprint": "960054e5c7c1fcf7bafa38339a78c656a4b220e71cba9944e2f458303f4239e8",
+      "fingerprint": "41f95df946e2a63603e93773f5652a2983b9a7a292acfaaa3d8a49a857c4c8be",
       "settings": {
         "bitrate": "96k",
         "chunk_chars": 300,
@@ -20,8 +20,8 @@
         "threads": 8,
         "voice": "default"
       },
-      "source_sha256": "c7300b8dd673431379697d71ef18ce65d8b827f5d1ad730d8bbbd4db9f5cb9ba",
-      "speech_sha256": "a086134168bf628cca408aa6c3e372377e1e4a30eada9756befc739fa4fbd94c",
+      "source_sha256": "f43abb569f4f6ec4713b78c2ced187fdcc416d65b3106bf1bc09eeb2e4931749",
+      "speech_sha256": "dc0ea9aa29f3ec09f7ee40f301c96544757f5492171566bac8ad99f87821d8ce",
       "src": "audio/articles/How_to_deal_with_suffering.mp3"
     },
     "articles/In_defense_of_hating_things.md": {

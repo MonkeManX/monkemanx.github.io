@@ -1,7 +1,7 @@
 ---
 title: 'The Ground of Being'
 date: 2025-05-15 19:00:00
-tags: ["paper-summary", "philosophy", "theology"]
+tags: ["Paper-Summary", "Philosophy", "Theology"]
 ---
 
 **Paper Title:** The Ground of Being  

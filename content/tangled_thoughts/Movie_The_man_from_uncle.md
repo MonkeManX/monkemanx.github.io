@@ -6,4 +6,4 @@ tags: ["Movie"]
 
 {{< thought_image image="/attachments/the-man-from-uncle.jpg" >}}
 
-Classic action spy movie. I like that it doesnt take place in america. 7/10.
+Classic action spy movie. I like that it does not take place in america. 7/10.

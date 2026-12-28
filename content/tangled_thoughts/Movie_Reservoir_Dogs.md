@@ -1,5 +1,5 @@
 ---
-title: 'Rsevoir Dogs (1992)'
+title: 'Reservoir Dogs (1992)'
 date: 2025-06-18 20:00:00
 tags: ["Movie"]
 ---

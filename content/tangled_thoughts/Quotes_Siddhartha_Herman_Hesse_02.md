@@ -1,7 +1,7 @@
 ---
 title: "Siddhartha"
 date: 2026-03-30 10:00:00
-tags: ["quotes"]
+tags: ["Quotes"]
 ---
 
 > Govinda
@@ -119,12 +119,12 @@ tags: ["quotes"]
 >
 > “Why have you told me this about the stone?” he asked hesitantly after a pause.
 >
-> “I did it without any specific intention. Or perhaps what I meant was, that love
+> “I did it without any specific intention. Or perhaps what I meant was, that I love
 > this very stone, and the river, and all these things we are looking at and from
 > which we can learn. **I can love a stone, Govinda, and also a tree or a piece of
 > bark. This are things, and things can be loved. But I cannot love words.**
 > Therefore, teachings are no good for me, they have no hardness, no softness, no
-> colours, no edges, no smell, no taste, they have nothing but words. Perhaps it are
+> colors, no edges, no smell, no taste, they have nothing but words. Perhaps it are
 > these which keep you from finding peace, perhaps it are the many words.
 > Because salvation and virtue as well, Sansara and Nirvana as well, are mere
 > words, Govinda. There is no thing which would be Nirvana; there is just the
@@ -138,7 +138,7 @@ tags: ["quotes"]
 > ferry-boat, for instance, a man has been my predecessor and teacher, a holy man,
 > who has for many years simply believed in the river, nothing else. He had
 >
-> noticed that the river’s spoke to him, he learned from it, it educated and taught
+> noticed that the river spoke to him, he learned from it, it educated and taught
 > him, the river seemed to be a god to him, for many years he did not know that
 > every wind, every cloud, every bird, every beetle was just as divine and knows
 > just as much and can teach just as much as the worshipped river. But when this
@@ -202,9 +202,9 @@ tags: ["quotes"]
 >
 > “Siddhartha,” he spoke, “we have become old men. It is unlikely for one of us to
 > see the other again in this incarnation. I see, beloved, that you have found peace.
-> I confess that I haven’t found it. Tell me, oh honourable one, one more word,
+> I confess that I haven’t found it. Tell me, oh honorable one, one more word,
 > give me something on my way which I can grasp, which I can understand! Give
-> me something to be with me on my path. It it often hard, my path, often dark,
+> me something to be with me on my path. It is often hard, my path, often dark,
 > Siddhartha.”
 >
 > Siddhartha said nothing and looked at him with the ever unchanged, quiet smile.

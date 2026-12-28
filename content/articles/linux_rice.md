@@ -1,7 +1,7 @@
 ---
 title: 'A Basic Linux Rice'
 date: 2024-08-21
-tags: ["linux"]
+tags: ["Linux"]
 ---
 
 # Introduction
@@ -27,11 +27,11 @@ You can find many Linux rices online, with one popular gathering place being the
 
 In this section, I want to go through how I customized linux to look like in the slideshow above. This is not meant as an elaborate complete guide on how to customize linux, but more as a form of documentation for myself and as a starting point of what you can do for others.
 
-My entire rice is based on the [gruvbox dark](https://github.com/morhetz/gruvbox) color palette, if at any point In the guide I use colors I got them from this repository.
+My entire rice is based on the [gruvbox dark](https://github.com/morhetz/gruvbox) color palette, if at any point in the guide I use colors I got them from this repository.
 
-## Tiling Manager: i3 
+## Tiling Manager: i3
 
-[I3](https://i3wm.org/) is a dynamic [tiling window manager](https://en.wikipedia.org/wiki/Tiling_window_manager) for your Linux desktop environment.
+[i3](https://i3wm.org/) is a dynamic [tiling window manager](https://en.wikipedia.org/wiki/Tiling_window_manager) for your Linux desktop environment.
 
 {{< rawhtml >}}
 <video style="display: block; margin-left: auto; margin-right: auto; width:80%" controls muted>
@@ -124,7 +124,7 @@ I first changed the colors to the Gruvbox theme:
 ```sh
 background = #282828
 background-alt = #282828 
-foreground = #ebdb2
+foreground = #ebdbb2
 alert = #cc241d
 green = #98971a 
 yellow = #d79921 
@@ -294,7 +294,7 @@ To change the theme in Btop, run `btop`, press `ESC`, choose `Options`, and then
 </figure>
 {{< /rawhtml >}}
 
-If you don’t have a config folder for Zathura, you'll need to create one. Navigate to `~/.config/` and run `mkdir Zathura`. After this, you can install the Gruvbox theme by downloading it from [GitHub](https://github.com/eastack/zathura-gruvbox). Unpack it and run:
+If you don’t have a config folder for Zathura, you'll need to create one. Navigate to `~/.config/` and run `mkdir zathura`. After this, you can install the Gruvbox theme by downloading it from [GitHub](https://github.com/eastack/zathura-gruvbox). Unpack it and run:
 ```sh
 cd zathura-gruvbox
 cp zathura-gruvbox-dark ~/.config/zathura/zathurarc

@@ -2,7 +2,7 @@
 title: 'My Homelab Part 8: Homepage'
 updated: 2024-01-29 07:57:00Z
 date: 2024-01-21 18:30:17Z
-tags: ["homelab"]
+tags: ["Homelab"]
 ---
 
 If you have been following my Homelab Series so far, you probably have quite a number of services running, and perhaps you're losing track of all your services. In that case, you might want to consider having a central page that links to all your hosted services.
@@ -19,7 +19,7 @@ If you have been following my Homelab Series so far, you probably have quite a n
 
 ## Installation 
 
-Similar to the previous blog posts, I will use Docker Compose with the following compose file(homepage-compose.yml) to install Homepage:
+Similar to the previous blog posts, I will use Docker Compose with the following compose file (homepage-compose.yml) to install Homepage:
 ```yml
 version: "3.3"
 services:
@@ -63,13 +63,13 @@ If you didn't change the volumes, all the configuration files can be found in th
          href: http://syncthing.my_domain
          description: Synchronizes your files.
          server: my-docker
-         container: synthing
+         container: syncthing
 
     - CalibreWeb:
         href: http://calibre.my_domain
-        description: OnlineBooks
+        description: Online Books
         server: my-docker
-        container: claibre-web
+        container: calibre-web
 
     - UptimeKuma:
         href: http://uptime.my_domain
@@ -83,14 +83,14 @@ If you didn't change the volumes, all the configuration files can be found in th
         server: my-docker
         container: vaultwarden
         
-     - Media:
+    - Media:
         href: https://media.monkeman.duckdns.org
         description:  File browser for my Photos and Videos
 
 - Local Services:
     - Wireguard:
         href: http://server_ip:51821/
-        description: WireguardVPN
+        description: WireGuard VPN
         server: my-docker
         container: wg-easy
     
@@ -124,7 +124,7 @@ my-docker:
   socket: /var/run/docker.sock
 ```
 
-There is a great number of services that have some kind of integration with Homepage; you can check this [list](https://gethomepage.dev/latest/widgets/) out. Most code for the widget would be written in the `service.yaml` into the respective category, but some widgets need to be written into the `widgets.yaml` file.
+There is a great number of services that have some kind of integration with Homepage; you can check this [list](https://gethomepage.dev/latest/widgets/) out. Most code for the widget would be written in the `services.yaml` into the respective category, but some widgets need to be written into the `widgets.yaml` file.
 
 ---
 References:

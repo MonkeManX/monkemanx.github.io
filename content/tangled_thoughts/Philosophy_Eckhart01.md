@@ -1,14 +1,14 @@
 ---
-title: "Meister Eckhart and Analytical Idealism"
+title: "Meister Eckhart and Analytic Idealism"
 date: 2025-11-28 10:00:00
 tags: ["Philosophy"]
 ---
 
-When meister Echhart said
+When Meister Eckhart said
 
 > The eye through which I see God is the same eye through which God sees me; my eye and God's eye are one eye, one seeing, one knowing, one love.
 
-What he meant can be understood through Bernardo Kastrup’s framework of Analytical Idealism:
+What he meant can be understood through Bernardo Kastrup’s framework of Analytic Idealism:
 
 > Humans, in particular, seem to be unique in our ability to think symbolically, conceptually. Other higher animals—such as cetaceans, pachyderms, apes, and perhaps even some mollusks—also seem to have some degree of self-awareness.
 > If the four-billion-year-long evolutionary drama is pushing towards something, it seems to be these high-level mental functions.

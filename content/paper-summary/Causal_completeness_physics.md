@@ -1,7 +1,7 @@
 ---
 title: 'On the causal completeness of physics'
 date: 2026-02-15 12:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** On the causal completeness of physics

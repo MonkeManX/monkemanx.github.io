@@ -113,7 +113,7 @@ However, *Paranoid Mage* seems like it's trying to tell an underdog story, but t
 In fact, the first book of the series handled this balance well. It was Callum’s education and his unique way of thinking that helped him solve problems cleverly, rather than relying on pure strength. A good example of this is Superman. What makes Superman interesting isn’t just his powers, but also his limitations—his ethical code and his vulnerability to kryptonite. These weaknesses not only shape his character but also invite readers to ask, *If I were in his shoes, with these weaknesses, how would I escape this situation?*
 
 
-The inconsistency in Callum’s characterization is another major issue in *Paranoid Mage*. Before his initial capture by the GRA, we don’t learn much about Callum's life, aside from the fact that he has some connections—namely, his aunt Miss Mosley and a gym owner named Shahey. He seems to have a close relationship with his aunt and is familiar with Shahey. However, once Callum is captured and escapes to a small town, he doesn’t once stop to think about what he has left behind. Even during his stay in the town, he makes no effort to contact anyone from his hometown. He readily changes his identity and appearance without much concern. 
+The inconsistency in Callum’s characterization is another major issue in *Paranoid Mage*. Before his initial capture by the GAR, we don’t learn much about Callum's life, aside from the fact that he has some connections—namely, his aunt Miss Mosley and a gym owner named Shahey. He seems to have a close relationship with his aunt and is familiar with Shahey. However, once Callum is captured and escapes to a small town, he doesn’t once stop to think about what he has left behind. Even during his stay in the town, he makes no effort to contact anyone from his hometown. He readily changes his identity and appearance without much concern. 
 
 This raises questions about Callum’s emotional attachment to his past. There are a few possible explanations for his behavior:
 1. Callum may not have had any significant emotional ties to his hometown or the people in it.
@@ -124,31 +124,31 @@ Each of these explanations feels lacking. If Callum truly had no emotional attac
 
 It seems more likely that Callum is self-centered and emotionally detached from his hometown. One might argue that his initial actions, such as rescuing people from a fire in Chapter 1, contradict this, but even a self-centered person wouldn’t let others die if they could help. Additionally, his interactions with Lucy don’t necessarily indicate deep emotional connections—he may simply be seeking human contact after being isolated for days at a time. His conversations with Lucy are usually short and functional, with him primarily raising issues rather than fostering genuine emotional engagement.
 
-The inconsistency in Callum’s characterization becomes more apparent in several key situations. First, when he decides to free the couple he saved from the fae from the GRA. Saving them from the fae was in character, he saw them in immediate danger and acted. However, risking his life to free them from the GRA, which should be a highly secure facility, doesn’t fit his paranoid, calculating, and self-centered nature. He barely knows these people, and his paranoid tendencies should have made him suspect it was a trap. This action seems inconsistent unless the author intended to make Callum a hero archetype. 
+The inconsistency in Callum’s characterization becomes more apparent in several key situations. First, when he decides to free the couple he saved from the fae from the GAR. Saving them from the fae was in character, he saw them in immediate danger and acted. However, risking his life to free them from the GAR, which should be a highly secure facility, doesn’t fit his paranoid, calculating, and self-centered nature. He barely knows these people, and his paranoid tendencies should have made him suspect it was a trap. This action seems inconsistent unless the author intended to make Callum a hero archetype. 
 
 If that were the case, however, the early characterization of Callum falls short. If he truly cares so much about protecting innocent people that he is willing to risk his life, why didn’t he ever contact anyone from his hometown, like his aunt? We never see him express this kind of concern for anyone besides Lucy.
 
 Lucy’s imprisonment and Callum’s subsequent decision to rescue her also feel out of character. He knows it’s a trap and that multiple archmages will be there, and yet he goes through with it for someone he only occasionally speaks with over the phone. Their flirtation never seemed to develop into a deep emotional connection that would justify risking his life for her. In fact, it seems improbable that Callum, who is portrayed as emotionally detached, would go to such lengths for someone he barely knows.
 
-Callum’s decision to take down the GRA is similarly perplexing. While he had grown suspicious of the GRA’s morality due to their actions, it didn’t seem like they had done enough to justify his decision to take down the entire organization. The GRA’s offenses included:
-1. Vampires capturing people while the GRA did little to stop them.
-2. A GRA officer causing collateral damage and killing innocent people.
-3. The GRA using the couple he saved from the fae to lure him out.
+Callum’s decision to take down the GAR is similarly perplexing. While he had grown suspicious of the GAR’s morality due to their actions, it didn’t seem like they had done enough to justify his decision to take down the entire organization. The GAR’s offenses included:
+1. Vampires capturing people while the GAR did little to stop them.
+2. A GAR officer causing collateral damage and killing innocent people.
+3. The GAR using the couple he saved from the fae to lure him out.
 4. Lucy being brainwashed to capture him.
 
-While these events paint the GRA in a negative light, they don’t seem sufficient to justify a full-scale war against an organization he once feared. Furthermore, even though it becomes feasible in the story for Callum to take the GRA down, it shouldn’t be. He’s been a mage for only a few weeks and yet is somehow stronger than archmages who have trained for centuries, this strains believability.
+While these events paint the GAR in a negative light, they don’t seem sufficient to justify a full-scale war against an organization he once feared. Furthermore, even though it becomes feasible in the story for Callum to take the GAR down, it shouldn’t be. He’s been a mage for only a few weeks and yet is somehow stronger than archmages who have trained for centuries, this strains believability.
 
 His decision to assassinate an archmage is equally puzzling. It is suggested to him, and he immediately agrees without much thought. He doesn’t pause to assess whether the archmage is truly as evil as he’s been led to believe. While he leaves himself the option to not follow through, he is basically set on carrying out the assassination from the start.
 
-The last issue I’d like to address ties into my earlier criticism of Callum being too strong and the GRA feeling incompetent. Beyond surviving and fleeing from the GRA, Callum doesn’t have a clear motivation or goal for much of the story. This lack of direction isn’t inherently a problem, but it only works if two conditions are met: first, the people chasing him need to be a genuine threat, and second, they need to be constantly on his tail. If either of these conditions is not fulfilled, the story risks becoming aimless and, boring.
+The last issue I’d like to address ties into my earlier criticism of Callum being too strong and the GAR feeling incompetent. Beyond surviving and fleeing from the GAR, Callum doesn’t have a clear motivation or goal for much of the story. This lack of direction isn’t inherently a problem, but it only works if two conditions are met: first, the people chasing him need to be a genuine threat, and second, they need to be constantly on his tail. If either of these conditions is not fulfilled, the story risks becoming aimless and boring.
 
-A compelling narrative requires that the protagonist’s actions relate to their goals, whether those actions advance or hinder progress. When we see Callum spending multiple chapters creating enchantment devices, it’s hard to see what impact this has on the story. Does it make him more likely to survive? Not really—because by that point, he’s already under no real threat from the GRA. They don’t even know where he is. This lack of urgency undermines the stakes of the story and makes Callum’s actions feel passive and disconnected from any larger arc.
+A compelling narrative requires that the protagonist’s actions relate to their goals, whether those actions advance or hinder progress. When we see Callum spending multiple chapters creating enchantment devices, it’s hard to see what impact this has on the story. Does it make him more likely to survive? Not really—because by that point, he’s already under no real threat from the GAR. They don’t even know where he is. This lack of urgency undermines the stakes of the story and makes Callum’s actions feel passive and disconnected from any larger arc.
 
 The author should have given Callum a secondary goal, perhaps a character arc tied to some deeper emotional conflict, like his struggles with being perceived as crazy during his childhood. This would have added layers to his character and created internal tension to complement the external threat. Alternatively, the threat of survival could have been made more immediate, which circles back to my earlier criticism of making Callum too powerful. The more invincible he becomes, the less tension there is in the story, and that drains excitement from the narrative.
 
 This issue is especially noticeable in the second book, which begins with Callum hiking in the mountains, completely safe. Then he meets a fae hunting party—no danger. Next, he ventures into dragon territory—again, no danger. He then travels to vampire land, and there’s still no danger. After that, he builds and sells a teleportation device. Throughout all of these events, Callum is never in any real danger, and he seems entirely passive, merely reacting to situations as they arise.
 
-Much of his time is spent saving others—saving Clara in the small town, saving the couple from the fae, saving them again from the GRA, and saving Lucy from the GRA. This repetitiveness, combined with his lack of real danger, makes the story feel stagnant. The passivity of the protagonist, coupled with the absence of any genuine threat, makes it hard to stay engaged.
+Much of his time is spent saving others—saving Clara in the small town, saving the couple from the fae, saving them again from the GAR, and saving Lucy from the GAR. This repetitiveness, combined with his lack of real danger, makes the story feel stagnant. The passivity of the protagonist, coupled with the absence of any genuine threat, makes it hard to stay engaged.
 
 {{< rawhtml >}}
 <figure>
@@ -159,7 +159,7 @@ Much of his time is spent saving others—saving Clara in the small town, saving
 
 ## What Would I Change?
 
-I’ve already mentioned several decisions I didn’t like and how I’d change them roughly, but I’d like to hoan into the details.
+I’ve already mentioned several decisions I didn’t like and how I’d change them roughly, but I’d like to dive into the details.
 
 ### Nerfing Callum’s Powers
 
@@ -177,21 +177,21 @@ I’d also adjust how the vampire hits play out. Instead of having Callum take d
 
 Additionally, I’d reduce the immediate impact these hits have on the magical world. Rather than making them a major blow to the vampire-shifter conflict, I’d present them as a minor annoyance to the vampire boss, leaving room for the protagonist to grow in power. It’s unrealistic for a beginner mage to be such a huge threat to a vampire boss who is just one level below the archmages in hierarchy.
 
-Callum’s eventual capture and escape from the GRA are handled well, so I wouldn’t change much about that.
+Callum’s eventual capture and escape from the GAR are handled well, so I wouldn’t change much about that.
 
 ### Overhauling Book 2
 
 Book 2, however, would undergo major changes. I’d refocus the plot around Callum operating as a black operator assassin, taking jobs in exchange for magical knowledge. He wouldn’t accept every job, only those where the targets are genuinely evil, like vampires who kill innocent people for blood.
 
-The central theme would revolve around Callum’s moral descent, as he starts taking on shadier jobs in his pursuit of magical power. Each job would push him to compromise more and more, until he kills someone who is truly innocent. This event would serve as a turning point, making him realize the dark path he’s on. He would then vow to stop working as an assassin and instead join an anti-GRA faction, dedicated to helping the victims of the GRA.
+The central theme would revolve around Callum’s moral descent, as he starts taking on shadier jobs in his pursuit of magical power. Each job would push him to compromise more and more, until he kills someone who is truly innocent. This event would serve as a turning point, making him realize the dark path he’s on. He would then vow to stop working as an assassin and instead join an anti-GAR faction, dedicated to helping the victims of the GAR.
 
-Lucy’s capture would still happen, but she wouldn’t be rescued immediately. Due to the nerfs in Callum’s powers, he would no longer be strong enough to rescue her without significant preparation. I’d also make the GRA much more brutal and aggressive in hunting him, perhaps having a direct confrontation where Callum can’t just teleport away.
+Lucy’s capture would still happen, but she wouldn’t be rescued immediately. Due to the nerfs in Callum’s powers, he would no longer be strong enough to rescue her without significant preparation. I’d also make the GAR much more brutal and aggressive in hunting him, perhaps having a direct confrontation where Callum can’t just teleport away.
 
-At some point, an archmage should make an appearance, this time portrayed as a truly terrifying force. Perhaps during the archmage’s confrontation with Callum, an entire town is destroyed, amplifying the stakes and further motivating Callum to take down the GRA.
+At some point, an archmage should make an appearance, this time portrayed as a truly terrifying force. Perhaps during the archmage’s confrontation with Callum, an entire town is destroyed, amplifying the stakes and further motivating Callum to take down the GAR.
 
 ### Reworking Book 3
 
-Book 3 would then center around Callum, with the help of the anti-GRA faction, working to dismantle the GRA and rescue Lucy. 
+Book 3 would then center around Callum, with the help of the anti-GAR faction, working to dismantle the GAR and rescue Lucy. 
 
 ## Conclusion
 

@@ -2,15 +2,15 @@
 title: 'My Homelab Part 9: Caddy, FileServer and DuckDNS'
 updated: 2024-01-29 11:56:31Z
 date: 2024-01-23 11:32:33Z
-tags: ["homelab"]
+tags: ["Homelab"]
 ---
 
 If you have been following this Homelab series, you probably have several services up and running, and maybe even a homepage linking to all your services.
 
 Up to this point, however, accessing these services outside your home network was not possible, and the services lacked user-friendly, readable domain names. Instead, you had to enter the IP address of your server followed by the port of the service you wanted to access. Wouldn't it be nice if you could access your services like this:
-- `https://service1.my_cool_comain.com`
-- `https://service2.my_cool_comain.com`
-- `https://service3.my_cool_comain.com`
+- `https://service1.my_cool_domain.com`
+- `https://service2.my_cool_domain.com`
+- `https://service3.my_cool_domain.com`
 
 All of this and more can be achieved with a service called a **reverse proxy** combined with a **Domain Name**.
 
@@ -28,11 +28,11 @@ A reverse proxy is a service that sits in front of your internet connection, and
 {{< rawhtml >}}
 <figure>
     <img loading="lazy" style="display: block; margin-left: auto; margin-right: auto; width:80%" src="/attachments/Untitled%20Diagram.drawio%281%29.png">
-    <figcaption style="text-align:center">Exemplary Diagramm of a Reverse Proxy.</figcaption>
+    <figcaption style="text-align:center">Exemplary diagram of a reverse proxy.</figcaption>
 </figure>
 {{< /rawhtml >}}
 
-There are various reverse proxy options available, such a [nginx](https://www.nginx.com/), [traefik](https://traefik.io/traefik/) and [caddy](https://caddyserver.com/)  to name a few. In my setup, I opted for Caddy for three key reasons:
+There are various reverse proxy options available, such as [nginx](https://www.nginx.com/), [traefik](https://traefik.io/traefik/) and [caddy](https://caddyserver.com/)  to name a few. In my setup, I opted for Caddy for three key reasons:
 1. **Default HTTPS Support:** Caddy supports HTTPS by default, eliminating the need to adjust complex settings or deal with certifications to enable HTTPS functionality.
 2. **Simplified Configuration:**  Caddy employs a single configuration file with a straightforward syntax to configure the entire service. This simplifies the setup process and makes it more user-friendly.
 3. **Integrated File and Web Server:**  Caddy's versatility allows it to function as both a file and web server. This means you can host files from your computer and access them without requiring additional software installation for this specific purpose. 
@@ -63,11 +63,11 @@ Here's a brief explanation of how I did it for my Raspberry Pi server:
 	``` 
 6. Enter the following line into the `duckdns.sh` script (refer to "My Homelab Part 2: DietPi" for how to use nano) and save the file:
 	```sh
-	echo url="https://www.duckdns.org/update?domains=exampledomain&token=a7c4d0ad-114e-40ef-ba1d-d217904a50f2&ip=" | curl -k -o ~/duckdns/duck.log -K -
+	echo url="https://www.duckdns.org/update?domains=exampledomain&token=YOUR_DUCKDNS_TOKEN&ip=" | curl -k -o ~/duckdns/duck.log -K -
 	```
 7. Make the script executable:
 	```sh
-	chmod 700 duck.sh
+	chmod 700 duckdns.sh
 	```
 8. Automate script execution with cron (see "My Homelab Part 0: Prologue" for how cron works):
 	```sh
@@ -75,14 +75,14 @@ Here's a brief explanation of how I did it for my Raspberry Pi server:
 	```
 	Copy and paste the following text, save the file, and close it:
 	```sh
-	*/5 * * * * ~/duckdns/duck.sh >/dev/null 2>&1
+	*/5 * * * * ~/duckdns/duckdns.sh >/dev/null 2>&1
 	```
 9. Test if the script is working by running it once and checking the log file for an "OK" message:
 	```sh
-	./duck.sh
+	./duckdns.sh
 	cat duck.log
 	``` 
-8. Ensure that cron is started as a service:
+10. Ensure that cron is started as a service:
 	```sh
 	sudo service cron start
 	```
@@ -91,7 +91,7 @@ With these steps, your domain name should now point to your server. However, you
 
 ## Installation Caddy
 
-To install Caddy, I followed their [officical installation guide](https://caddyserver.com/docs/install) and  [make caddy a service guide](https://caddyserver.com/docs/running#manual-installation): 
+To install Caddy, I followed their [official installation guide](https://caddyserver.com/docs/install) and  [make caddy a service guide](https://caddyserver.com/docs/running#manual-installation): 
 
 1. Begin by downloading the Caddy binary. Head over to their [download page](https://caddyserver.com/docs/install#static-binaries), choose the appropriate platform (for Raspberry Pi, it should be "Linux arm64"), and select the DuckDNS and Security module. Press download.  
 
@@ -118,7 +118,7 @@ To install Caddy, I followed their [officical installation guide](https://caddys
 	touch caddy.env
 	cd ..
 	```
-7. Create a systemd unit file::
+7. Create a systemd unit file:
     ```sh
     nano /etc/systemd/system/caddy.service
     ```
@@ -195,7 +195,7 @@ MQT_PORT=8888
 ``` 
 These variables will be used in the `Caddyfile`. Using variables allows easy modification of ports without changing every occurrence in the `Caddyfile`.
 
-For a simple forwarding from your domain to your homepage, insert the following into the `Caddyfile` :
+For a simple forwarding from your domain to your homepage, insert the following into the `Caddyfile`:
 ```
 {$DOMAIN} {
     reverse_proxy localhost:{$HOMEPAGE_PORT}
@@ -240,9 +240,9 @@ To access services behind your Caddy reverse proxy, you need to port forward por
 
 ### File Server
 
-Another useful thing that caddy can do is host a fileserver.
-A fileserver host a bunch of files making them accessible through the internet.
-Because it allows the hosting of static files, it also allows you to host your own website by hosting `.html` files through the same principal.
+Another useful thing that Caddy can do is host a fileserver.
+A file server hosts a bunch of files making them accessible through the internet.
+Because it allows the hosting of static files, it also allows you to host your own website by hosting `.html` files through the same principle.
 
 <figure>
     <img style="display: block; margin-left: auto; margin-right: auto; width:100%" src="/attachments/c630caf59f1f3fd601872b7b2d7abe63.png">
@@ -256,12 +256,12 @@ files.{$DOMAIN} {
    file_server browse
 }
 ```
-Using "files.{$DOMAIN}" ensures that I will later be able to access my files trhough the use of the following URL: `htpps:///files.your_domain_name`.
+Using "files.{$DOMAIN}" ensures that I will later be able to access my files through the use of the following URL: `https://files.your_domain_name`.
 The file server of caddy has a bunch of more settings that can be adjusted like compression, root of the files, files to hide and more, to see a full list click [here](https://caddyserver.com/docs/caddyfile/directives/file_server).
 
 ### HTTP header
 
-HTTP headers enable the client and server to exchange additional information with an HTTP request or response, contributing to website security. The OWASP [HTTP Headers Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html) offers a comprehensive overview of possible headers, and it is advisable to follow their recommendations when setting HTTP header. You can assess the security of your website using [securityheaders.com](https://securityheaders.com/), which evaluates your website's headers and provides a ranking based on them.
+HTTP headers enable the client and server to exchange additional information with an HTTP request or response, contributing to website security. The OWASP [HTTP Headers Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html) offers a comprehensive overview of possible headers, and it is advisable to follow their recommendations when setting HTTP headers. You can assess the security of your website using [securityheaders.com](https://securityheaders.com/), which evaluates your website's headers and provides a ranking based on them.
 
 HTTP headers let the client and the server pass additional information with an HTTP request or response. 
 
@@ -329,9 +329,9 @@ To add the authentication site to Caddy, use the following code:
     }
 }
 ```
-(I got the cookie lifetime never correctly work for me, If someone knows why, shoot me an email)
+(I never got the cookie lifetime to work correctly. If someone knows why, shoot me an email.)
 
-If you now want to add this security portal to a site of you, you can do the following:
+If you now want to add this security portal to one of your sites, you can do the following:
 ```
 {$DOMAIN} {
 	import tls
@@ -423,7 +423,7 @@ auth.{$DOMAIN} {
 vaultwarden.{$DOMAIN} {
     import tls
     # import header
-    # i think with the header doesnt work
+    # I think the header does not work
     
     reverse_proxy localhost:{$VAULTWARDEN_PORT}
 }
@@ -431,7 +431,7 @@ vaultwarden.{$DOMAIN} {
 rss.{$DOMAIN} {
     import tls
     # import header
-    # i think with the header doesnt work    
+    # I think the header does not work    
 
     authorize with admin_policy
     reverse_proxy localhost:{$RSS_PORT}

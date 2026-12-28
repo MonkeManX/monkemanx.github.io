@@ -1,7 +1,7 @@
 ---
 title: 'Core Teaching of Stoics'
 date: 2025-03-23 16:00:00
-tags: ["quotes", "epictetus"]
+tags: ["Quotes", "Epictetus"]
 ---
 
 > Of all existing things some are in our power, and others are not in our power. Within our power are opinion, aim, desire, aversion, and, in a word, everything which is our own doing. Things not in our power include the body, property, reputation, office, and, in a word, everything which is not our own doing.

@@ -17,7 +17,7 @@ But Buddhism itself encounters a paradox: desiring the cessation of desire is it
 > One Potential Solution:
 >
 >
-> “Suppose there was a person travelling along the road. They’d see a large deluge, whose near shore was dubious and perilous, while the far shore was a sanctuary free of peril. But there was no ferryboat or bridge for crossing over. They’d think:
+> “Suppose there was a person traveling along the road. They’d see a large deluge, whose near shore was dubious and perilous, while the far shore was a sanctuary free of peril. But there was no ferryboat or bridge for crossing over. They’d think:
 >
 > ‘Why don’t I gather grass, sticks, branches, and leaves and make a raft? Riding on the raft, and paddling with my hands and feet, I can safely reach the far shore.’
 >

@@ -1,7 +1,7 @@
 ---
 title: 'Intelligence Processing Units Accelerate Neuromorphic Learning'
 date: 2025-09-29 07:00:00
-tags: ["paper-summary", "Neuromorphic"]
+tags: ["Paper-Summary", "Neuromorphic"]
 ---
 
 **Paper Title:** Intelligence Processing Units Accelerate Neuromorphic Learning

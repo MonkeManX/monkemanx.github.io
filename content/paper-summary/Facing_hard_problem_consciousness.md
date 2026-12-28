@@ -1,7 +1,7 @@
 ---
 title: 'Facing Up to the Problem of Consciousness'
 date: 2025-12-10 08:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** Facing Up to the Problem of Consciousness

@@ -1,7 +1,7 @@
 ---
 title: 'Power-Aware Training for Energy-Efficient Printed Neuromorphic Circuits'
 date: 2025-07-01 12:00:00
-tags: ["paper-summary", "Neuromorphic"]
+tags: ["Paper-Summary", "Neuromorphic"]
 ---
 
 **Paper Title:** Power-Aware Training for Energy-Efficient Printed Neuromorphic Circuits   

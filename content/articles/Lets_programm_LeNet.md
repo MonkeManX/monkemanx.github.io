@@ -1,7 +1,7 @@
 ---
 title: 'Lets Program LeNet'
 date: 2024-11-06
-tags: ["coding", "CNN"]
+tags: ["Coding", "CNN"]
 ---
 
 [LeNet](http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf) is one of the first [convolutional neural networks (CNNs)](https://en.wikipedia.org/wiki/Convolutional_neural_network). Its design is relatively simple and well-documented, making it a good candidate for implementation to gain practice with a deep learning library such as [PyTorch](https://pytorch.org/).
@@ -165,7 +165,7 @@ Then, we can define the `forward` method, which processes the input through each
 ```
 
 
-## Testing our Model on the MNIST Datast
+## Testing our Model on the MNIST Dataset
 
 To test our model, we will use images from the [MNIST dataset](https://en.wikipedia.org/wiki/MNIST_database), a widely used collection of grayscale, handwritten digits. This dataset serves as a benchmark for evaluating image classification models, as it provides simple, standardized images that help assess how well the model recognizes basic patterns.
 

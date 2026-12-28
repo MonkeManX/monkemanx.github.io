@@ -1,7 +1,7 @@
 ---
 title: 'ADAPT-pNC: Mitigating Device Variability and Sensor Noise in Printed Neuromorphic Circuits with SO Adaptive Learnable Filters'
 date: 2025-09-30 06:00:00
-tags: ["paper-summary", "Neuromorphic"]
+tags: ["Paper-Summary", "Neuromorphic"]
 ---
 
 **Paper Title:** ADAPT-pNC: Mitigating Device Variability and Sensor Noise in Printed Neuromorphic Circuits with SO Adaptive Learnable Filters

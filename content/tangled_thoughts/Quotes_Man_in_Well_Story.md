@@ -1,7 +1,7 @@
 ---
 title: 'Man in the Well'
 date: 2026-06-26 18:00:00
-tags: ["quotes"]
+tags: ["Quotes"]
 ---
 
 

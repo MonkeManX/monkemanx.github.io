@@ -43,7 +43,7 @@ Formulate the dual problem and determine all solutions of the dual problem graph
 We write the problem first in its default form
 
 $$
-(P) \quad f(x) \ \ \text{unter} \ \ M 
+(P) \quad f(x) \ \ \text{subject to} \ \ M 
 $$
 
 Where
@@ -52,7 +52,7 @@ $$
 \begin{align}
 & M = \{ \\
 & -x_1 + 2x_2 - 5x_3 - 2x_4 - x_5 = 2,  \\
-& 2x_1 + x_2 + 3x_3 - x_3 - x_6 = 1 \\
+& 2x_1 + x_2 + 3x_3 - x_4 - x_6 = 1 \\
 & \}
 \end{align}
 $$
@@ -69,7 +69,7 @@ $$
 \begin{pmatrix}
 y_1 & y_2 
 \end{pmatrix}
-\ \ \text{unter} \ \
+\ \ \text{subject to} \ \
 \begin{pmatrix}
 -1 & 2 \\
 2 & 1\\
@@ -104,7 +104,7 @@ We draw the condition on paper
 </figure>
 {{< /rawhtml >}}
 
-The solution is the line between (4,4) and (6, 0) with the maxiumum value of 12.
+The solution is the line between (4,4) and (6, 0) with the maximum value of 12.
 
 {{< /details >}}
 
@@ -112,7 +112,7 @@ The solution is the line between (4,4) and (6, 0) with the maxiumum value of 12.
 
 ### Problem 2
 
-Determine for \(\beta \geq 2\), and the following sytem the possible solutions
+Determine for \(\beta \geq 2\), and the following system the possible solutions
 
 $$
 \begin{align}
@@ -255,7 +255,7 @@ $$
 where \(a,b \in \mathbb{R}\) are parameters.
 
 a) Determine all \(a,b\), so that f is convex.  
-b) For which \(a,b\) is \((1, 1)\) a local minima of \(f\).
+b) For which \(a,b\) is \((1, 1)\) a local minimum of \(f\).
 
 {{< details "Solution" "false" >}}
 
@@ -283,7 +283,7 @@ det_1(H_f) = 2a
 $$
 
 $$
-det_2(H_f) = 4ab - 12
+det_2(H_f) = 4ab - 16
 $$
 
 That is, the matrix is semidefinite, and therefore the function \( f \) is convex, if and only if \( a \geq 0 \) and \( ab \geq 4 \).
@@ -314,7 +314,7 @@ this means that \( (1,1) \) is not a local minimum.
 
 ### Problem 4
 
-Let \(B\) be symmetric and positiv definit and \(A\) have full rank. Further, \(c\) is not in range of \(A^T\).
+Let \(B\) be symmetric and positive definite and \(A\) have full rank. Further, \(c\) is not in range of \(A^T\).
 
 Given the problem
 
@@ -322,8 +322,8 @@ $$
 \min \ c^Tx \ \ \text{under} \ \ x^TBx \leq 1, \ Ax = 0
 $$
 
-a) Show that a minima \(x^*\) exists.  
-b) Proof, that \(AB^{-1}A^T\) is regular.  
+a) Show that a minimum \(x^*\) exists.  
+b) Prove that \(AB^{-1}A^T\) is regular.  
 c) Show that \(\alpha\) exists with \(x^* = \alpha(Pc-B^{-1}c)\), where \(P = B^{-1}A^T(AB^{-1}A^T)^{-1}AB^{-1}\), is \(x^* = 0\)?  
 d) Determine \(\alpha\) and \(x^*\).  
 
@@ -334,7 +334,7 @@ The objective function is continuous. Furthermore, \( M \) is bounded because \(
 
 **b)**  
 Since \( A \) has full rank, both \( A \) and \( A^T \) are bijective. Assume \( A B^{-1} A^T x = 0 \).  
-Let \( x A B^{-1} A^T x = (A^T x)^T B^{-1} (A^T x) = y^T B^{-1} y \). Then \( y^T B^{-1} y = 0 \) if and only if \( y = 0 \), because \( B^{-1} \) is positive definite.  
+Let \( x^T A B^{-1} A^T x = (A^T x)^T B^{-1} (A^T x) = y^T B^{-1} y \). Then \( y^T B^{-1} y = 0 \) if and only if \( y = 0 \), because \( B^{-1} \) is positive definite.  
 It follows that \( x = 0 \). Thus, \( A B^{-1} A^T \) is bijective and, therefore, regular.
 
 **c)**  
@@ -384,18 +384,18 @@ $$
 M = \{x_1 x_2 x_3 = 1, \ x_1, x_2, x_3 > 0\}
 $$
 
-a) Is M closed? Is M restricted?  
-b) Exist a global minima or maxima of f on M?  
+a) Is M closed? Is M bounded?  
+b) Does a global minimum or maximum of f on M exist?  
 c) Determine all local and global minima and maxima of f on M.  
 
 {{< details "Solution" "false" >}}
 
 **a)**  
 Let \((a_1), (a_2), (a_3)\) be any sequence in \(M\). Then, it holds that \(a_1 a_2 a_3 \to a^1 a^2 a^3 = 1\), and thus \(M\) is closed.  
-\(M\) is not bounded because \((t, 1/t, 0) \to (\infty, 0, 0)\).
+\(M\) is not bounded because \((t, 1/t, 1) \to (\infty, 0, 0)\).
 
 **b)**  
-There is no maximum point because of the sequence \(a = (t, 1/t, 0) \in M\) and \(f(a) \to \infty\).  
+There is no maximum point because of the sequence \(a = (t, 1/t, 1) \in M\) and \(f(a) \to \infty\).  
 \(M\) is bounded from below because \(x_1, x_2, x_3 > 0\), and we can restrict ourselves to the set \(M = \{ f(x) < f(1, 1, 1) \}\). This set is closed and bounded, hence compact. Since \(f(x)\) is continuous, there exists a minimum point.
 
 **c)**  
@@ -706,7 +706,7 @@ Next, we look at the minors to determine definiteness:
 \text{det}_1(H_f) = 0, \quad \text{det}_2(H_f) = 0
 \]
 
-Since all minors are 0, our function is semi-positive definite, and thus convex.
+Since all minors are 0, our function is positive semi-definite, and thus convex.
 
 Next, we examine the constraints \( g_1(x) = -3 x_1 + 2 e^{x_2} + 10 \) and \( g_2(x) = -x_2 \). We compute their derivatives:
 
@@ -733,7 +733,7 @@ Now, we check their minors:
 \text{det}_1(H_{g_1}) = 0, \quad \text{det}_2(H_{g_1}) = 0, \quad \text{det}_1(H_{g_2}) = 0, \quad \text{det}_2(H_{g_2}) = 0
 \]
 
-Since all minors are 0, the functions are semi-positive definite and thus convex.
+Since all minors are 0, the functions are positive semi-definite and thus convex.
 
 Since both the objective function and the constraints are convex, our problem is convex.
 
@@ -954,7 +954,7 @@ Thus, we find the solution \( x_3 \in \{1, -1\} \). With (5) and then (4), we ob
 
 {{< details "Solution b)" "false" >}}
 
-According to the necessary second-order optimization condition, \( f \) does not have a local minimum at a point if the second derivative at this point is not positive definite.
+According to the necessary second-order optimality condition, \( f \) does not have a local minimum at a point if the second derivative at this point is not positive definite.
 
 The Hessian matrix is:
 
@@ -1134,7 +1134,7 @@ Farkas' Lemma states that exactly one of the following statements is always true
 
 {{< details "Solution c)" "false" >}}
 
-To bring the problem into standard form, we introduce sign-restrictive variables \( x_3 = x_3^+ - x_3^- \) with \( x_3^+, x_3^- \geq 0 \).  
+To bring the problem into standard form, we introduce sign-unrestricted variables \( x_3 = x_3^+ - x_3^- \) with \( x_3^+, x_3^- \geq 0 \).  
 Additionally, we introduce a slack variable \( x_4 \).
 
 The problem then becomes:
@@ -1659,7 +1659,7 @@ Thus, the global maximum is attained at \( c^* \).
 The Slater condition states:  
 
 1. \( \operatorname{rank}(A) = n \leq m \).  
-2. There exists \( x' \in \mathbb{R}^n \) such that \( g(x') \leq 0 \) and \( Ax' = b \).
+2. There exists \( x' \in \mathbb{R}^n \) such that \( g(x') < 0 \) and \( Ax' = b \).
 
 {{< /details >}}
 
@@ -1695,13 +1695,13 @@ $$
 
 ### Problem 19
 
-Prove or disprove: If \( f: \mathbb{R}^n \to \mathbb{R} \) is strictly convex and \( M \subset \mathbb{R}^n \) is convex and closed, so has problem
+Prove or disprove: If \( f: \mathbb{R}^n \to \mathbb{R} \) is strictly convex and \( M \subset \mathbb{R}^n \) is convex and closed, then the problem
 
 \[
 (P) \quad \min_{x \in M} f(x)
 \]
 
-a solution.
+has a solution.
 
 
 {{< details "Solution" "false" >}}
@@ -1714,7 +1714,7 @@ Since \( f \) is convex, it is also continuous. However, **boundedness is missin
 \forall x \in M: |x| \leq c.
 \]
 
-For example, \( [1,1] \) is bounded, but \( (-\infty, 0] \) is not. Since \( M \) is not necessarily bounded, the theorem does not apply.  
+For example, \( [0,1] \) is bounded, but \( (-\infty, 0] \) is not. Since \( M \) is not necessarily bounded, the theorem does not apply.  
 
 **Counterexample:**  
 
@@ -1785,7 +1785,7 @@ We want to solve the following linear optimization problem using the **Simplex M
 
 {{< details "Solution" "false" >}}
 
-First, we convert the problem into standard form. To do this, we introduce sign-independent variables, \( x_2 = x_2^+ - x_2^- \), and slack variables \( s_1, s_2 \).
+First, we convert the problem into standard form. To do this, we introduce sign-unrestricted variables, \( x_2 = x_2^+ - x_2^- \), and slack variables \( s_1, s_2 \).
 
 Thus, we get the tableau.
 
@@ -1955,7 +1955,7 @@ F(x_1, x_2) &= e^{\ln(u/2)/3} + \left(\frac{u - 2}{2} - 1\right)^2 + u\left(-\fr
 &= \left(\frac{u}{2}\right)^{1/3} + \left(\frac{u - 2}{2} - 1\right)^2 + u\left(-\frac{u - 2}{2} + \left(\frac{2}{u}\right)^{1/3} + 1\right) \\
 &= \begin{cases}
 0,  &u = 0, \\
-3\left(\frac{u}{2}\right)^{2/3} - \frac{u}{2}^2, \quad &u > 0
+3\left(\frac{u}{2}\right)^{2/3} - \left(\frac{u}{2}\right)^2, \quad &u > 0
 \end{cases}
 \end{aligned}
 $$
@@ -1985,7 +1985,7 @@ With \( F(2) = 2 > 0 = F(0) \) and \( \lim_{u \to \infty} F(u) = -\infty \), the
 
 {{< details "Solution d)" "false" >}}
 
-It holds that \( f(x') = 1 + (2 -1)^2 = 2 = F(x') \). According to the weak duality theorem, \( x' \) is a solution to (p).
+It holds that \( f(x') = 1 + (2 -1)^2 = 2 = F(x') \). According to the weak duality theorem, \( x' \) is a solution to (P).
 
 {{< /details >}}
 
@@ -2266,7 +2266,7 @@ Thus, we obtain the following **linear optimization problem**:
 (LP) \quad \max g(y) \quad \text{subject to} \quad N = \left\{ y \in \mathbb{R}^2 \times \mathbb{R}_{\geq 0} \mid y_2 - y_1 \leq \log(2), \quad y_1 + 2y_2 - y_3 \leq 4 \right\}.
 \]
 
-Let \( x' \) be an **optimal solution** to \( (P) \), meaning that for all \( x \), we have \( f(x') \leq f(x) \). This implies that for all \( y \), we get \( g(y') \leq g(y) \), proving the **equivalence** of the two optimization problems.
+Let \( x' \) be an **optimal solution** to \( (P) \), meaning that for all \( x \), we have \( f(x') \geq f(x) \). This implies that for all \( y \), we get \( g(y') \geq g(y) \), proving the **equivalence** of the two optimization problems.
 
 {{< /details >}}
 
@@ -2465,7 +2465,7 @@ We examine the determinants of the principal minors to determine the definitenes
 \det_1(H_f) = e^{x_1 + x_2^2} \geq 0, \quad \det_2(H_f) = e^{x_1 + x_2^2} \left( 2 e^{x_1 + x_2^2} + 4x_2^2 e^{x_1 + x_2^2} \right) - 2e^{x_1 + x_2^2} \cdot 2x_2 e^{x_1 + x_2^2}
 \]
 
-As we can see, \( g(x) \) is semi-positive definite, and therefore convex. Furthermore, the first principal minor of \( f(x) \) is also positive, so it remains to check the second principal minor of \( f(x) \):
+As we can see, \( g(x) \) is positive semi-definite, and therefore convex. Furthermore, the first principal minor of \( f(x) \) is also positive, so it remains to check the second principal minor of \( f(x) \):
 
 \[
 e^{(x_1 + x_2^2)} \left( 2 e^{(x_1 + x_2^2)} + 4x_2^2 e^{(x_1 + x_2^2)} \right) - 2e^{(x_1 + x_2^2)} \cdot 2x_2 e^{(x_1 + x_2^2)} >^! 0
@@ -2483,7 +2483,7 @@ e^{(x_1 + x_2^2)} \left( 2 e^{(x_1 + x_2^2)} + 4x_2^2 e^{(x_1 + x_2^2)} \right) 
 \iff 2 e^{2(x_1 + x_2^2)} >^! 0
 \]
 
-which is true. Therefore, \( f(x) \) is semi-positive definite and thus convex. Since both \( f(x) \) and \( g(x) \) are convex, the optimization problem is convex.
+which is true. Therefore, \( f(x) \) is positive semi-definite and thus convex. Since both \( f(x) \) and \( g(x) \) are convex, the optimization problem is convex.
 
 {{< /details >}}
 
@@ -2584,7 +2584,7 @@ L(x^*, u) \leq L(x^*, u^*) \leq L(x, u^*)
 
 then this is a solution.  
 
-In (b), we have already determined \( x^* \) with \( x_2 = \frac{1}{2} \) and \( x_1 = \log(u^*) - \frac{1}{4} = \frac{1}{2} \), and in (c), we found \( u^* = \frac{1}{2} \). Furthermore,  
+In (b), we have already determined \( x^* \) with \( x_2 = \frac{1}{2} \) and \( x_1 = \log(u^*) - \frac{1}{4} = \frac{1}{2} \), and in (c), we found \( u^* = e^{3/4} \). Furthermore,  
 
 \[
 L\left(\frac{1}{2}, \frac{1}{2}, u\right) = e^{3/4}
@@ -2623,7 +2623,7 @@ we seek points in \( M \) that have the minimal distance to the origin.
 The problem is given by  
 
 \[
-(P) \quad \min f(x) \quad \text{subject to} \quad M = \left\{ x \mid g(x) < 0 \right\}
+(P) \quad \min f(x) \quad \text{subject to} \quad M = \left\{ x \mid g(x) \leq 0 \right\}
 \]
 
 with  
@@ -2633,7 +2633,7 @@ f(x) = x^2 + y^2
 \]
 
 \[
-g(x) = (1 + x)(1 - x^2) - y^2.
+g(x) = (1 + x)(1 + x^2) - y^2.
 \]
 
 Since \( f \) is continuous and \( M \) is closed, and since \( (-1, 0) \in M \), the set \( M \) is non-empty. However, \( M \) is not bounded. We can instead restrict ourselves to the set  
@@ -2671,7 +2671,7 @@ g(x) + g'(x)z < 0.
 That is,  
 
 \[
-(1 + x)(1 - x^2) - y^2 + z_1(2x + 3x^2) + 2z_2 y < 0.
+(1 + x)(1 + x^2) - y^2 + z_1(2x + 3x^2) + 2z_2 y < 0.
 \]
 
 **Case 1:** \( y \neq 0 \)  
@@ -2679,7 +2679,7 @@ That is,
 Choose \( z_1 = 0 \) and \( z_2 \) such that  
 
 \[
-(1 + x)(1 - x^2) - y^2 < 2z_2 y.
+(1 + x)(1 + x^2) - y^2 < 2z_2 y.
 \]
 
 **Case 2:** \( y = 0 \)  
@@ -2704,7 +2704,7 @@ Overall, MFCQ is satisfied for all \( (x, y) \in M \).
 {{< details "Solution c)" "false" >}}
 
 \[
-L(x, u) = x^2 + y^2 + u \left( (1 + x)(1 - x^2) - y^2 \right).
+L(x, u) = x^2 + y^2 + u \left( (1 + x)(1 + x^2) - y^2 \right).
 \]
 
 The KKT conditions are:
@@ -3105,7 +3105,7 @@ Wrong, CQ2 \(\implies\) CQ1/MFB.
 
 {{< details "Solution b)" "false" >}}
 
-Correct, the set \(I \backslash I^+ \) are the active indices without the strong active indicies \(u_j > 0\).
+Correct, the set \(I \backslash I^+ \) are the active indices without the strong active indices \(u_j > 0\).
 
 {{< /details >}}
 
@@ -3239,7 +3239,7 @@ Are the following statements true or false? Justify briefly.
 
 (c) Let \( M \) be a non-empty, closed, and convex set, and \( x, y \in M \) be the boundary points of this set, such that \( M = \{ z = \lambda x + (1-\lambda)y, \lambda \in [0, 1] \} \). According to the projection theorem, \( \hat{x} \in M \) is precisely the orthogonal projection of a point \( z \in \mathbb{R}^n \) onto the set \( M \), if \( (z - \hat{x})^\top(\hat{x} - y) = 0 \).
 
-(d) Linear programs with \( M_N = \{ x \in \mathbb{R}^n_0 : Ax = b \} \) are feasible if and only if \( b \) lies outside the convex cone hull of \( A \).
+(d) Linear programs with \( M_N = \{ x \in \mathbb{R}^n_{\geq 0} : Ax = b \} \) are feasible if and only if \( b \) lies outside the convex cone hull of \( A \).
 
 (e) If \( M \) is a convex, closed cone, then \( \gamma \) cannot be set to 0 according to the separation theorem, because this would lead to a contradiction.
 
@@ -3365,9 +3365,9 @@ Are the following statements correct or incorrect? Justify briefly.
 
 (b) Degenerate solutions always lead to a cycle.
 
-(c) The Bland's rule stops at an optimum of the problem (P) or results in f(P) = -∞.
+(c) Bland's rule stops at an optimum of the problem (P) or results in f(P) = -∞.
 
-(d) If the Bland's rule is modified so that the column index with the smallest cost entry \(c_j < 0\) is always chosen, it is not guaranteed that the algorithm will stop after a finite number of steps.
+(d) If Bland's rule is modified so that the column index with the smallest cost entry \(c_j < 0\) is always chosen, it is not guaranteed that the algorithm will stop after a finite number of steps.
 
 
 
@@ -3474,7 +3474,7 @@ Wrong, only linear problems.
 
 {{< details "Solution b)" "false" >}}
 
-**True**, because the constant \( c_0 \) only shifts the values of the objective function affine, but does not change the optimal solutions of the problems*
+**True**, because the constant \( c_0 \) only shifts the values of the objective function by a constant, but does not change the optimal solutions of the problems.
 
 {{< /details >}}
 
@@ -3899,7 +3899,7 @@ Since both players can always counter any pure strategy of their opponent, **no 
 Max and Mara want to camp in a Swedish national park. Mara prefers warmer locations, while Max prefers cooler ones, making it difficult to choose the right spot. The park contains \( m \in \mathbb{N} \) trails running **east-west** and \( n \in \mathbb{N} \) streams running **north-south**. They decide to camp at a **ford**, and as a compromise, Mara gets to choose the **trail**, while Max gets to choose the **stream**. Additionally, they have access to a park guide that provides the **average annual temperatures (in °C) at each ford**.
 
 **(a)** Formulate this situation as a two-person matrix game.
-Mara aims to camp at a location with the **highest possible average temperature**, while Max tries to camp at a location with the **lowest possible average temperature*
+Mara aims to camp at a location with the **highest possible average temperature**, while Max tries to camp at a location with the **lowest possible average temperature**.
 
 **(b)** Consider what would generally be interpreted as a fair outcome of this matrix game for a given "temperature matrix".
 
@@ -3972,10 +3972,10 @@ By **Theorem 4.12**, Player 1 should choose the column \( j_0 \) where the maxim
 j_0 = \arg \min \max a_{ij} = 3
 \]
 \[
-i_0 = \arg \min \min a_{ij} = 4
+i_0 = \arg \max \min a_{ij} = 4
 \]
 
-Thus, the optimal strategies are \( x^* = e_3 \) and \( y^* = e_4 \). Therefore, **Mara and Max should camp at the ford "Hirschung/Moskitobach."**
+Thus, the optimal strategies are \( x^* = e_3 \) and \( y^* = e_4 \). Therefore, **Mara and Max should camp at the ford "Hirschweg/Moskitobach."**
 
 
 {{< /details >}}
@@ -3983,7 +3983,7 @@ Thus, the optimal strategies are \( x^* = e_3 \) and \( y^* = e_4 \). Therefore,
 
 {{< details "Solution d)" "false" >}}
 
-The resulting **annual average temperature** at the destination is \( -0.6^\circ \) Celsius. Since for this matrix, \( 0 = \bar{a} \neq 0.6 \), the matrix game is **not fair** in terms of the mean value.
+The resulting **annual average temperature** at the destination is \( -0.6^\circ \) Celsius. Since for this matrix, \( \bar{a} = 0 \neq -0.6 \), the matrix game is **not fair** in terms of the mean value.
 
 {{< /details >}}
 
@@ -4106,7 +4106,7 @@ $$
 {{< addspace height="200px" >}}
 
 
-## Problems with Un-confirmed Solution
+## Problems with Unconfirmed Solution
 
 Problems in this section do not have an official solution, this means the provided solution could be wrong.
 
@@ -4144,12 +4144,12 @@ $$
 
 (i) Formulate the dual problem (D) to (P).  
 
-(ii) Investigate with the strong dualitiy lemma, if the dual prolbem (D) is solvable.
+(ii) Investigate with the strong duality lemma, if the dual problem (D) is solvable.
 
 
 {{< details "Solution a)" "false" >}}
 
-(i) We can visuliaze \(M_1\) as follows 
+(i) We can visualize \(M_1\) as follows 
 
 {{< rawhtml >}}
 <figure>
@@ -4157,7 +4157,7 @@ $$
 </figure>
 {{< /rawhtml >}}
 
-From the picture we can see that we can express the set with the following linear ineqliaities
+From the picture we can see that we can express the set with the following linear inequalities
 
 $$
 x \leq 1, \ x \geq -1, \ y \leq 1, \ y \geq -1
@@ -4166,7 +4166,7 @@ $$
 Hence we can write 
 
 $$
-M_1 = \{(x,y)  \in \mathbb{R}^2 \ : \ Az = b\}
+M_1 = \{(x,y)  \in \mathbb{R}^2 \ : \ Az \leq b\}
 $$
 
 with 
@@ -4196,7 +4196,7 @@ $$
 We have written \(M_1\) as an intersection of finitely many linear inequation, thus \(M_1\) is a **polyhedral**.
 
 
-(ii) We can visuliaze \(M_1\) as follows 
+(ii) We can visualize \(M_1\) as follows 
 
 {{< rawhtml >}}
 <figure>
@@ -4204,7 +4204,7 @@ We have written \(M_1\) as an intersection of finitely many linear inequation, t
 </figure>
 {{< /rawhtml >}}
 
-From the picture we can see that we can express the set with the following linear ineqliaities
+From the picture we can see that we can express the set with the following linear inequalities
 
 $$
 x + y \leq 1, \ x  - y \leq 1, \ -x + y \leq 1, \ -x - y \leq 1
@@ -4213,7 +4213,7 @@ $$
 Hence we can write 
 
 $$
-M_2 = \{(x,y)  \in \mathbb{R}^2 \ : \ Az = b\}
+M_2 = \{(x,y)  \in \mathbb{R}^2 \ : \ Az \leq b\}
 $$
 
 with 
@@ -4251,7 +4251,7 @@ We have written \(M_2\) as an intersection of finitely many linear inequation, t
 (i) The dual problem is given by 
 
 $$
-(D) \quad \max 2x_1 + x_2 \ \ \text{under} \ \
+(D) \quad \max 2y_1 + y_2 \ \ \text{under} \ \
 \begin{bmatrix}
 1 & 2 \\
 1 & 1
@@ -4300,7 +4300,7 @@ $$
 
 Thus (D) is feasible.
 
-Because (P) is not feasible and (D) is feasible we can use the lemma of strong duality, which gives us \(\sup(P) = +\infty\).
+Because (P) is not feasible and (D) is feasible we can use the lemma of strong duality, which gives us \(\sup(D) = +\infty\).
 
 {{< /details >}}
 
@@ -4323,14 +4323,14 @@ He can sell his nut cake for 6 Talers per piece and his chocolate cake for 8 Tal
 
 a) Formulate the problem as an optimization problem using matrices.
 
-b) Solve the problem using the simplex algorithmus. How many cakes of which type need to be sold and what amount to maximize profit?
+b) Solve the problem using the simplex algorithm. How many cakes of which type need to be sold and what amount to maximize profit?
 
-c) Draw the restrictionset from (a) and mark all basis solutions from (b).
+c) Draw the restriction set from (a) and mark all basis solutions from (b).
 
 
 {{< details "Solution a)" "false" >}}
 
-The optimizaton problem is as follows 
+The optimization problem is as follows 
 
 $$
 \min \ c^Tx \ \ \text{under} \ \ Ax \leq b, x \geq 0, x \in \mathbb{R}^2
@@ -4358,13 +4358,13 @@ b =
 \end{bmatrix}
 $$
 
-where \(x_1\) is the number of nut cakes and \(x_2\) is then umber of chocolate cakes.
+where \(x_1\) is the number of nut cakes and \(x_2\) is the number of chocolate cakes.
 
 {{< /details >}}
 
 {{< details "Solution b)" "false" >}}
 
-We formulate the tabular of the simplex algorithm and introduce the slackvariables \(s_1, s_2, s_3 \geq 0\)
+We formulate the tabular of the simplex algorithm and introduce the slack variables \(s_1, s_2, s_3 \geq 0\)
 
 $$
 T_0 : \ \
@@ -4377,7 +4377,7 @@ T_0 : \ \
 \end{array}
 $$
 
-We have the basis solution \((x_1, x_2, s_1, s_2, s_3) = (0, 0, 100, 20, 10)\), thus we can start with phase 2 of the ismplex algorithmn.
+We have the basis solution \((x_1, x_2, s_1, s_2, s_3) = (0, 0, 100, 20, 10)\), thus we can start with phase 2 of the simplex algorithm.
 
 $$
 T_1 : \ \
@@ -4416,7 +4416,7 @@ T_3 : \ \
 \end{array}
 $$
 
-Since the first row is now entirely postive we are finished with the simplex algorithm our final solution being \((x_1, x_2) = (50, 75)\) with a profit of \(f(x^*) = 900\) euro.
+Since the first row is now entirely positive we are finished with the simplex algorithm our final solution being \((x_1, x_2) = (50, 75)\) with a profit of \(f(x^*) = 900\) euro.
 
 {{< /details >}}
 
@@ -4520,20 +4520,20 @@ plt.show()
 
 ### Problem 50
 
-Let \(f: \mathbb{R}^n \to \mathbb{R}\) be convex with at least one minima.
+Let \(f: \mathbb{R}^n \to \mathbb{R}\) be convex with at least one minimum.
 
-a) Show that the local minima from \(f\) is already a global minima from \(f\).
+a) Show that the local minimum from \(f\) is already a global minimum from \(f\).
 
-b) Show that global minima from \(f\) is unambiguous, if \(f\) is strictly convex.
+b) Show that global minimum from \(f\) is unambiguous, if \(f\) is strictly convex.
 
-c) Provide an example for a convex function with a global minima, that is not strict convex.
+c) Provide an example for a convex function with a global minimum, that is not strictly convex.
 
 
 {{< details "Solution a)" "false" >}}
 
-**Assumption:** Let \(x_0\) be a local minima from \(f\), but not a global minima.
+**Assumption:** Let \(x_0\) be a local minimum from \(f\), but not a global minimum.
 
-This means it exist \(x_1 : f(x_1) \le f(x_0)\), which is not in the neighbourhood  of \(x_0\). 
+This means there exists \(x_1 : f(x_1) \le f(x_0)\), which is not in the neighborhood  of \(x_0\). 
 Further let \(\lambda \in (0,1)\) and \(x_2 := \lambda x_1 + (1- \lambda) x_0\).
 
 Because \(f\) is convex, we can write
@@ -4542,26 +4542,26 @@ $$
 f(x_2) = f(\lambda x_1 + (1- \lambda) x_0) \leq \lambda f(x_1) + (1- \lambda) f(x_0) \leq \lambda f(x_0) + (1- \lambda) f(x_0) = f(x_0)
 $$
 
-This means we have found an \(x_2\) for that \(f(x_2) < f(x_0)\). We now set \(\lambda\) to be small enough for \(x_2\) to be in the neighbourhood of \(x_0\), thus we have a contradiction, since \(x_0\) is supposed to be a local minima.
+This means we have found an \(x_2\) for that \(f(x_2) < f(x_0)\). We now set \(\lambda\) to be small enough for \(x_2\) to be in the neighborhood of \(x_0\), thus we have a contradiction, since \(x_0\) is supposed to be a local minimum.
 
-From this follows, \(x_0\) is a global minima.
+From this follows, \(x_0\) is a global minimum.
 
 {{< /details >}}
 
 
 {{< details "Solution b)" "false" >}}
 
-**Assumption:** Let \(x_0\) be a local minima from \(f\), but not unambiguous.
+**Assumption:** Let \(x_0\) be a local minimum from \(f\), but not unambiguous.
 
-This means, we have another global minima \(x_1\) with \(f(x_0) = f(x_1)\).
+This means, we have another global minimum \(x_1\) with \(f(x_0) = f(x_1)\).
 
-Because \(f\) is strict covnex
+Because \(f\) is strictly convex
 
 $$
 f(\lambda x_1 + (1- \lambda) x_0) < \lambda f(x_1) + (1- \lambda) f(x_0) = \lambda f(x_1) + (1- \lambda) f(x_1) = f(x_1)
 $$
 
-But with that we have found an additional value \(\lambda x_1 + (1- \lambda) x_0\) that is smaller than \(f(x_1)\). But \(f(x_1)\) is supposed to be a global minima. 
+But with that we have found an additional value \(\lambda x_1 + (1- \lambda) x_0\) that is smaller than \(f(x_1)\). But \(f(x_1)\) is supposed to be a global minimum. 
 
 Hence we have a contradiction, \(f\) is unambiguous.
 
@@ -4570,11 +4570,11 @@ Hence we have a contradiction, \(f\) is unambiguous.
 
 {{< details "Solution b) (Alternative: if f is differentiable)" "false" >}}
 
-**Assumption:** Let \(x_0\) be a local minima from \(f\), but not unambiguous.
+**Assumption:** Let \(x_0\) be a local minimum from \(f\), but not unambiguous.
 
-This means, we have another global minima \(x_1\).
+This means, we have another global minimum \(x_1\).
 
-Because \(f\) is strictly convex the followung applies 
+Because \(f\) is strictly convex the following applies 
 
 $$
 [\nabla f(x_0) - \nabla f(x_1)]^T(x_0 - x_1) > 0
@@ -4592,13 +4592,13 @@ Which is a contradiction. Thus \(f\) is unambiguous.
 
 
 {{< details "Solution c)" "false" >}}
-The function \(g = ||x||\) has with \(x = 0\) a global minima and is convex with 
+The function \(g = ||x||\) has with \(x = 0\) a global minimum and is convex with 
 
 $$
 ||\lambda x_1 + (1 - \lambda) x_2 || \leq |\lambda| ||x_1|| + |(1 - \lambda)| ||x_2||
 $$
 
-But is not strictly covnex.
+But is not strictly convex.
 
 {{< /details >}}
 
@@ -4631,7 +4631,7 @@ Show that a saddle point game emerges in this area. Determine the corresponding 
 
 {{< details "Solution a)" "false" >}}
 
-Rudi is player 1 and Carla playa 2. For player 1 we optimize 
+Rudi is player 1 and Carla is player 2. For player 1 we optimize 
 
 $$
 \min_x \max_{e^Ty=1} y^TAx
@@ -4659,7 +4659,7 @@ $$
 
 {{< details "Solution b)" "false" >}}
 
-We check whether its a saddle game or not.
+We check whether it is a saddle game or not.
 
 $$
 \max_i \min_j a_{ij}= \max\{400, 300, 200\} = 400
@@ -4668,10 +4668,10 @@ $$
 \min_i \max_j a_{ij}= \min\{600, 900, 400\} = 400
 $$
 
-Because they values are the same, we have a saddlegame. With the following pure stretegies:
+Because the values are the same, we have a saddle game. With the following pure strategies:
 
 $$
-x = (0, 1, 0), \ y = (0, 1, 0)
+x = (1, 0, 0), \ y = (0, 0, 1)
 $$
 
 Hence, their tent will be at the height of 400m.
@@ -4702,7 +4702,7 @@ $$
 (P) \quad \min x + y^2 \ \ \text{under} \ \ x^2 + \gamma x y + y^2 \leq 1
 $$
 
-The slater condition is fullfilled.
+The Slater condition is fulfilled.
 
 **a)** Determine for all \(\gamma\), if the restriction \(g(x, y) = x^2 + \gamma x y + y^2\) is convex.
 
@@ -4741,14 +4741,14 @@ $$
 \lambda^2 - 4 \lambda + 4 - \gamma^2 = 0
 $$
 
-We can use the quadratic(abc) formula to solve this 
+We can use the quadratic formula to solve this 
 
 $$
 \lambda = \frac{4 \pm \sqrt{16 - 16+ 4 \gamma^2}}{2} \iff
 \lambda = 2 \pm |\gamma|
 $$
 
-Hence, the matrix is positiv definit when \(|\gamma| < 2\) and then convex.
+Hence, the matrix is positive definite when \(|\gamma| < 2\) and then convex.
 
 {{< /details >}}
 
@@ -4817,7 +4817,7 @@ $$
 (P) \quad \min \frac{1}{2}(x - 5)^2 \ \ \text{under} \ \ x \geq 0, \ sin(x) \geq 0, \ xsin(x) = 0
 $$
 
-And the associated lagrange function 
+And the associated Lagrange function 
 
 $$
 L(x, u_1, u_2, v) = \frac{1}{2} (x - 5)^2 - u_1 x - u_2 sin(x) + vx sin(x)
@@ -4825,11 +4825,11 @@ $$
 
 **a)** Formulate the KKT-Conditions for (P).
 
-**b)** Determine for \(x^* = \pi\) all lagrane multiplicator \(u_1^*, u_2^*, v^*\), so that the vector \((\pi, u_1^*, u_2^*, v^*)^T\) is a KKT point of (P).
+**b)** Determine for \(x^* = \pi\) all Lagrange multipliers \(u_1^*, u_2^*, v^*\), so that the vector \((\pi, u_1^*, u_2^*, v^*)^T\) is a KKT point of (P).
 
-**c)** Check if \(x^* = \pi\) fullfills (CQ1).
+**c)** Check if \(x^* = \pi\) fulfills (CQ1).
 
-**d)** Check if \(x^* = \pi\) fullfills (CQ2).
+**d)** Check if \(x^* = \pi\) fulfills (CQ2).
 
 
 
@@ -4949,7 +4949,7 @@ These are satisfied for \(z_1 = 0\), but not for \(z_2\). Therefore, condition (
 
 {{< details "Solution d)" "false" >}}
 
-CQ1 is weaker than CQ2 and if the weaker version is not fullfilled than CQ2 can't be fullfilled either.
+CQ1 is weaker than CQ2 and if the weaker version is not fulfilled than CQ2 can't be fulfilled either.
 
 {{< /details >}}
 
@@ -4957,7 +4957,7 @@ CQ1 is weaker than CQ2 and if the weaker version is not fullfilled than CQ2 can'
 
 ### Problem 54
 
-Are the following statement true or fals? Prove it.
+Are the following statements true or false? Prove it.
 
 **a)** Every Cone is convex or finitely created.
 
@@ -4969,7 +4969,7 @@ Are the following statement true or fals? Prove it.
 
 **e)** Polyhedrals are always convex.
 
-**f** Is \(x\) a solution of a linear optimization problem over a polytope \(K\), so is \(x\) a corner of \(K\).
+**f)** Is \(x\) a solution of a linear optimization problem over a polytope \(K\), so is \(x\) a corner of \(K\).
 
 **g)** The helper problem from phase 1 of the simplex-algorithm is always solvable.
 
@@ -4979,7 +4979,7 @@ Are the following statement true or fals? Prove it.
 **False**. The cone
 
 $$
-K = \{(x,y) \ | \ y \in \mathbb{R}_{\geq}, \ x \in \mathbb{N}_+\}
+K = \{(x,y) \ | \ y \in \mathbb{R}_{\geq 0}, \ x \in \mathbb{N}_+\}
 $$
 
 is not convex nor finitely created.
@@ -4989,7 +4989,7 @@ is not convex nor finitely created.
 
 {{< details "Solution b)" "false" >}}
 
-**False**. Lets look at the matrix game with the following payout matrix
+**False**. Let's look at the matrix game with the following payout matrix
 
 $$
 A = 
@@ -4999,24 +4999,24 @@ A =
 \end{pmatrix}
 $$
 
-This matrix has a pure strategy for both player but one player always gets a bigger payout then the other, thus not fair.
+This matrix has a pure strategy for both players, but one player always gets a bigger payout than the other, thus not fair.
 
 {{< /details >}}
 
 
 {{< details "Solution c)" "false" >}}
 
-**True**. Because the corner is not degenerate, we have exactly \(m\) positive basisvariables, this means there is no case where multiple basis solution can represent the same point. This means in every step when we choose a new pivot, we also switch to a point that is different from our basis solution until now. This means wedo not go in a circle.
+**True**. Because the corner is not degenerate, we have exactly \(m\) positive basis variables, this means there is no case where multiple basis solution can represent the same point. This means in every step when we choose a new pivot, we also switch to a point that is different from our basis solution until now. This means we do not go in a circle.
 
 {{< /details >}}
 
 
 {{< details "Solution d)" "false" >}}
 
-**False**. Lets look at the following optimization problem
+**False**. Let's look at the following optimization problem
 
 $$
-f(x) = e^x \quad M = \{ \max\{|x|,|y| \leq 1\} \}
+f(x,y) = e^x \quad M = \{ (x,y) \mid \max\{|x|,|y|\} \leq 1 \}
 $$
 
 \(f\) is convex and \(M\) has corners, but the solution is not a corner.
@@ -5033,14 +5033,14 @@ $$
 
 {{< details "Solution f)" "false" >}}
 
-**Wrong**. It can also happen that an entrie subset of \(K\) is a solution e.g. one side of an triangle.
+**Wrong**. It can also happen that an entire subset of \(K\) is a solution e.g. one side of a triangle.
 
 {{< /details >}}
 
 
 {{< details "Solution g)" "false" >}}
 
-**True**. The helper problem is constructed in such a way that it always has a solution. If the restriction set from the original problem was empty then in phase 1 of the simplex-algorithm the sum of the atrifical variables will not be 0.
+**True**. The helper problem is constructed in such a way that it always has a solution. If the restriction set from the original problem was empty then in phase 1 of the simplex-algorithm the sum of the artificial variables will not be 0.
 
 {{< /details >}}
 

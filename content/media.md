@@ -10,7 +10,7 @@ This is a selection of various media, I most recently enjoyed or found interesti
 
 
 {{< media "/attachments/AngelsEgg1985.jpg" "Angles Egg (1985)" "https://en.wikipedia.org/wiki/Angel%27s_Egg" >}}
-See <a href="/tangled_thoughts/movie_angles_egg/">review here</a>.
+See <a href="/tangled_thoughts/movie_angels_egg/">review here</a>.
 {{< /media >}}
 
 

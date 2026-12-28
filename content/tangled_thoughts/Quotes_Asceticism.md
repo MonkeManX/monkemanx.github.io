@@ -1,7 +1,7 @@
 ---
 title: 'Asceticism'
 date: 2025-10-15 10:00:00
-tags: ["quotes", "Philosophy", "Door of Perception" ]
+tags: ["Quotes", "Philosophy", "Door of Perception"]
 ---
 
 > For a glimpse of beatitude, for a foretaste of unitive knowledge, no price seemed too high. Mortification of the body may produce a host of undesirable mental symptoms; but it may also open a door into a transcendental world of Being, Knowledge and Bliss. That is why, in spite of its obvious disadvantages, almost all aspirants to the spiritual life have, in the past, undertaken regular courses of body mortification
@@ -38,7 +38,7 @@ tags: ["quotes", "Philosophy", "Door of Perception" ]
 > psycho-physical symptoms of stress. In the intervals they sang interminable
 > psalms, thus increasing the amount of carbon dioxide in the lungs and the
 > blood stream, or, if they were Orientals, they did breathing exercises to
-> accomplish the same purpos
+> accomplish the same purpose.
 >
 > Today we know how to lower the efficiency of the cerebral reducing valve by direct chemical action, and without the risk of inflicting serious damage on the psycho-physical organism. For an aspiring mystic to revert, in the present state of knowledge, to prolonged fasting and violent self-flagellation would be as senseless.
 >

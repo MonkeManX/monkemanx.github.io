@@ -1,7 +1,7 @@
 ---
 title: On the True Good
 date: 2025-02-12 17:00:00
-tags: ["quotes", "Seneca"]
+tags: ["Quotes", "Seneca"]
 ---
 
 > And what is this Good? It is a clear and flawless mind, which rivals that of God, raised far above mortal concerns, and counting nothing of its own to be outside itself.   

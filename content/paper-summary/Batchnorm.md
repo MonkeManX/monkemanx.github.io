@@ -1,7 +1,7 @@
 ---
 title: 'Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift'
 date: 2025-11-04 10:00:00
-tags: ["paper-summary", "Deep Learning"]
+tags: ["Paper-Summary", "Deep Learning"]
 ---
 
 **Paper Title:** Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift

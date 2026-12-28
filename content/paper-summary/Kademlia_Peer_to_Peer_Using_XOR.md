@@ -1,7 +1,7 @@
 ---
 title: 'Kademlia: A Peer-to-peer Information System Based on the XOR Metric'
 date: 2025-07-02 10:00:00
-tags: ["paper-summary", "Decentralized Systems"]
+tags: ["Paper-Summary", "Decentralized Systems"]
 ---
 
 **Paper Title:** Kademlia: A Peer-to-peer Information System Based on the XOR Metric

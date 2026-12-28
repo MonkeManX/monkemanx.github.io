@@ -1,7 +1,8 @@
 ---
 title: 'Yellowstone'
 date: 2025-04-05 22:00:00
-tags: ["tv"]
+tags: ["TV"]
+aliases: ["/tangled_thoughts/movie_yallowstone/"]
 ---
 
 [**Yellowstone**](https://www.imdb.com/title/tt4236770/) is a Western TV show about a group of cowboys protecting their ranch from land developers. I don’t recommend it, though it *is* better than your average TV show. I like the concept—it’s a kind of fresh mix between a cowboy story and a political drama. The story and characters are engaging and unique.

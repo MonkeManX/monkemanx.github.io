@@ -1,14 +1,15 @@
 ---
-title: 'Excersises for Robotics'
+title: 'Exercises for Robotics'
 date: 2026-11-09 16:00:00
 tags: ["Robotics"]
 draft: True
+aliases: ["/articles/poblems_in_robotics/"]
 ---
 
-The following is a sheet of robotics excersises and their solutions. It is a mix of problems taken from old exams and practice sheets from the [KIT](https://www.kit.edu/english/) *"[Robotics I - Introduction to Robotics](https://h2t.iar.kit.edu/1967.php)"* lecture.
+The following is a sheet of robotics exercises and their solutions. It is a mix of problems taken from old exams and practice sheets from the [KIT](https://www.kit.edu/english/) *"[Robotics I - Introduction to Robotics](https://h2t.iar.kit.edu/1967.php)"* lecture.
 
 
-## Excersises with Confirmed Solution
+## Exercises with Confirmed Solution
 
 This section contains only problems with official solutions.
 
@@ -75,7 +76,7 @@ c_\beta
 \end{aligned}
 $$
 
-If we comparer the coefficients we can see 
+If we compare the coefficients we can see 
 
 $$
 \begin{aligned}
@@ -135,7 +136,7 @@ $$
 
 {{< details "Solution b)" "false" >}}
 
-In Euler angles with \(xyz\) convention, we first rotate around the x-axis, then around theyx-axis, and finally around the z-axis. Hence, we can represent this sequence using three rotation matrices.
+In Euler angles with \(xyz\) convention, we first rotate around the x-axis, then around the y-axis, and finally around the z-axis. Hence, we can represent this sequence using three rotation matrices.
 
 $$
 \begin{aligned}
@@ -180,7 +181,7 @@ c_\alpha c_\beta
 \end{aligned}
 $$
 
-If we comparer the coefficients we can see 
+If we compare the coefficients we can see 
 
 $$
 \begin{aligned}
@@ -256,7 +257,7 @@ Calculate the quaternion \(q\) that describes the rotation given by \(R_2\).
 
 {{< details "Solution" "false" >}}
 
-**Recall:** quaternions is defined as 
+**Recall:** quaternions are defined as 
 
 $$
 \mathbf{q} = (a, \mathbf{u})^\top = a + u_1 i + u_2 j + u_3 k
@@ -322,7 +323,7 @@ x_1 \\ x_2 \\ x_3
 \end{aligned}
 $$
 
-We need to solve this system of equation
+We need to solve this system of equations
 
 Step 1: Eliminate \(x_3\)
 
@@ -418,8 +419,8 @@ $$
 
 Both signs represent the same rotation axis with opposite orientation.
 
-Next we need to find the **angle** by which we rotate. In genral there are two approaches:
-1. Trace(𝑅): Sum of the elements on the diagonal, in this case: Trace(A) = 1.56 = 1 = 2 cos a => cos a = 0.28 => a - \pm 73.7
+Next we need to find the **angle** by which we rotate. In general there are two approaches:
+1. Trace(𝑅): Sum of the elements on the diagonal, in this case: Trace(R) = 1.56 = 1 + 2 cos α ⇒ cos α = 0.28 ⇒ α ≈ ±73.7°
 2. Rotation of an orthogonal vector
 
 
@@ -535,7 +536,9 @@ $$
 \end{aligned}
 $$
 
-Final result$$
+Final result:
+
+$$
 \boxed{\alpha\approx +1.287\text{ rad}=+73.7^\circ}
 $$
 
@@ -1040,8 +1043,8 @@ we obtain:
 $$
 {}^2T_3 =
 \begin{bmatrix}
-\frac{\sqrt{1}}{2} & \frac{\sqrt{1}}{2} & 0 & 2\\
--\frac{\sqrt{1}}{2} & \frac{\sqrt{1}}{2} & 0 & -3\\
+\frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} & 0 & 2\\
+-\frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} & 0 & -3\\
 0 & 0 & 1 & 0\\
 0 & 0 & 0 & 1
 \end{bmatrix}
@@ -1065,8 +1068,8 @@ $$
 \boxed{
 T_{\text{final}}=
 \begin{bmatrix}
-\frac{\sqrt{1}}{2} & -\frac{\sqrt{1}}{2} & 0 & 8\\
-\frac{\sqrt{1}}{2} & \frac{\sqrt{1}}{2} & 0 & 9\\
+\frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{2}} & 0 & 8\\
+\frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} & 0 & 9\\
 0 & 0 & 1 & 0\\
 0 & 0 & 0 & 1
 \end{bmatrix}
@@ -1118,7 +1121,7 @@ T_{\text{Goal}}=
 $$
 
 
-Calculate the translational distance, The linear distance between the current position of the end effector and its target position, and the Rotational distance, The angular difference between the current orientation and the target orientation.
+Calculate the translational distance (the linear distance between the current position of the end effector and its target position) and the rotational distance (the angular difference between the current orientation and the target orientation).
 
 
 {{< details "Solution" "false" >}}
@@ -1145,7 +1148,7 @@ $$
 We want the rotation from the current orientation to the target orientation:
 
 $$
-R_{TCP}\cdot R_{Goal} = R_{\text{Goal}}
+R_{TCP}\cdot R_{\text{Goal}}^{\text{TCP}} = R_{\text{Goal}}
 $$
 
 Hence
@@ -1302,13 +1305,13 @@ $$
 Substituting:
 
 $$
-=\frac12(1+k)(5i+j+7k)\frac12(1-k)
+=\frac12(1+k)(5i+j+7k)(1-k)
 $$
 
 First multiplication:
 
 $$
-=\frac12(-7+4i+6j+7k)\frac12(1-k)
+=\frac12(-7+4i+6j+7k)(1-k)
 $$
 
 Second multiplication:
@@ -1384,7 +1387,9 @@ $$
 =\frac{\sqrt2}{2}i+\frac{\sqrt2}{2}j
 $$
 
-Final result$$
+Final result:
+
+$$
 \boxed{
 \mathbf q(0.5)=
 \left(0,\frac{\sqrt2}{2},\frac{\sqrt2}{2},0\right)
@@ -1454,7 +1459,7 @@ The transformation consists of:
 
 {{< details "Solution d)" "false" >}}
 
-To clauclate teh rperesnetation in BCS we ned to apply the trnfoamrtion matrix to our vecotrs in lcoal presnetation, because them atrix is homogenous i.e has also a translation component we need to add a 1 to them 
+To calculate the representation in the BCS, we need to apply the transformation matrix to our vectors in local representation. Because the matrix is homogeneous, i.e. it also has a translation component, we need to add a 1 to them.
 
 $$
 {}^{BCS}\mathbf{v}_i = {}^{BCS}T_{root} \begin{pmatrix} \mathbf{v}_i\\1 \end{pmatrix}
@@ -1924,7 +1929,7 @@ The joint velocity, based on the inverse Jacobian, is given by:
 
 Determine the inverse Jacobian matrix \\(J^{-1}(q)\\) for the given SCARA robot. The orientation of the end-effector can be ignored.
 
-**b). Determine the Joint Velocities*
+**b). Determine the Joint Velocities**
 
 Determine the joint velocity \\(\dot{q}\\) that results in the following end-effector velocity:
 
@@ -2044,7 +2049,7 @@ The goal is to determine the corresponding joint velocities \\(\dot{\mathbf{q}}\
 
 ### **1. Inverse Jacobian**
 
-From Exercise 4.1, the inverse Jacobian is
+From part a), the inverse Jacobian is
 
 \\[ J^{-1}(\mathbf{q})= \begin{pmatrix} 0&0&1\\\\[2mm] -\dfrac{\sin(\theta_2+\theta_3)}{500\sin(\theta_3)} & \dfrac{\cos(\theta_2+\theta_3)}{500\sin(\theta_3)} &0\\\\[4mm] \dfrac{\sin(\theta_2+\theta_3)+\sin(\theta_2)} {500\sin(\theta_3)} & -\dfrac{\cos(\theta_2+\theta_3)+\cos(\theta_2)} {500\sin(\theta_3)} &0 \end{pmatrix}. \\]
 

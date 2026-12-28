@@ -1,7 +1,7 @@
 ---
 title: 'Adam: A Method for Stochastic Optimization'
 date: 2025-10-27 07:00:00
-tags: ["paper-summary", "Deep Learning"]
+tags: ["Paper-Summary", "Deep Learning"]
 ---
 
 **Paper Title:** Adam: A Method for Stochastic Optimization

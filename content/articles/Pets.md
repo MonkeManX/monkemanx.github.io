@@ -51,7 +51,7 @@ I live in a small village. From time to time, a traveling chicken salesman comes
 >}}
 
 
-## Bee's
+## Bees
 
 **Name:** /  
 **Species:** Bees    
@@ -163,7 +163,7 @@ My mom wanted chickens again. This time, the chickens weren’t bought as chicks
 **Name:** Cosmo  
 **Species:** Dog   
 **Notes:**  
-Our new dog. The name 'Cosmo' comes from 'cosmonaut,' referring to Russian astronauts. The dog is a stray that was rescued in Romania. Cosmos is a nervous and anxious dog, probably due to his time on the streets.
+Our new dog. The name 'Cosmo' comes from 'cosmonaut,' referring to Russian astronauts. The dog is a stray that was rescued in Romania. Cosmo is a nervous and anxious dog, probably due to his time on the streets.
 
 **Gallery:**
 

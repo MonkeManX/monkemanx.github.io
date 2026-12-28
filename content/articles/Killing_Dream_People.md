@@ -5,7 +5,7 @@ tags: ["Philosophy"]
 ---
 
 {{< info "Info" >}}
-Addendum: [Philosophical Ramblings #07: Pain, Consciousnessand the Value of Animals](/tangled_thoughts/philosophy_philosophical_ramblings_pain_conciousness_animals/)
+Addendum: [Philosophical Ramblings #07: Pain, Consciousness and the Value of Animals](/tangled_thoughts/philosophy_philosophical_ramblings_pain_conciousness_animals/)
 {{< /info >}}
 
 # Dreams, Morality, and the Value of Life
@@ -62,7 +62,7 @@ One might disagree about whether all of the listed examples should or should not
 
 To highlight the importance of a correct definition of personhood, I offer the following motivational thought experiment:
 
-Imagine we are far years in the future. Mankind has made tremendous advances in both science and technology, and has never stopped researching improvements to computers and understanding brain physiology. Sure, during this time, progress stagnated or slowed down at times, but research continued, making incremental advancements. One day, through advanced surveillance technology, we successfully map an entire human brain, capturing every neuron and synapse. Not only that, but we also figure out the exact principles of how and when neurons fire. Equipped with that knowledge, researchers run simulations on supercomputers using the brain map.
+Imagine we are many years in the future. Mankind has made tremendous advances in both science and technology, and has never stopped researching improvements to computers and understanding brain physiology. Sure, during this time, progress stagnated or slowed down at times, but research continued, making incremental advancements. One day, through advanced surveillance technology, we successfully map an entire human brain, capturing every neuron and synapse. Not only that, but we also figure out the exact principles of how and when neurons fire. Equipped with that knowledge, researchers run simulations on supercomputers using the brain map.
 
 Before long, these simulated brains are used everywhere as a cheap way to automate tasks. But because society has defined personhood as human life, and simulated brains are not included in that definition, these simulated brains can be kept and employed in slave-like conditions, working 24/7 without rest, having no rights to refuse requests or stop working.
 
@@ -144,7 +144,7 @@ But do we really think that if we discovered another plane of existence, populat
 In summary, we can conclude that personhood and moral consideration do not depend on location—whether in a physical or "interdimensional" sense.
 
 
-# The Experience of Pain in Dreams and it's Conenction to Morality
+# The Experience of Pain in Dreams and its Connection to Morality
 
 To experience pain, a sensation must first be detected by sensory neurons through a chemical process. These signals are then translated into electrical impulses and transmitted through the spinal cord to the brain, where they are interpreted as the feeling we call "pain."
 
@@ -168,7 +168,7 @@ So, the central question is: Are dream people conscious? Or should we act as tho
 To begin, let me offer a motivational account of why it makes sense, at least initially, to consider that dream people may indeed possess consciousness.
 
 
-## Motivation: Biological Imperative to simulate Conciousness
+## Motivation: Biological Imperative to Simulate Consciousness
 
 In every living biological organism, there is a feedback loop between it and the world. It emits *actions* that change the environment and receives information through its *senses*. There are many possibilities for how the organism can engage with this feedback loop, but most ways are not useful. Nevertheless, organisms have developed strategies, though they vary in both sophistication and timescale.
 
@@ -309,7 +309,7 @@ Because the only other alternative is to live in epistemological nihilism, embra
 
 Lastly, I want to mention a problem that arises if one thinks that dream people have personhood, i.e., moral consideration. This problem concerns the differentiation between dream people and imagined people. If one day you day-dream or rehash an old conversation, the mind may conjure up an imagined person with whom you have the conversation.
 
-But just like I asked what the distinction between dream people and "real" people is, I can ask the same about imagined people and dream people. The only thing that comes to mind is that the latter feel more part of you than the former. But one could argue that this is the exact problematic issue already discussed in the section ["Consciousness in Consciousness: Information Flow and Ownership"](#conciousness-in-conciousness-information-flow-and-ownership). The imagined person feels more intimate because the information flow is bigger, but as already discussed, this is not a *relevant moral factor*. As such, if we grant dream people moral consideration, we would need to do the same for imagined people for the sake of consistency.
+But just like I asked what the distinction between dream people and "real" people is, I can ask the same about imagined people and dream people. The only thing that comes to mind is that the latter feel more part of you than the former. But one could argue that this is the exact problematic issue already discussed in the section ["Consciousness in Consciousness: Information Flow and Ownership"](#consciousness-in-consciousness-information-flow-and-ownership). The imagined person feels more intimate because the information flow is bigger, but as already discussed, this is not a *relevant moral factor*. As such, if we grant dream people moral consideration, we would need to do the same for imagined people for the sake of consistency.
 
 Just like with dream people, there might be an escape. One can argue that the interests of imagined people more closely align with one's own. As such, most things I do to them are in their interest. But this is just an assumption. The interests of both dream and imagined people is an epistemological question, and I will not further inquire into it.
 
@@ -334,7 +334,7 @@ Looking back at the dream I had that I mentioned at the beginning, I wonder if w
 
 ---
 
-Ressources:
+Resources:
 - Active Inference: The Free Energy Principle in Mind, Brain, and Behavior
 - [The Connection Between Intelligence and Consciousness](https://writing.rochester.edu/celebrating/2017/NAShonorable.pdf)
 - [Our World just a dream](https://www.thecollector.com/arthur-schopenhauers-idealism-is-our-world-just-a-dream/)

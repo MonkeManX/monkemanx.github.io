@@ -6,4 +6,4 @@ tags: ["Movie"]
 
 {{< thought_image image="/attachments/MV5BMTMwNjQ0MDA0NV5BMl5BanBnXkFtZTcwNTk0ODE1NA@@._V1_.jpg" >}}
 
-Very British, ewww! its alright 6.5/10
+Very British, ewww! It's alright. 6.5/10

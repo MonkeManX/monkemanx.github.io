@@ -5,7 +5,6 @@ tags: ["Book"]
 ---
 
 {{< book image="/attachments/144522.jpg" >}}
-Here’s a corrected and smoothed version of your text, keeping your meaning and tone intact:
 
 This is the Penguin edition. It includes multiple works by Descartes: (0) an introduction that gives some background information, (1) *Meditations on First Philosophy*, (2) *Objections and Replies*, a text that gives replies to common objections against his *Meditations*, (3) *Principles of Philosophy*, basically a summarized version of (1), (4) Descartes’ correspondence, which is a collection of letters with people asking him questions regarding his work, and finally (5) comments on a certain manifesto, which is a rebuttal against the work of philosophers of his time who Descartes thought had misunderstood him.
 

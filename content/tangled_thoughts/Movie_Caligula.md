@@ -6,4 +6,4 @@ tags: ["Movie"]
 
 {{< thought_image image="/attachments/caligula.jpg" >}}
 
-Is alright, crazy emperor, lots of sex, impressive set design. 6/10.
+It is alright, crazy emperor, lots of sex, impressive set design. 6/10.

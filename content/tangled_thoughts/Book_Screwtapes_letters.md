@@ -1,7 +1,7 @@
 ---
 title: "The Screwtape Letters"
 date: 2025-07-23 14:00:00
-tags: ["Book", "C.S Lewis"]
+tags: ["Book", "C.S. Lewis"]
 ---
 
 {{< book image="/attachments/screwtape.jpg" >}}

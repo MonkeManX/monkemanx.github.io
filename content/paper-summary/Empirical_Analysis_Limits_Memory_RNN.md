@@ -1,7 +1,7 @@
 ---
 title: 'Empirical Analysis of Limits for Memory Distance in Recurrent Neural Networks'
 date: 2025-10-15 08:00:00
-tags: ["paper-summary", "Deep Learning"]
+tags: ["Paper-Summary", "Deep Learning"]
 ---
 
 **Paper Title:** Empirical Analysis of Limits for Memory Distance in Recurrent Neural Networks

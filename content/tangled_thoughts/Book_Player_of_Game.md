@@ -7,13 +7,13 @@ tags: ["Book"]
 {{< book image="/attachments/the_player_of_games.jpg" >}}
 
 
-I liked this way more than the [previous book in the series](/tangled_thoughts/book_consider_phlebas/). I liked the narrative, the story, and the setting—all very fun. But I do wonder what the bigger theme or overarching point of the book was supposed to be. Why did the drone show the protagonist those torture videos? What changed because of that? Why was the protagonist participating in these hunts and then the kills were described in such a cruel way, as if the protagonist was participating in something negative, but then it results in no charcter change? The empire is also really stereotypical: “Oh yeah, we like torturing people. Why? Because it’s fun. We are so evil, muahahaha.”
+I liked this way more than the [previous book in the series](/tangled_thoughts/book_consider_phlebas/). I liked the narrative, the story, and the setting—all very fun. But I do wonder what the bigger theme or overarching point of the book was supposed to be. Why did the drone show the protagonist those torture videos? What changed because of that? Why was the protagonist participating in these hunts and then the kills were described in such a cruel way, as if the protagonist was participating in something negative, but then it results in no character change? The empire is also really stereotypical: “Oh yeah, we like torturing people. Why? Because it’s fun. We are so evil, muahahaha.”
 
 It also annoyed me how little the protagonist cared about anything besides the game. Why do we have so many things introduced throughout the book that we never do anything with because our protagonist doesn’t care about them? I don’t know, it’s very weird. His motivation is also weird, but then nothing is really done with it, and there are many more issues like this.
 
 Like I said, the story itself is good, but it’s not really clear what the book is trying to say, or if it even wants to say anything.
 
-Here a review I found that addresses the thing I mentioned:
+Here is a review I found that addresses the thing I mentioned:
 
 {{< details "Review" >}}
 

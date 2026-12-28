@@ -1,7 +1,7 @@
 ---
 title: 'Ethics: Inventing Right and Wrong'
 date: 2025-01-07
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** Ethics: Inventing Right and Wrong  

@@ -86,11 +86,11 @@ Eckhart believes that God is fundamentally different from everything else that e
 
 At the same time, Eckhart also believes that God is within everything. This again echoes the Neoplatonic notion of *The One*, where God is like a concentrated force from which everything else emanates. Like a fountain overflowing with water, God overflows and produces creation. Because creation comes from God, it is part of Him. All created things contain a spark of divinity simply by the nature of how they came into existence. This is why Eckhart says *"The soul is whole and entire..."*, here "soul" refers to the divine spark. It is not located in any particular place but is in everything. The soul’s essence is indivisible and unconfined by space.
 
-> How, then, do they[the intelligible world] arise out of aimple One? [...]
+> How, then, do they[the intelligible world] arise out of simple One? [...]
 >
 > In fact, it is because there was nothing in that that all things come from it, and, in order that Being should exist, it is not Being but the gernarot of it. [...]
 >
-> All these things are the One and not the one; they  are the one, because they are from it; they are not the One, becaue it endowed them with what they are while remaining  by itself."
+> All these things are the One and not the one; they  are the one, because they are from it; they are not the One, because it endowed them with what they are while remaining  by itself."
 >
 > ~ Ennead 5.2(11)
 
@@ -244,7 +244,7 @@ This is why God is the **ultimate form of goodness**:
 All things come from Him. Everything we share or give to others ultimately has its origin in God. And unlike us, whose giving is separate from our essence (I can give without *being* the gift), God’s essence *is* the act of giving itself.
 
 So in this sense, we humans can *have* goodness as a quality or attribute, while God *is* goodness itself—*not as a moral quality, but as infinite self-giving being*.
-At first glance, this seems to contradict Eckhart’s earlier claim that God is beyond all categories, including goodness. But Eckhart would say: **his contradiction is not a flaw—it is the point*.
+At first glance, this seems to contradict Eckhart’s earlier claim that God is beyond all categories, including goodness. But Eckhart would say: **this contradiction is not a flaw—it is the point**.
 
 There are two reasons why this contradiction is essential:
 
@@ -299,7 +299,7 @@ This idea of an inner divine spark goes back to the Greeks, such as the Stoics:
 >
 > ~ Seneca, Letter XLI: "On the God Within Us"
 
-Additionally, our soul has the power to remember. Here, *see* means the inward perception described above, not ordinary sight. When we see divinity inwardly, we also recognize it as such. This reminds of Plato’s dialogue *Meno*, where he argues that knowledge is nothing other than the soul recalling what it has forgotten:
+Additionally, our soul has the power to remember. Here, *see* means the inward perception described above, not ordinary sight. When we see divinity inwardly, we also recognize it as such. This reminds one of Plato’s dialogue *Meno*, where he argues that knowledge is nothing other than the soul recalling what it has forgotten:
 
 > The soul, then, as being immortal, and having been born again many times, and having seen all things that exist, whether in this world or in the world below, has knowledge of them all; and it is no wonder that she should be able to call to remembrance all that she ever knew about virtue, and about everything; for as all nature is akin, and the soul has learned all things; there is no difficulty in her eliciting or as men say learning, out of a single recollection all the rest, if a man is strenuous and does not faint; for all enquiry and all learning is but recollection"
 >
@@ -359,9 +359,9 @@ For Eckhart, the will relates to love and desire, which are necessarily connecte
 >
 > ~ Nicomachean Ethics, Chapter 13
 
-If we try to grasp God through the will, we always see Him through a lens of desire and thus through goodness (because only godo things can be desired). But God transcends goodness, so we can only understand Him through a more contemplative measure—rationality. Although rationality is also biased, contemplation gives us a chance to recognize and strip away those biases. The will, being more primitive, does not offer that opportunity.
+If we try to grasp God through the will, we always see Him through a lens of desire and thus through goodness (because only good things can be desired). But God transcends goodness, so we can only understand Him through a more contemplative measure—rationality. Although rationality is also biased, contemplation gives us a chance to recognize and strip away those biases. The will, being more primitive, does not offer that opportunity.
 
-As a metaphor, Eckhart speaks of “clothing a king on the day of his coronation in gray garments,” symbolizing that calling God merely “good” is inadequate and inappropriate, like dressing a King in beggers clothes.
+As a metaphor, Eckhart speaks of “clothing a king on the day of his coronation in gray garments,” symbolizing that calling God merely “good” is inadequate and inappropriate, like dressing a King in beggar's clothes.
 
 Only when we have stripped God from the “veil of goodness”, that is, when we no longer look at God through human concepts like goodness—can we see Him as He truly is.
 
@@ -381,15 +381,15 @@ Eckhart further illustrates the importance of rationality with the metaphor of a
 
 
 
-The section begins with a return to the opening of the sermon, citing the Book of Sirach, where the **morning star*:   representing Venus, becomes a symbol for our soul seeking God. Our soul shines bright like the morning star amid confusion and fog.
+The section begins with a return to the opening of the sermon, citing the Book of Sirach, where the **morning star**:   representing Venus, becomes a symbol for our soul seeking God. Our soul shines bright like the morning star amid confusion and fog.
 
 Eckhart focuses on the word **"quasi"** (“as if” or “like”), emphasizing that whenever he speaks about God, he does **not** describe God as He truly is. Instead, he offers analogies or approximations. This holds true even for his statements about God—they are metaphorical, not literal descriptions.
 
-Continuing the analogy, [Venus is known both as the **morning star** and the **evening star**](https://www.skyatnightmagazine.com/space-science/venus-morning-star-evening-star), a fact famously used by philosopher Frege when discussing [language, meaning, and reference](paper-summary/on_senses_and_references/) (Though that’s a side note here). Venus always remains close to the sun, never straying far—sometimes below it, sometimes above, sometimes before it, sometimes after it, but always near.
+Continuing the analogy, [Venus is known both as the **morning star** and the **evening star**](https://www.skyatnightmagazine.com/space-science/venus-morning-star-evening-star), a fact famously used by philosopher Frege when discussing [language, meaning, and reference](/paper-summary/on_senses_and_references/) (Though that’s a side note here). Venus always remains close to the sun, never straying far—sometimes below it, sometimes above, sometimes before it, sometimes after it, but always near.
 
 In this metaphor, the **sun** represents God and divinity, and **Venus** represents us—more precisely, our soul. Just as Venus never leaves the sun’s proximity, so too should our soul remain steadfastly close to God.
 
-In other words, **spiritual steadfastness**: the soul’s constant nearness to God, is key.
+In other words, **spiritual steadfastness**: the soul’s constant nearness to God, is the key.
 
 
 
@@ -447,7 +447,7 @@ God is often associated with the **Word** in Christianity and with the **Logos**
 
 
 > Of this *logos* which holds always, humans prove to be uncomprehending, both before they hear it and after hearing it for the first time.
-> For although all things come to be in accordance with this *logos*, they are like the unexperienced experiencing words and deeds such a I explain when I distinguish each thing according to its nature and show how it is.
+> For although all things come to be in accordance with this *logos*, they are like the unexperienced experiencing words and deeds such as I explain when I distinguish each thing according to its nature and show how it is.
 > Other men are unaware of what they do when they are awake just as they are forgetful of what they do when they are asleep.
 >
 > ~ Heraclitus, Fragment B1

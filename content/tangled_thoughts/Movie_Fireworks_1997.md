@@ -1,5 +1,5 @@
 ---
-title: "Firworks (1997)"
+title: "Fireworks (1997)"
 date: 2026-06-04 20:00:00
 tags: ["Movie"]
 ---

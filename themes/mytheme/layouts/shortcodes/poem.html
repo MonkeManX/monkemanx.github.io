@@ -2,12 +2,19 @@
   To pin a poem to the homepage, add pinned=true to its shortcode.
   Optional: title="..." (shown above the poem and in the pinned box)
   and date="2026-12-23" (shown in the pinned box).
+  A poem with a date also gets its own entry in the RSS feed. Changing its date
+  or title later makes feed readers treat it as a new poem.
 */ -}}
 {{- $id := printf "poem-%d" (add .Ordinal 1) -}}
 {{- if eq (printf "%v" (.Get "pinned")) "true" -}}
   {{- .Page.Store.SetInMap "pinnedPoems" $id (dict "id" $id "title" (.Get "title") "date" (.Get "date") "text" .Inner) -}}
 {{- else -}}
   {{- .Page.Store.DeleteInMap "pinnedPoems" $id -}}
+{{- end -}}
+{{- if .Get "date" -}}
+  {{- .Page.Store.SetInMap "feedPoems" $id (dict "id" $id "title" (.Get "title") "date" (.Get "date") "text" .Inner) -}}
+{{- else -}}
+  {{- .Page.Store.DeleteInMap "feedPoems" $id -}}
 {{- end -}}
 <div class="complete-container" id="{{ $id }}">
   <div></div>

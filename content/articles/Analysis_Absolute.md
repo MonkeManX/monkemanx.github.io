@@ -5,58 +5,58 @@ tags: ["Philosophy"]
 draft: True
 ---
 
-- Defintinons aboslute
-    - paul tillich
-    - rudolf otto
-    - plotinuis
-    - nitzsche
-- Is this purely rleigous tem? i.e. maybe this exist btu onyl for a few
-    - humanist, nationalist and s oon
-- Problems with the diefitnion: is it real?
-    - karnap papaer attack o nmetaphysics
-       - has a spoitns with that no strict analticla deifntion is psosible
-    - quins paper on analticial synthethic distincio: coherent web of beliv insetad
-- A quine look at abolsute, nmetaphysics
-    - peopel think is absoltuen ochanging statci
-    - its dynamci always hcnaign,
+- Definitions absolute
+    - Paul Tillich
+    - Rudolf Otto
+    - Plotinus
+    - Nietzsche
+- Is this purely religious term? i.e. maybe this exists but only for a few
+    - humanist, nationalist and so on
+- Problems with the definition: is it real?
+    - Carnap paper attack on metaphysics
+       - has a point that no strict analytical definition is possible
+    - Quine's paper on analytical synthetic distinction: coherent web of belief instead
+- A Quine look at absolute, metaphysics
+    - people think is absolute, unchanging static
+    - its dynamic, always changing,
 - linguistic
-    - wittgenstein menaign as usage
-    - again quin paper analyitcla vs snyehtical
-        - maybe tehre is rela disiction there
-        - exmaple: bahcleors are unmaaried
-    - can be applied to aboslte
-    - counter: unciorn, linguistic illusion
-        - it may be menaingufl but ficitonal, i.e. them enaign is inside a ficiton not tsoemthign real
-        - unciorn absoltue are of ddffenre kind words, unciorn can clearly be dsesicbed abolsuten ot
-        - if lingusitic doenst work maybe emepricial liek we wil lsee next seciton.
-- Expeirentieal evidence
-    - absolute as mdoe of cocnisouness:
-        - loss of subejct obejct discitonciton
-        - feeling of unity or menaing
-        - heightened feelign for commitment
+    - wittgenstein meaning as usage
+    - again Quine paper analytical vs synthetical
+        - maybe there is real distinction there
+        - example: bachelors are unmarried
+    - can be applied to absolute
+    - counter: unicorn, linguistic illusion
+        - it may be meaningful but fictional, i.e. the meaning is inside a fiction not something real
+        - unicorn and absolute are different kinds of words, unicorn can clearly be described, absolute not
+        - if linguistic doesn't work maybe empirical like we will see next section.
+- Experiential evidence
+    - absolute as mode of consciousness:
+        - loss of subject object distinction
+        - feeling of unity or meaning
+        - heightened feeling for commitment
         - doubt
-        - emotion and reaosn
-    - Nitszche emxpale greek ethaethre
-    - other exmaples
-- Differnetp citures of absolute
-    - (A) realist (tillich): rfers to soemthign real i nthe world
-    - (B) Phenomenological: refers to a specific kind of expeirnce
-        - ultimate does not mena ifninite
-        - its mena "that which i canno avoid takign seirously to the fulelst extend"
-    - (C) Fcitionalsit(carnap): term is menaingless
-- aye paper claims of philsophy
-    - why this is not rebuutal to aoslute
-    - ayers coutner menaing which uses telos
-    - tillich menaign is nto telos but eixtential
-- Phenomenology as the onyl acess
-    - meantal is what is real
-- Parfit papaer on identiy:
-    - identiy is a bundle of things
-    - disciton
-        - hig hway
+        - emotion and reason
+    - Nietzsche example Greek aether
+    - other examples
+- Different pictures of absolute
+    - (A) realist (Tillich): refers to something real in the world
+    - (B) Phenomenological: refers to a specific kind of experience
+        - ultimate does not mean infinite
+        - its mean "that which I cannot avoid taking seriously to the fullest extent"
+    - (C) Fictionalist (Carnap): term is meaningless
+- Ayer paper claims of philosophy
+    - why this is not rebuttal to absolute
+    - Ayer's counter meaning which uses telos
+    - Tillich meaning is not telos but existential
+- Phenomenology as the only access
+    - mental is what is real
+- Parfit paper on identity:
+    - identity is a bundle of things
+    - distinction
+        - high way
         - low way
-    - maybe bosltue alos bundles of differen things
+    - maybe absolute also bundles of different things
     - Exploring ultimate using a way
-    - explorugn ultimate b way
-    - what is correct way ot use ?
-    - if lwo way is correct shoud lwe sotp carign about sboalute
+    - exploring ultimate by way
+    - what is correct way to use?
+    - if low way is correct should we stop caring about absolute

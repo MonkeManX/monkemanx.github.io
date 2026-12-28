@@ -6,4 +6,4 @@ tags: ["Movie"]
 
 {{< thought_image image="/attachments/project_hail_mary.jpg" >}}
 
-Very fun movie, has some flashy scenes, innovative story and great character. Doesn't take itself too serious and plays around with the concepts it uses. A delight for every Sci-Fi lover. **8/10**
+Very fun movie, has some flashy scenes, innovative story and great characters. Doesn't take itself too seriously and plays around with the concepts it uses. A delight for every Sci-Fi lover. **8/10**

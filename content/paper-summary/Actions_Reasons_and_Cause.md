@@ -1,7 +1,7 @@
 ---
 title: 'Actions, Reasons, and Causes'
 date: 2025-05-09 14:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** Actions, Reasons, and Causes   

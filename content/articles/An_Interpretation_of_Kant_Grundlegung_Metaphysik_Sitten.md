@@ -6,7 +6,7 @@ draft: True
 ---
 
 {{< info "Info" >}}
-This interpretation is not my own but based on a seminar I heard at the University of KIT where this work was treated. Further, the text passages I will cite are in german, mabye I will translate this but probably not.
+This interpretation is not my own but based on a seminar I heard at the University of KIT where this work was treated. Further, the text passages I will cite are in German, maybe I will translate this but probably not.
 {{< /info >}}
 
 
@@ -14,7 +14,7 @@ This interpretation is not my own but based on a seminar I heard at the Universi
 
 ## 0.1 Preface
 
-One of the first things that we get in the preface is a strcuture of the different fields of philsophy like kant envions thems
+One of the first things that we get in the preface is a structure of the different fields of philosophy like Kant envisions them.
 
 ```mermaid
 flowchart TD
@@ -50,21 +50,21 @@ flowchart TD
 
 ```
 
-And as we can see the work which this article is about can be categorized to the Ethical purely a priori branch. This categorication is not new and is alreday done similar with aristotele, what is new is how kant talks about these branches as laws.
+And as we can see the work which this article is about can be categorized under the ethical purely a priori branch. This categorization is not new and is already done similarly by Aristotle; what is new is how Kant talks about these branches as laws.
 
 The next passages highlight this:
 
 > ob man nicht meine, daß es von der **äußersten Notwendigkeit** sei, einmal eine reine Moralphilosophie zu bearbeiten, die von allem, was nur empirisch sein mag und zur Anthropologie gehört, völlig gesäubert wäre; denn, daß es eine solche geben müsse, leuchtet von selbst aus der gemeinen Idee der Pflicht und der sittlichen Gesetze ein. Jedermann muß eingestehen, daß ein Gesetz, wenn es moralisch, d.i. als Grund einer Verbindlichkeit, gelten soll, **absolute Notwendigkeit** bei sich führen müsse;
 
-When Kant talks about morlaity he mean laws, that are nessecarily and a priori true and not jsut practical rules that one does because they are beneficial, they are not contingent on us humans i.e. they are not ruels unqiue to us human but apply to all being with rationality.
+When Kant talks about morality he means laws that are necessarily and a priori true and not just practical rules that one follows because they are beneficial. They are not contingent on us humans, i.e. they are not rules unique to us humans but apply to all beings with rationality.
 
 > daß mithin der **Grund der Verbindlichkeit** hier nicht in der Natur des Menschen oder den Umständen in der Welt, darin er gesetzt ist, gesucht werden müsse, sondern **a priori** lediglich in Begriffen der reinen Vernunft,
 
-Anf furtehr every other rule is can maybe called a pratical rule but never a moral law. Morlaity needs nessecaity, withotu nessecarity we do not have a moral law.
+And further, every other rule can maybe be called a practical rule but never a moral law. Morality needs necessity; without necessity we do not have a moral law.
 
 > **daß jede andere Vorschrift**, die sich auf Prinzipien der bloßen Erfahrung gründet, und sogar eine in gewissem Betracht allgemeine Vorschrift, so fern sie sich dem mindesten Teile, vielleicht nur einem Bewegungsgrunde nach, auf empirische Gründe stützt, **zwar eine praktische Regel, niemals aber ein moralisches Gesetz heißen kann**.
 
-Hence the argument in the preface goes in very short as follows:
+Hence the argument in the preface goes, in short, as follows:
 1. Morality is connected with lawfulness.
 2. Laws hold (in contrast to regularities) with necessity.
 3. Necessity can only be recognized a priori.
@@ -75,15 +75,15 @@ Hence the argument in the preface goes in very short as follows:
 
 ## 0.2. Structure of the Work
 
-The Grundlegung zur Metaphysik der Sitten" is structured in multiple sections:
+The "Grundlegung zur Metaphysik der Sitten" is structured in multiple sections:
 1. Preface
 2. Common moral rational knowledge -> Philosophical moral knowledge
 3. Popular moral philosophy -> Metaphysics of Morals
 4. Metaphysics of Morals → Critique of Practical Reason
 
-It is important to know the purpose of the each section. The preface gives an overview of the field of philsophy and place thsi work inside it, further it desicbes the strcuture of kants work and what his goal is.
-Next The second and thrid section are both seciton with the goal of ivnestiation the highest law of morality, by starting at soemwhere and then deriving this law, but both ection start with a differnet entry poind, the seocnd section starts with the common moral udnerstanding of the common man and tries do deive the highest law, whiel the thrid seciton start mroe philsophical with more rigor for ma philsophcia lview point. both sction can be seen at different attemt usign different routes to derives the hgihest law, the secodn section is more appraochable for the common man, whiel the htrid is mroe philsophcial rigorious.
-In the last section, after he has derived the heighest aklw i nthe preivous seciton he now needs to show that this law is not innert btu actual is active and exist this is the goal of this section.
+It is important to know the purpose of each section. The preface gives an overview of the field of philosophy and places this work inside it; further, it describes the structure of Kant's work and what his goal is.
+Next, the second and third sections both have the goal of investigating the highest law of morality, by starting somewhere and then deriving this law, but both sections start with a different entry point. The second section starts with the common moral understanding of the common man and tries to derive the highest law, while the third section starts more philosophically, with more rigor, from a philosophical viewpoint. Both sections can be seen as different attempts using different routes to derive the highest law; the second section is more approachable for the common man, while the third is more philosophical and rigorous.
+In the last section, after he has derived the highest law in the previous section, he now needs to show that this law is not inert but actual, is active and exists; this is the goal of this section.
 
 ```mermaid
 flowchart LR
@@ -230,23 +230,23 @@ For example:
 > Dieter Schönecker & Allen Wood: *Kants Grundlegung zur Metaphysik der Sitten*, 40
 
 
-## 1.2 The Alternatives Canidates for the Good 
+## 1.2 The Alternative Candidates for the Good 
 
-In the first senetcne of the text kant alreday defined what the good is for him and that is the good will, but in this text passage he now goes through plausible candiates that have been propsoed for what is good and epxlains why they are not truely good.
+In the first sentence of the text Kant already defined what the good is for him, and that is the good will, but in this text passage he now goes through plausible candidates that have been proposed for what is good and explains why they are not truly good.
 
-In order to text wetehr these candiates are truely purely good, he proposed a test, that is whetehr something bad can be done in junjunction with them or not.
+In order to test whether these candidates are truly purely good, he proposed a test: whether something bad can be done in conjunction with them or not.
 
-The first canidate he identifies are Glücksgaben or Gifts of fortune such as health, wealth, pwoer and so on, and when he goes with hsi test through them one can see that they are not purely good, for when they are paired with a abd wil lthey can result in bad aciton e.g. a villain can be very healthy and do heinious action, same is true for power just ebcause one is pwoerful does not mean one does purely good action, same with wealth. Thus kant concldues that tehse gifts of forutne cannot be purely good.
+The first candidate he identifies are Glücksgaben, or gifts of fortune, such as health, wealth, power and so on. When he runs them through his test, one can see that they are not purely good, for when they are paired with a bad will they can result in bad action; e.g. a villain can be very healthy and do heinous actions. The same is true for power: just because one is powerful does not mean one does purely good action; same with wealth. Thus Kant concludes that these gifts of fortune cannot be purely good.
 
 > **Verstand, Witz, Urteilskraft, und wie die Talente des Geistes** sonst heißen mögen, oder **Mut, Entschlossenheit, Beharrlichkeit** im Vorsatze, als Eigenschaften des Temperaments, sind ohne Zweifel in mancher Absicht gut und wünschenswert; aber sie können auch äußerst böse und schädlich werden, wenn der Wille, der von diesen **Naturgaben** Gebrauch machen soll und dessen eigentümliche Beschaffenheit darum Charakter heißt, nicht gut ist. Mit den **Glücksgaben** ist es eben so bewandt. **Macht, Reichtum, Ehre, selbst Gesundheit, und das ganze Wohlbefinden und Zufriedenheit mit seinem Zustande, unter dem Namen der Glückseligkeit**, machen Mut und hiedurch öfters auch Übermut, wo nicht ein guter Wille da ist, der den Einfluß derselben aufs Gemüt, und hiemit auch das ganze Prinzip zu handeln, berichtige und allgemein-zweckmäßig mache; ohne zu erwähnen, daß ein vernünftiger unparteiischer Zuschauer sogar am Anblicke eines ununterbrochenen Wohlergehens eines Wesens, das kein Zug eines reinen und guten Willens zieret, nimmermehr ein Wohlgefallen haben kann, und so der gute Wille die unerlaßliche Bedingung selbst der Würdigkeit, glücklich zu sein, auszumachen scheint.
 
-The next canidate he identifies are what he calls naturgaben i.e. gift of nature or mroe commonly known as virute hailed by the ancooent greek a the prue good these virutes incldue bravery, justic and much more. But just with gift of forutne, when these virutes are paired with a bad will they hcan have bad consequences, someone can do bravely a very bad action, or be very charitbile towards bad organiaztion. From this kant concludes tha virtue alone cannnot be purely good.
+The next candidate he identifies are what he calls Naturgaben, i.e. gifts of nature, or more commonly known as virtue, hailed by the ancient Greeks as the pure good. These virtues include bravery, justice and much more. But just as with gifts of fortune, when these virtues are paired with a bad will they can have bad consequences: someone can act bravely in a very bad action, or be very charitable towards a bad organization. From this Kant concludes that virtue alone cannot be purely good.
 
 > Einige Eigenschaften sind sogar diesem guten Willen selbst beförderlich und können sein Werk sehr erleichtern, haben 
 > aber dem ungeachtet keinen innern unbedingten Wert, sondern setzen immer noch einen guten Willen voraus, der die Hochschätzung, die man übrigens mit Recht für sie trägt, einschränkt, und es nicht erlaubt, sie für schlechthin gut zu halten. **Mäßigung in Affekten und Leidenschaften, Selbstbeherrschung und nüchterne Überlegung** sind nicht allein in vielerlei Absicht gut, sondern scheinen sogar einen Teil vom innern Werte der Person auszumachen; allein es fehlt viel daran, um sie ohne Einschränkung für gut zu erklären **(so unbedingt sie auch von den Alten gepriesen worden)**. Denn ohne Grundsätze eines guten Willens können sie höchst böse werden, und das kalte Blut eines Bösewichts macht ihn nicht allein weit gefährlicher, sondern auch unmittelbar in unsern Augen noch verabscheuungswürdiger, als er ohne dieses dafür 
 > würde gehalten werden.
 
-What kant is looking for when he searhcing for what is good, is what later phsilopsher mroore calls intrinsic good, that is somethign that is good not because it helps you to get somethign else like moeny, but simpley itslef is good.
+What Kant is looking for when he searches for what is good is what the later philosopher Moore calls intrinsic good, that is something that is good not because it helps you to get something else like money, but simply is good itself.
 
 
 ## 1.3 Kant’s “jewel passage”
@@ -270,38 +270,38 @@ Since reason often reduces happiness rather than increasing it, the purpose of n
 
 # 2. Actions out of Duty 
 
-In the last section we have learned what is truely good that is the good will and what is not truely good that is, gift of nature and gift of fortune. 
-But we still do not know exatcly what this good will is, in roder to see this kant now moves on to the cocnept of dtuy that needs to be undertstood first to make sense of the good will.
+In the last section we have learned what is truly good, that is the good will, and what is not truly good, that is, gifts of nature and gifts of fortune. 
+But we still do not know exactly what this good will is; in order to see this, Kant now moves on to the concept of duty, which needs to be understood first to make sense of the good will.
 
 > **Um aber den Begriff eines** an sich selbst hochzuschätzenden und ohne weitere Absicht **guten Willens**, so wie er schon dem natürlichen gesunden Verstande beiwohnt und nicht sowohl gelehrt als vielmehr nur aufgeklärt zu werden bedarf, diesen Begriff, der in der Schätzung des ganzen Werts unserer Handlungen immer obenan steht und die Bedingung alles übrigen ausmacht, **zu entwickeln: wollen wir den Begriff der Pflicht vor uns nehmen, der den eines guten Willens**, obzwar unter gewissen subjektiven Einschränkungen und Hindernissen, **enthält**, die aber doch, weit gefehlt, daß sie ihn verstecken und unkenntlich machen sollten, ihn vielmehr durch Abstechung heben und desto heller hervorscheinen lassen. (397)
 
 
 ## 2.1 Differentiation of Duties 
 
-Kant things every aciton can be vlassified the ofllowing way:
-- Acion which go aginst duty 
-- Action that go with Duty
-    - Action out of Inclination
-        - Action out of direct Inclinaiton 
-        - Action out of indirect Inclination 
-    - Action out of Duty 
+Kant thinks every action can be classified in the following way:
+- Action which goes against duty 
+- Action that goes with duty
+    - Action out of inclination
+        - Action out of direct inclination 
+        - Action out of indirect inclination 
+    - Action out of duty 
 
 ## 2.2 Acting out of Inclination 
 
 > [Ü]berdem gibt es manche so teilnehmend gestimmte Seelen, daß sie, auch ohne einen andern Bewegungsgrund der Eitelkeit, oder des Eigennutze, ein inneres Vergnügen daran finden, Freude um sich zu verbreiten, und die sich an der Zufriedenheit anderer, so fern sie ihr Werk ist, ergötzen können. **Aber ich behaupte, daß in solchem Falle dergleichen Handlung, so pflichtgemäß, so liebenswürdig sie auch ist, dennoch keinen wahren sittlichen Wert habe**, sondern mit andern Neigungen zu gleichen Paaren gehe, z. B. der Neigung nach Ehre, die, wenn sie glücklicherweise auf das trifft, was in der Tat gemeinnützig und pflichtmäßig, mithin ehrenwert ist, Lob und Aufmunterung, aber nicht Hochschätzung verdient; denn der Maxime fehlt der sittliche Gehalt, nämlich solche Handlungen nicht aus Neigung, sondern aus Pflicht zu tun. (GMS: 398)
 
-For Kant, action that stem out of inclination do not have any any moral value, even if tehy have a good conseuqene. 
-To make clear what thsi means look at oen exmaple, lets say we have a person called Mother Theresa Plus and Mother Theressa Plaus loves to help all kinds of people, veryday from mornign to evening she slaves away helping person after person always with a smile on her face, and not only she does this evry day she does it because she loves to help, she helps simply because she lvoes it.
-For Kant what mother theresa does is not moraly praiseworthy, why? Because she helps out oof inclination, because she lieks to help, hence not mroaly good.
+For Kant, actions that stem out of inclination do not have any moral value, even if they have a good consequence.
+To make clear what this means, look at one example. Let's say we have a person called Mother Teresa Plus, and Mother Teresa Plus loves to help all kinds of people. Every day from morning to evening she slaves away helping person after person, always with a smile on her face, and not only does she do this every day, she does it because she loves to help; she helps simply because she loves it.
+For Kant what Mother Teresa does is not morally praiseworthy. Why? Because she helps out of inclination, because she likes to help; hence not morally good.
 
 
 Kant distinguishes between acting *aus Neigung* (“from inclination”) and acting *mit Neigung* (“with inclination”). For him, truly moral action is acting *mit Neigung*: one does the right thing because it is right, even if one also happens to enjoy it. The problem with Mother Teresa, in this interpretation, is that she helps others because she enjoys doing so. That would be acting *aus Neigung*, from inclination, rather than acting because it is morally right.
 
 What goes wrong with Mother Teresa, then, is that she does not reflect critically on the basis of her action. She simply takes an inclination as her reason for acting. In that sense, she is not self-determined, because she is governed by her inclinations rather than by rational self-legislation. Her desires and inclinations steer her actions instead of her autonomous will.
 
-## 2.3 Do Action need to be done without joy to be mroaly worth?
+## 2.3 Do Actions Need to Be Done Without Joy to Be Morally Worthy?
 
-The german poet schiller wrote a poem as response to this exampel of mother theresa plus, where he asks if someoen want to do soemhing moraly worthful and out of duty if this action needs to be done without joy, if one should loathe other and then help them so that one does not act without incliantion.
+The German poet Schiller wrote a poem in response to this example of Mother Teresa Plus, where he asks whether someone who wants to do something morally worthwhile and out of duty needs to do it without joy, whether one should loathe others and then help them so that one does not act without inclination.
 
 > Gerne dien ich den Freunden,
 > doch tu ich es leider mit Neigung,
@@ -314,15 +314,15 @@ The german poet schiller wrote a poem as response to this exampel of mother ther
 >
 > ~ Schiller 
 
-Kant provides an answer to shciller 
+Kant provides an answer to Schiller 
 
 > Herr Prof. Schiller mißbilligt in seiner mit Meisterhand verfaßten Abhandlung (Thalia 1793, 3tes Stück) über Anmuth und Würde in der Moral diese Vorstellungsart der Verbindlichkeit, **als ob sie eine kartäuserartige Gemüthsstimmung bei sich führe**; allein ich kann, da wir in den wichtigsten Principien einig sind, auch in diesem keine Uneinigkeit statuiren, wenn wir uns nur unter einander verständlich machen können. - Ich gestehe gern: daß ich dem Pflichtbegriffe gerade um seiner Würde willen keine Anmuth beigesellen kann. Denn er enthält unbedingte Nöthigung, womit Anmuth in geradem Widerspruch steht. Die Majestät des Gesetzes (gleich dem auf Sinai) flößt Ehrfurcht ein (nicht Scheu, welche zurückstößt, auch nicht Reiz, der zur Vertraulichkeit einladet), welche Achtung des Untergebenen gegen seinen Gebieter, in diesem Fall aber, da dieser in uns selbst liegt, **ein Gefühl des Erhabenen unserer eigenen Bestimmung erweckt**, was uns mehr hinreißt als alles Schöne. - Aber die Tugend, d. i. die fest gegründete Gesinnung seine Pflicht genau zu erfüllen, ist in ihren Folgen auch wohlthätig, mehr wie alles, was Natur oder Kunst in der Welt leisten mag; 
 > 
 > […] Die letztere sklavische Gemüthsstimmung kann nie ohne einen verborgenen Haß des Gesetzes statt finden, und **das fröhliche Herz in Befolgung seiner Pflicht** (nicht die Behaglichkeit in Anerkennung desselben) ist ein Zeichen der Ächtheit tugendhafter Gesinnung, selbst in der Frömmigkeit, die nicht in der Selbstpeinigung des reuigen Sünders (welche sehr zweideutig ist und gemeiniglich nur innerer Vorwurf ist, wider die Klugheitsregel verstoßen zu haben), sondern im festen Vorsatz es künftig besser zu machen besteht, der, durch den guten Fortgang angefeuert, **eine fröhliche Gemüthsstimmung** bewirken muß, ohne welche man nie gewiß ist, das Gute auch lieb gewonnen, d. i. es in seine Maxime aufgenommen zu haben. (Rel: 23)
 
-So for Kant moral action can be done and we can have joy in them, what is improtant is the reaosn for why we do the aciton we should not do aiton because we have joy in them but because tehy are moraly right. And then its aslo okay when joy coems with it, so we do aciton because tehy are right and from this joy devlops. What he cricticzes is not that aciton bring us joy, but when action are done out of joy.
+So for Kant moral action can be done with joy, and we can have joy in them. What is important is the reason for why we do the action: we should not do action because we have joy in them but because they are morally right. And then it's also okay when joy comes with it, so we do actions because they are right, and from this joy develops. What he criticizes is not that actions bring us joy, but when actions are done out of joy.
 
-## 2.4 Are Inclinaion bad?
+## 2.4 Are Inclinations Bad?
 
 > Die Neigungen selber aber, als Quellen des Bedürfnisses, haben so wenig einen absoluten Wert, um sie selbst zu wünschen, daß vielmehr gänzlich davon frei zu sein, der allgemeine Wunsch eines jeden vernünftigen Wesens sein muß. (GMS: 428)
 

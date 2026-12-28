@@ -1,7 +1,7 @@
 ---
 title: 'Attention is All You Need'
 date: 2023-12-01
-tags: ["paper-summary", "LLM"]
+tags: ["Paper-Summary", "LLM"]
 ---
 
 **Paper Title:** Attention is All You Need  

@@ -8,7 +8,7 @@ tags: ["Games"]
 
 When I was in elementary school, I attended a school that ran all day. After each lesson, we had short breaks, along with three longer breaks: one in the morning, one at lunchtime, and another in the afternoon. The morning breaks are the most memorable for me. During these breaks, the entire school was sent out to the schoolyard, and no one was allowed inside, unlike the other breaks.
 
-Because of this rule, the schoolyard was always packed with kids in the morning, each group in their own clique -— some playing catch, others playing football, and another group playing cards. It's the latter group that I want to focus on. On the schoolyard, there was a specific spot slightly off to the side and slightly elevated (no more than a foot), with the ground made of solid stone slabs and covered by a roof.
+Because of this rule, the schoolyard was always packed with kids in the morning, each group in their own clique — some playing catch, others playing football, and another group playing cards. It's the latter group that I want to focus on. On the schoolyard, there was a specific spot slightly off to the side and slightly elevated (no more than a foot), with the ground made of solid stone slabs and covered by a roof.
 
 This spot was where the card players gathered for two reasons: first, it was covered, so our cards wouldn't get wet, and second, and more importantly, the floor was completely flat and smooth, made of those solid stone slabs. You'll see later why this was of particular importance.
 
@@ -61,7 +61,7 @@ There are few rules on how to generate the wind; the following must be observed:
 {{< rawhtml >}}
 <video style="display: block; margin-left: auto; margin-right: auto; width:70%" controls muted>
     <source src="/attachments/card_topple.mp4" type="video/mp4">
-    Your Browser does not support this embedded video.
+    Your browser does not support this embedded video.
 </video>
 {{< /rawhtml >}}
 
@@ -69,11 +69,11 @@ There are few rules on how to generate the wind; the following must be observed:
 
 - Instead of the player who flips most cards being the winner, the player who flips the last card is the winner.
 - If on one turn you flip two cards you get an additional turn.
-- The game can be played as a betting game where the winning player gains ownership of all the card.
+- The game can be played as a betting game where the winning player gains ownership of all the cards.
 - Different types of cards can be used instead of identical ones; for example, lighter cards like football stickers or heavier ones like Yu-Gi-Oh cards.
 - Instead of setting up the cards in rows, players may choose their card formation.
 
 ## Closing Thoughts
 
 Since I only played this game when I was quite young, I don't remember all the rules very clearly. What I've written here is just what I recall; there could certainly have been more rules.   
-In practice, when playing this card game, players would first bet and play with cards that had the least value, such as football sticker cards or vehicle trading cards. Only when these lower-value cards were exhausted would they bet desirable cards like Pokémon or Yu-Gi-Oh! cards. Often, one needed to win multiple times until the opponent ran out of low-value cards to get any desirable cards, or at the start of the game, it was decided to bet only certain types of cards (e.g., Pokémon cards).
+In practice, when playing this card game, players would first bet and play with cards that had the least value, such as football sticker cards or vehicle trading cards. Only when these lower-value cards were exhausted would they bet desirable cards like Pokémon or Yu-Gi-Oh! cards. Often, one needed to win multiple times until the opponent ran out of low-value cards to get any desirable cards; alternatively, at the start of the game it was decided to bet only certain types of cards (e.g., Pokémon cards).

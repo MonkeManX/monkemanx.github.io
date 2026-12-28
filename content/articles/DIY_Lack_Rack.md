@@ -43,7 +43,7 @@ The first step is to open all the packages you have received and gather all the 
 {{< img src="/attachments/DIY_Lack_Rack_2.jpg" width="70%"  >}}
 
 
-Now we can add the bottom of the rack (which is at the top in the picture). For this, we use the second Lack table and place it underneath the first one (again in the picture its on the top). For extra stability, I added wood glue, but I don’t think this is strictly necessary if you use angle brackets, so you can skip the glue if you prefer.
+Now we can add the bottom of the rack (which is at the top in the picture). For this, we use the second Lack table and place it underneath the first one (again in the picture it's on the top). For extra stability, I added wood glue, but I don’t think this is strictly necessary if you use angle brackets, so you can skip the glue if you prefer.
 
 
 {{< img src="/attachments/DIY_Lack_Rack_3.jpg" width="70%" figcaption="<i>I let the glue harden for half an hour and placed a bit of weight on top to secure it tightly.</i>" >}}

@@ -1,7 +1,7 @@
 ---
 title: 'Sanctification'
 date: 2025-07-17 09:00:00
-tags: ["quotes", "C.S Lewis"]
+tags: ["Quotes", "C.S. Lewis"]
 ---
 
 > That is why He warned people to "count the cost" before becoming Christians. "Make no mistake," He
@@ -19,4 +19,4 @@ tags: ["quotes", "C.S Lewis"]
 > satisfied with anything less than a firm, free, manly walk in a grown-up son. In the same way, he said,
 > "God is easy to please, but hard to satisfy.
 >
-> ~ C.S Lewis, Counting The Cost, Mere Christianity
+> ~ C.S. Lewis, Counting The Cost, Mere Christianity

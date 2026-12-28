@@ -15,6 +15,6 @@ And then we look at the evolutionary tree and wonder where it all went wrong. Wa
 
 But I now wonder whether this is the wrong way to look at it. Yes, the monkey or dog is free in the sense that it can be wholeheartedly focused on its task without anything else tying its mind down. But in a way, it is not really free. Its wholeheartedness does not come from choice; it is, to some extent, necessary. That is simply the degree to which its brain is developed.
 
-With the dogs wholeheartedness comes a certain degree of ignorance, both about its environment and surroundings and about its inner world. Its full engagement with an activity comes together with a lack of introspection.
+With the dog's wholeheartedness comes a certain degree of ignorance, both about its environment and surroundings and about its inner world. Its full engagement with an activity comes together with a lack of introspection.
 
 So maybe we should not reject the abilities that make us unique among animals. Instead, perhaps we should embrace and combine both ideals: achieving a kind of aware, introspective wholeheartedness that exists out of choice.

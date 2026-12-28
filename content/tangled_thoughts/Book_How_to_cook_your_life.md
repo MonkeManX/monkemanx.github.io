@@ -25,6 +25,6 @@ I think the first point is rather self-explanatory. Uchiyama expands on it by ar
 
 The second point is more obscure. Uchiyama explains that there is no separation between Buddhist practice and ordinary life. We tend to imagine that the truth is something special, something we must search for and eventually grasp. But, just as the moon is reflected in every wave, the truth manifests itself in every aspect of our lives. Cooking, cleaning, working, studying: all of these are opportunities for practice.
 
-I quite like this idea. Our everyday activities are not things we do alongside our practice, they are where practice takes place. 
+I quite like this idea. Our everyday activities are not things we do alongside our practice; they are where practice takes place. 
 
 {{< /book >}}

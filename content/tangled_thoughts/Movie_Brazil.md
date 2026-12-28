@@ -14,7 +14,7 @@ I wonder what this is about, a myth? Maybe a Jungian archetype? Something someth
 
 Maybe it was a kind of dream all along, like the terrorist being some kind of multiple-personality disorder? Also why does this meme keep happening every 30 minutes where the FBI raids this one guy’s house? Anybody know what meme I’m talking about?
 
-Maybe it’s a psychological thriller, like it’s all in his mind like the movie Boes is afraid? Also, am I the only one who thinks it has Dark Souls elements, with the huge samurai and the little guys with baby masks, holding chains in their hands? What is this ending?????
+Maybe it’s a psychological thriller, like it’s all in his mind like the movie Beau Is Afraid? Also, am I the only one who thinks it has Dark Souls elements, with the huge samurai and the little guys with baby masks, holding chains in their hands? What is this ending?????
 
 Oh, okay. It’s a tragedy. That makes it a lot better than the apparently happy ending where they drive off with their truck into nature. **7/10**
 

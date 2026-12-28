@@ -36,6 +36,6 @@ I included only media that I haven't mentioned elsewhere already.
 ## Other
 
 - Started playing guitar again.
-- Created an reaction image directory with **2,074** images.
+- Created a reaction image directory with **2,074** images.
 - Switched between **4** different distros.
 - Broke **1** Computer.

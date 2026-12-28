@@ -1,7 +1,7 @@
 ---
 title: 'The Letter Kills, the Spirit gives Life'
 date: 2025-12-17 14:00:00
-tags: ["quotes", "augustine"]
+tags: ["Quotes", "Augustine"]
 ---
 
 > I was also pleased that when the old writings of the Law and the Prophets

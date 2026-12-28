@@ -1,7 +1,7 @@
 ---
 title: 'What it is like to be a bat?'
 date: 2025-05-14 14:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** What it is like to be a bat?  

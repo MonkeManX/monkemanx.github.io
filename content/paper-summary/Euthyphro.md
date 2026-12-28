@@ -1,7 +1,7 @@
 ---
 title: 'Euthyphro'
 date: 2025-07-04 10:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** Euthyphro  

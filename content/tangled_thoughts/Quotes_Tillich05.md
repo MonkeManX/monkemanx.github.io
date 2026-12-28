@@ -1,7 +1,7 @@
 ---
 title: "Love and Faith"
 date: 2025-12-04 22:00:00
-tags: ["quotes", "Tillich"]
+tags: ["Quotes", "Tillich"]
 ---
 
 > Different types of love have been distinguished, and the Greek *eros* type of love has been contrasted with the Christian *agape* type of love.

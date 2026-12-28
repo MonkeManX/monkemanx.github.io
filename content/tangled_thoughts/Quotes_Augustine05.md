@@ -1,7 +1,7 @@
 ---
 title: 'Sleep'
 date: 2026-01-21 08:00:00
-tags: ["quotes", "augustine"]
+tags: ["Quotes", "Augustine"]
 ---
 
 
@@ -9,7 +9,7 @@ tags: ["quotes", "augustine"]
 > such as commonly occurs during sleep. The thoughts with which I meditated
 > about you were like the efforts of those who would like to get up but are
 > overcome by deep sleep and sink back again. No one wants to be asleep all the
-> time, and the sane judgement of everyone judges it better to be awake. Yet often
+> time, and the sane judgment of everyone judges it better to be awake. Yet often
 > a man defers shaking off sleep when his limbs are heavy with slumber. Although
 > displeased with himself he is glad to take a bit longer, even when the time to get
 > up has arrived. In this kind of way I was sure it was better for me to render
@@ -19,7 +19,7 @@ tags: ["quotes", "augustine"]
 > said to me ‘Arise, you who are asleep, rise from the dead, and Christ shall give
 > you light’ (Eph. 5: 14). Though at every point you showed that what you were
 > saying was true, yet I, convinced by that truth, had no answer to give you except
-> merely slow and sleepy words: ‘At once’—‘But presendy’—‘Just a little longer,
+> merely slow and sleepy words: ‘At once’—‘But presently’—‘Just a little longer,
 > please’. But ‘At once, at once’ never came to the point of decision, and ‘Just a
 > little longer, please’ went on and on for a long while. In vain I ‘delighted in your
 > law in respect of the inward man; but another law in my members fought against

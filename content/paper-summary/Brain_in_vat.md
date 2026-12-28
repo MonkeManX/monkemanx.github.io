@@ -1,7 +1,7 @@
 ---
 title: 'Brain in a vat'
 date: 2025-11-08 10:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** Brain in a vat

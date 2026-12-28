@@ -1,7 +1,7 @@
 ---
 title: 'Mysticism and Ethics'
 date: 2025-10-12 12:00:00
-tags: ["quotes", "Philosophy", "Door of Perception" ]
+tags: ["Quotes", "Philosophy", "Door of Perception"]
 ---
 
 > "This is how one ought to see," I kept saying as I looked down at my trousers,

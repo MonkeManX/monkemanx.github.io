@@ -6,5 +6,5 @@ tags: ["Movie"]
 
 {{< thought_image image="/attachments/luna_movie.png" >}}
 
-It's alright, I liked the italian scenery. 5/10.
+It's alright, I liked the Italian scenery. 5/10.
 

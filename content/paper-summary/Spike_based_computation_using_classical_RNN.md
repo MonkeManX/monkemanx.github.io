@@ -1,7 +1,7 @@
 ---
 title: 'Spike-based computation using classical recurrent neural networks'
 date: 2025-10-01 06:00:00
-tags: ["paper-summary", "Neuromorphic"]
+tags: ["Paper-Summary", "Neuromorphic"]
 ---
 
 **Paper Title:** Spike-based computation using classical recurrent neural networks

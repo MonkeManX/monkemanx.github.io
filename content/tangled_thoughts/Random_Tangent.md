@@ -17,6 +17,6 @@ I looked it up and found that Homer was born around 800 BCE, while Euripides was
 
 From Euripides' Wikipedia page, I learned that he was prophesied at birth to become a great athlete. This got me curious about the Olympics and whether they continued uninterrupted or were resumed later. It turns out that ancient Greece held around 195 Olympiads (possibly more, if some were unrecorded), and the games were officially resumed in 1896.
 
-This led me to wonder why the games had been paused. They were outlawed by Theodosius I, the last Roman emperor, before the Roman Empire was split into a eastern and a western sections. The split, I think, began with Diocletian, who appointed a co-emperor to help manage the vast empire.
+This led me to wonder why the games had been paused. They were outlawed by Theodosius I, the last Roman emperor, before the Roman Empire was split into an eastern and a western section. The split, I think, began with Diocletian, who appointed a co-emperor to help manage the vast empire.
 
 And that was the tangent.

@@ -1,7 +1,7 @@
 ---
 title: 'Learning to Optimize Neural Nets'
 date: 2025-03-30 15:00:00
-tags: ["paper-summary", "Meta-Learning", "Deep Learning"]
+tags: ["Paper-Summary", "Meta-Learning", "Deep Learning"]
 ---
 
 **Paper Title:** Learning to Optimize Neural Nets  

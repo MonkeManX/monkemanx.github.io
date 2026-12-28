@@ -1,5 +1,5 @@
 ---
-title: "Zukunftwerkstatt"
+title: "Zukunftswerkstatt"
 date: 2026-12-07 10:00:00
 tags: ["Random", "Meditation"]
 ---
@@ -14,10 +14,10 @@ Besides that, I found the place too luxurious, too modern, too clean, and too po
 
 The churches themselves weren't particularly to my liking either. Too modern, too minimal.
 
-Maybe that's why I found the whole experience slightly annoying. For me, a retreat is about going inward, coming back to oneself, not constantly grasping at external things or looking for stimulation, not always distracting oneself and hoping from one activity to the next. And I felt that the atmosphere was somewhat at odds with this.
+Maybe that's why I found the whole experience slightly annoying. For me, a retreat is about going inward, coming back to oneself, not constantly grasping at external things or looking for stimulation, not always distracting oneself and hopping from one activity to the next. And I felt that the atmosphere was somewhat at odds with this.
 
-I also feel like the humility was missing, especially for something organised by monks. It left a bit of a bad taste in my mouth. That's not to say that I think luxury is never appropriate. I actually think that the Catholic Church and its masses have more splendour than Protestant ones, and I do think that this kind of luxury is appropriate there, since it contributes to a more mystical, grand atmosphere, which I think is fitting for the mass. Just maybe not for a retreat.
+I also feel like the humility was missing, especially for something organized by monks. It left a bit of a bad taste in my mouth. That's not to say that I think luxury is never appropriate. I actually think that the Catholic Church and its masses have more splendor than Protestant ones, and I do think that this kind of luxury is appropriate there, since it contributes to a more mystical, grand atmosphere, which I think is fitting for the mass. Just maybe not for a retreat.
 
-As for the actual programme, it was fine, although there were too few meditation sessions for my taste. Also, you have a single day of silence. That's nothing. I almost do that on a weekly basis. Surely the same is true for other people, that they sometimes go an entire day without talking to anybody?
+As for the actual program, it was fine, although there were too few meditation sessions for my taste. Also, you have a single day of silence. That's nothing. I almost do that on a weekly basis. Surely the same is true for other people, that they sometimes go an entire day without talking to anybody?
 
 Not to make everything sound bad, though. It was just a very low-stakes experience. Not much risk, not particularly intensive. For a first retreat, perhaps that's exactly what people need.

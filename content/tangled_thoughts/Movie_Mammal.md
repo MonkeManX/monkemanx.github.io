@@ -6,4 +6,4 @@ tags: ["Movie"]
 
 {{< thought_image image="/attachments/mammal.jpg" >}}
 
-Women looses her son, takes in a homeless kid as a kind of replacement, they bang. 6/10.
+A woman loses her son, takes in a homeless kid as a kind of replacement, and they bang. 6/10.

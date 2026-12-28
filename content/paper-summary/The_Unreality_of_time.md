@@ -1,7 +1,7 @@
 ---
 title: 'The Unreality of Time'
 date: 2025-11-21 10:00:00
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** The Unreality of Time

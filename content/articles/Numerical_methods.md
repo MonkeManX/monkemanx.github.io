@@ -1,5 +1,5 @@
 ---
-title: 'Numerical Methods for Computer Scientist'
+title: 'Numerical Methods for Computer Scientists'
 date: 2025-09-21 09:00:00
 tags: ["Mathematics"]
 ---
@@ -231,7 +231,7 @@ $$
 cond(A) := ||A||||A^{-1}||
 $$
 
-Thus we first calculate the inverse. In generals if we have a matrix \(B\)
+Thus we first calculate the inverse. In general, if we have a matrix \(B\)
 $$
 B = \begin{pmatrix} a & b \\  c & d \end{pmatrix}
 $$
@@ -305,9 +305,9 @@ State all Householder transformations \(Q\) used.
 The prerequisite for the QR decomposition is a matrix \(A\) with full rank. The decomposition is then \(A = QR\), with \(Q\) being an orthogonal matrix and \(R = \begin{pmatrix}\hat{R} \\ 0 \end{pmatrix}\), where \(\hat{R}\) is an upper triangular matrix.
 
 The idea behind it is as follows:
-1. Calculate QR-Decomposition, Q orthogonal, R triangularm atrix
+1. Calculate QR-Decomposition, Q orthogonal, R triangular matrix
 2. Solve \(Qc = b\) with \(c = Q^Tb\)
-3. Solve \(Rx = c\) through backward subsituino.
+3. Solve \(Rx = c\) through backward substitution.
 
 We get the decomposition as follows:
 
@@ -476,7 +476,7 @@ $$
 
 
 
-### Problem 4: Cholesky- and QR-Decompoaition
+### Problem 4: Cholesky- and QR-Decomposition
 
 
 Here's the transcript of the image in English:
@@ -497,13 +497,13 @@ d) Determine the asymptotic complexity of the procedure in c) including the calc
 
 {{< details "Solution a)" "false" >}}
 
-Lets first check symmetry:
+Let's first check symmetry:
 
 $$
 A^T = (B^TB)^T = B^TB = A
 $$
 
-Lets check definitness:
+Let's check definiteness:
 
 $$
 x^TAx = x^TB^TBx = (Bx)^TBx = |Bx|_2^2 \geq 0
@@ -520,7 +520,7 @@ But we need \(x^TAx \ge 0\), thus \(B\) needs to have full rank, because then \(
 The prerequisite for Cholesky decomposition to work is that our matrix \(A\) is symmetric and positive definite. The decomposition is then \(A = L \cdot L^T\), with \(L\) a regular lower triangular matrix.
 
 The idea behind it is as follows:
-1. Calculate Choleksy Decomposition \(A = L L^T\)
+1. Calculate Cholesky Decomposition \(A = L L^T\)
 2. Solve through forward substitution \(Ly = b\)
 3. Solve through backward substitution \(L^Tx = y\)
 
@@ -539,7 +539,7 @@ The first case in the formula is for the upper corner of the triangular matrix, 
 
 The second case is for the diagonal running from the top-left corner to the bottom-right corner. What we do here is take the entry \(a_{kk}\) that lies on the diagonal of matrix \(A\), subtract from it the squared sum of all the entries in the same row (from the current matrix \(L\)), and then take the square root of the result.
 
-The third case is for all the entries in the lower half of the matrix that are not on the diagonal. Here, we take the current entry \(a_{ik}\) from matrix \(A\), subtract the sum of the products of the corresponding entries that came before it in the same row and column (from matrix \(L\), and divide the result by the diagonal entry \(l_{kk}\) from the current matrix \(L\).
+The third case is for all the entries in the lower half of the matrix that are not on the diagonal. Here, we take the current entry \(a_{ik}\) from matrix \(A\), subtract the sum of the products of the corresponding entries that came before it in the same row and column (from matrix \(L\)), and divide the result by the diagonal entry \(l_{kk}\) from the current matrix \(L\).
 
 An example is in order:
 
@@ -569,7 +569,7 @@ l_{2,2} &= \sqrt{2 - 1^2} = 1 \\
 \\
 l_{3,1} &= 6/2 = 3 \\
 l_{3,2} &= (5 - 3 \cdot 1)/1 = 2 \\
-l_{3,3} &= \sqrt{22 - 3^3 - 2^2} = \sqrt{9} = 3
+l_{3,3} &= \sqrt{22 - 3^2 - 2^2} = \sqrt{9} = 3
 \end{align}
 $$
 
@@ -643,7 +643,7 @@ Determine for which \(\alpha\) the matrix \(A\) is **positive definite** and der
 
 {{< details "Solution" "false" >}}
 
-First we determine positive definitness:
+First we determine positive definiteness:
 
 $$
 \begin{align}
@@ -654,7 +654,7 @@ $$
 
 From this follows for A to be positive definite \(\alpha > 0\) and \(\alpha > \beta^2\).
 
-We are now doing with this a cholesky decompotion, that means \(A = LL^T\) with \(L\) a lower triangular matrix.
+We now compute a Cholesky decomposition, that means \(A = LL^T\) with \(L\) a lower triangular matrix.
 
 $$
 A =
@@ -681,7 +681,7 @@ b = \beta/\sqrt{\alpha}
 b^2 + c^2 = 1 \implies c = \sqrt{1 - b^2} = \sqrt{1 - \beta^2/\alpha}
 $$
 
-Next we want to investigate the stabiltiy, for this we need the inverse:
+Next we want to investigate the stability, for this we need the inverse:
 
 $$
 A^{-1} = \frac{1}{\alpha-\beta^2}
@@ -771,7 +771,7 @@ Hence
 
 1. Calculate QR- Decomposition, Complexity: \(O(N^3)\).
 2. Calculate \(Q^Tb\), Complexity: \(O(N^2)\)
-3. Backward subsituion \(Rx = Q^Tb\). Complexity \(O(N^2)\)
+3. Backward substitution \(Rx = Q^Tb\). Complexity \(O(N^2)\)
 
 Total Complexity: \(O(N^3)\)
 
@@ -849,7 +849,7 @@ b =
 \end{pmatrix}
 $$
 
-The least quare problem is now
+The least squares problem is now
 
 $$
 ||Ax - b ||_2 = min!
@@ -993,7 +993,7 @@ w_3 =  \hat{a}_3 + |\hat{a}_3|_2 e_1
 |w_3|_2^2 = 650
 $$
 
-With this we claulcate \(Q_2 = I - \frac{2}{|w_3|_2^2} \cdot w_3w_3^T\). Hence
+With this we calculate \(Q_2 = I - \frac{2}{|w_3|_2^2} \cdot w_3w_3^T\). Hence
 
 $$
 Q_2 =
@@ -1042,7 +1042,7 @@ $$
 
 {{< info "Info ">}}
 
-A Given rotation is defined as
+A Givens rotation is defined as
 
 $$
 \begin{pmatrix}
@@ -1062,7 +1062,7 @@ If \(|x_n| =< |x_m|\) then \(\tau = x_n/x_m = s/c\) and \(c = \sqrt{\frac{1}{ 1+
 We calculate
 
 $$
-\tau_1 = \frac{4}{3}, \quad c_1 169= \sqrt{\frac{1}{1 + 16/9}} = \sqrt{9/25}=3/5, \quad s_1 = \frac{4}{5}
+\tau_1 = \frac{4}{3}, \quad c_1 = \sqrt{\frac{1}{1 + 16/9}} = \sqrt{9/25}=3/5, \quad s_1 = \frac{4}{5}
 $$
 
 And with that we get
@@ -1075,7 +1075,7 @@ Q_1 \cdot A =
 0 & 0 & 1 & 0 & 0 \\
 -4/5 & 0 & 0 & 3/5 & 0 \\
 0 & 0 & 0 & 0 & 1 \\
-\end{pmatrix} \cdot A =169
+\end{pmatrix} \cdot A =
 \begin{pmatrix}
 -5 & 0 & 0 & -108/5 & 0 \\
 0 & 8 & 0 & 0 & 0 \\
@@ -1088,7 +1088,7 @@ $$
 We then calculate
 
 $$
-\tau_2 = \frac{12}{5}, \quad s_2 = \sqrt{\frac{1}{1 + 144/25}} =5/13, \quad s_1 = \frac{12}{13}
+\tau_2 = \frac{12}{5}, \quad s_2 = \sqrt{\frac{1}{1 + 144/25}} =5/13, \quad c_2 = \frac{12}{13}
 $$
 
 And thus get
@@ -1116,11 +1116,11 @@ $$
 
 {{< details "Solution c)" "false" >}}
 
-For \(A\) the Givens method is better as we need less Operation than with Householder.
+For \(A\) the Givens method is better as we need fewer operations than with Householder.
 
-For \(B\) the Householder method is better as we need less Operation than with Givens method.
+For \(B\) the Householder method is better as we need fewer operations than with Givens method.
 
-It depens on how many entries the matrix has, what is better, the more netries the matrix has the better is Householder.
+It depends on how many entries the matrix has: the more entries the matrix has, the better Householder is.
 
 {{< /details >}}
 
@@ -1310,12 +1310,12 @@ $$
 The *simple QR-Algorithm* to find out the Eigenvalue works as follows:
 
 1. Set \(A_0 = A\) and \(k = 0\)
-2. Decompose \(A_k = Q_kR_k\) (QR-Decompostiton)
+2. Decompose \(A_k = Q_kR_k\) (QR-Decomposition)
 3. Calculate \(A_{k+1} = R_kQ_k\)
 
 To increase convergence speed, we can use shifts:
 
-1. Set \(H-0 = H\) and \(k=0\)
+1. Set \(H_0 = H\) and \(k=0\)
 2. Decompose \(H_k - \mu_k I_N = Q_kR_k\)
 3. Calculate \(H_{k+1} = R_kQ_k + \mu I_n\) increase \(k\) by \(1\) and go to step 2.
 
@@ -1390,7 +1390,7 @@ $$
 
 With this we are finished, as we reached \(n=1\), see stop criteria.
 
-Our eigenvalues are \(64/25=2.56\) and (27=25=1.08).
+Our eigenvalues are \(64/25=2.56\) and (27/25 = 1.08).
 
 {{< /details >}}
 
@@ -1487,7 +1487,7 @@ Our eigenvalues are \(2.56\) and (1.08).
 
 ### Problem 12: QR-Algorithm and Similarity
 
-Let \(A \in \mathbb{R}^n\) symmetrical. Show that all \(A_k\) in \(QR\)-Algorithm with an arbitrarily shift are similar to \(A\), that is they have the same eigenvalues.
+Let \(A \in \mathbb{R}^{n \times n}\) be symmetric. Show that all \(A_k\) in \(QR\)-Algorithm with an arbitrarily shift are similar to \(A\), that is they have the same eigenvalues.
 
 
 {{< details "Solution" "false" >}}
@@ -1495,14 +1495,14 @@ Let \(A \in \mathbb{R}^n\) symmetrical. Show that all \(A_k\) in \(QR\)-Algorith
 We have
 
 $$
-A_k = Q_kR_k \mu I_n \iff Q_k R_k = A_k - \mu I_n \iff R_k = Q^T(A_k - \mu I_n)
+A_k = Q_kR_k + \mu I_n \iff Q_k R_k = A_k - \mu I_n \iff R_k = Q^T(A_k - \mu I_n)
 $$
 
 Hence
 
 $$
 \begin{align}
-A_{k+1} &= R_kQ_k \mu I_n \\
+A_{k+1} &= R_kQ_k + \mu I_n \\
     &= Q^T(A_k - \mu I_n)Q_k + \mu I_n  \\
     &= Q^TA_kQ_k - \mu Q^TQ_k + \mu I_n \\
     &= Q^TA_kQ_k - \mu + \mu I_n \\
@@ -1525,11 +1525,11 @@ And \(A_{k+1} = \hat{Q}^{-1} A \hat{Q}\), we thus have a similarity.
 
 ### Problem 13: Linear Iteration
 
-a) Let \(|\cdot|\) be a vectornorm and \(||\cdot||\) be the induced matrix norm. Further let the pre-condition be \(B \approx A^{-1} \in \mathbb{R}^{n \times n}\) and the matrix norm so that \(||I_n - BA|| \le 1\). The solution for the linear equatio nsystem \(Ax = b\) with \(b \in \mathbb{R}^N\) is called \(x \in \mathbb{R}^N\).
-Show that the error of the \(k\)-th iteratiation \(|x^k - x|\)  can be approxmiates using the error of the first iteration \(|x^0 - x|\) and with that, that \(x^k \to x\)
+a) Let \(|\cdot|\) be a vectornorm and \(||\cdot||\) be the induced matrix norm. Further let the pre-condition be \(B \approx A^{-1} \in \mathbb{R}^{n \times n}\) and the matrix norm so that \(||I_n - BA|| \le 1\). The solution for the linear equation system \(Ax = b\) with \(b \in \mathbb{R}^N\) is called \(x \in \mathbb{R}^N\).
+Show that the error of the \(k\)-th iteration \(|x^k - x|\)  can be approximated using the error of the first iteration \(|x^0 - x|\) and with that, that \(x^k \to x\)
 
-b) Given the system ofl ienar equation \(Ax = b\) and a general lienar iterations method with the vector condition \(B\). Further we have a speectral radius of \(p(I_N - BA) \ge 1\).
-Show that , a general linear iteration method for bad starting value \(x^0\) diverges.
+b) Given the system of linear equations \(Ax = b\) and a general linear iteration method with the vector condition \(B\). Further we have a spectral radius of \(p(I_N - BA) \ge 1\).
+Show that a general linear iteration method diverges for a bad starting value \(x^0\) diverges.
 
 
 {{< details "Solution a)" "false" >}}
@@ -1595,7 +1595,7 @@ $$
 
 ### Problem 14: Linear Iteration
 
-Given the following system of lienar equations \(Ax = b\)
+Given the following system of linear equations \(Ax = b\)
 
 $$
 A =
@@ -1606,7 +1606,7 @@ A =
 \end{pmatrix}
 $$
 
-Show that for an arbitariy start value \(x^0\) and right side \(b\) with the norm \(|\cdot|_2\):
+Show that for an arbitrary start value \(x^0\) and right side \(b\) with the norm \(|\cdot|_2\):
 
 a) That the Jacobi-Method converges for \(A\)
 
@@ -1626,14 +1626,14 @@ A = L + D + R
 $$
 2. Calculate the inverse \(B = D^{-1}\) of the diagonal matrix.
 3. The Iteration matrix is then \(C = I - BA\)
-4. We Repeat step 3.
+4. We repeat step 3.
 5. We calculate the Eigenvalue using \(det(\lambda I - C)\)
 
 Importantly our method converges if \(C = ||I_N - BA|| < 1\).
 
 {{< /info >}}
 
-We first calculate the inverse of the diaognal matrix
+We first calculate the inverse of the diagonal matrix
 
 $$
 B = D^{-1} =
@@ -1674,7 +1674,7 @@ $$
 
 Thus the eigenvalues are \(\lambda_1 = 0, \lambda_2 = -1/2, \lambda_3 = 1/2\).
 
-Further \(p(c_1) = ||C_1|| = 1_2 < 1\), thus Jacobi converges.
+Further \(p(c_1) = ||C_1||_2 < 1\), thus Jacobi converges.
 
 {{< /details >}}
 
@@ -1684,7 +1684,7 @@ Further \(p(c_1) = ||C_1|| = 1_2 < 1\), thus Jacobi converges.
 
 {{< info "Info" >}}
 
-To do lienar iteration with the **Gauß-Seidel method**
+To do linear iteration with the **Gauß-Seidel method**
 
 1. decompose our matrix \(A\) into
 $$
@@ -1692,7 +1692,7 @@ A = L + D + R
 $$
 2. Calculate the inverse \(B = (L + D)^{-1}\).
 3. The Iteration matrix is then \(C = I - BA\)
-4. We Repeat step 3.
+4. We repeat step 3.
 5. We calculate the Eigenvalue using \(det(\lambda I - C)\)
 
 Importantly our method converges if \(C = ||I_N - BA|| < 1\).
@@ -1800,7 +1800,7 @@ $$
 2x_3 = 0 \iff x_3 = 0
 $$
 
-Inserting this in the first equation we gwet \(x_1 = 4\).
+Inserting this in the first equation we get \(x_1 = 4\).
 
 
 {{< /details >}}
@@ -1816,7 +1816,7 @@ $$
 ||x||_A = \sqrt{x^Tx}
 $$
 
-its scalaproduct is
+its scalar product is
 
 $$
 x^TAy
@@ -1851,7 +1851,7 @@ d^{k+1} = w^k + p_k/p_k-1 d_k
 $$
 5. Go to Step 2
 
-Whereby \(B\) is an invertierable matrix called the **precondition** to solve \(Ax =b\) with \(BAx = Bb\), where B should be chosen so that \(BA\) condisiton is small.
+Whereby \(B\) is an invertible matrix called the **preconditioner** to solve \(Ax =b\) with \(BAx = Bb\), where B should be chosen so that the condition of \(BA\) is small.
 
 {{< /info >}}
 
@@ -1885,7 +1885,7 @@ This continues for two steps. After which it stops because of \(p_0 = 0\).
 
 ### Problem 16: Newton-Method
 
-Given the non-linear system of equations:
+Given the non-linear system of equationss:
 
 $$
 \mathbf{F}(\mathbf{x}) = \begin{pmatrix}
@@ -1951,7 +1951,7 @@ $$
 
 {{< info "Info" >}}
 
-The **newton-method** can be used to solve non-linear systems of equations..
+The **Newton method** can be used to solve non-linear systems of equations.
 
 1. Choose a starting value \(x^0\) and a tolerance \(\epsilon\)
 2. Solve \(f'(x^k)d^k = -f(x^k)\) you can use LR-Decomposition for this, then calculate \(x^{k+1} = x^k + d^k\)
@@ -1963,7 +1963,7 @@ $$
 x^{k+1} = x^k - Bf(x^k)
 $$
 
-this is called **simplified newton method**.
+this is called the **simplified Newton method**.
 
 The method is locally linear convergent if
 
@@ -2086,15 +2086,15 @@ Show that the solution to this interpolation problem is **unique**.
 
 {{< details "Solution a)" "false" >}}
 
-Assume: it exist \(P,Q \in \mathbb{P}_N\) which solves \(P(\xi) = f_n\) with \(P \neq Q\).
+Assume: there exist \(P,Q \in \mathbb{P}_N\) which solves \(P(\xi) = f_n\) with \(P \neq Q\).
 
 Then \(P-Q \in \mathbb{P}_N\) and \(P(\xi) - Q(\xi) = 0\).
 
-\(P - Q\) hat maximal N-roots in the complex numbers.
+\(P - Q\) has at most N roots in the complex numbers.
 
-But \(\xi_n\) for \(n=0,...,N\) are roots of \(P-Q\), these are N+1 roots, contraddiction.
+But \(\xi_n\) for \(n=0,...,N\) are roots of \(P-Q\), these are N+1 roots, contradiction.
 
-Hence \(P = Q\), there is only on poylnomial.
+Hence \(P = Q\), there is only one polynomial.
 
 {{< /details >}}
 
@@ -2123,7 +2123,7 @@ b) Extend the interpolation polynomial by including \((\xi_4, f_4) = (2, 1)\).
 
 {{< info "Info" >}}
 
-To calculate the **newton poylnomial**
+To calculate the **Newton polynomial**
 
 {{< rawhtml >}}
 <figure>
@@ -2197,7 +2197,7 @@ $$
 (ii) Smoothness:
 f_1(0) = 2 = f_2(0)
 f_1'(0) = 4 = f_2'(0)
-f_1'(0) = 6 \neq -6 = f_2''(0)
+f_1''(0) = 6 \neq -6 = f_2''(0)
 $$
 
 $$
@@ -2254,7 +2254,7 @@ is exact for polynomials \(P \in \mathbb{P}_2\).
 
 {{< details "Solution" "false" >}}
 
-The basis of \(\mathbb{P}_2\) is \(\{1, x, x^2\}\). Hence the condition of the task is fullfileld when its fullfileld for the basis.
+The basis of \(\mathbb{P}_2\) is \(\{1, x, x^2\}\). Hence the condition of the task is fulfilled when it is fulfilled for the basis.
 
 We get the following conditions
 
@@ -2262,7 +2262,7 @@ $$
 \begin{align}
 \int 1 dt &= [t]^{h}_{-h} = 2h =^{?} \sum w_n 1(\xi_n) = w_0 + w_1 + w_2 \\
 \int t dt &= [\frac{1}{2}t^2]^{h}_{-h} = 0 =^{?} \sum w_n t(\xi_n) = -\frac{h}{2} w_0 + \frac{h}{2}w_2\\
-\int t^2 dt &= [t]^{h}_{-h} = \frac{2}{3}h^3 =^{?} \sum w_n t^2(\xi_n) = \frac{h^2}{4}w_0 + \frac{h^2}{4}w_2\\
+\int t^2 dt &= [\frac{1}{3}t^3]^{h}_{-h} = \frac{2}{3}h^3 =^{?} \sum w_n t^2(\xi_n) = \frac{h^2}{4}w_0 + \frac{h^2}{4}w_2\\
 \end{align}
 $$
 
@@ -2375,7 +2375,7 @@ With that we have the inequality.
 
 {{< details "Solution d)" "false" >}}
 
-In the case of \(B = 2\) we don't need to save \(a_1 = 1\). Thus we have an extra bit that we can use for the floating number. Hence the adjucent number \(y = (m \pm B^{-L_m + 1})B^e\).
+In the case of \(B = 2\) we don't need to save \(a_1 = 1\). Thus we have an extra bit that we can use for the floating number. Hence the adjacent number \(y = (m \pm B^{-L_m + 1})B^e\).
 
 Then
 
@@ -2502,9 +2502,9 @@ $$
 $$
 
 (iii)
-This formula tells us, how good our interpolation polynomial is, the maximum is \((1 + \Lambda_N)\), where \(\Lambda_N\) is the lebesgue constant.
+This formula tells us, how good our interpolation polynomial is, the maximum is \((1 + \Lambda_N)\), where \(\Lambda_N\) is the Lebesgue constant.
 
-If we choose aquidistant roots, so is the lebesgue constant very big and the approximation is not useful. For Tschebyscheff roots, the lesbesgue constant is near its minima 1, and we get a useful approximation.
+If we choose equidistant roots, so is the Lebesgue constant very big and the approximation is not useful. For Tschebyscheff roots, the Lebesgue constant is near its minima 1, and we get a useful approximation.
 
 {{< /details >}}
 
@@ -2527,17 +2527,17 @@ for all polynomials \(g \in \mathbb{P}_{m-1}\), but not for one of degree \(m\).
 
 {{< details "Solution a)" "false" >}}
 
-A a quadrature formula \((b_k, c_k)\) has the order \(p\) if for all polynomials from degree \(\leq p-1\) the integral can be calculated exactly, whereby \(p\) is maximal.
+A quadrature formula \((b_k, c_k)\) has the order \(p\) if for all polynomials from degree \(\leq p-1\) the integral can be calculated exactly, whereby \(p\) is maximal.
 
 {{< /details >}}
 
 
 {{< details "Solution b)" "false" >}}
 
-The lagrange Polynomial \(L_n\) are determinted through the knots \(c_1, .., c_s\). For the order \(p \geq s\), follows with \(L_j(c_k) = \delta_{jk}\)
+The Lagrange polynomials \(L_j\) are determined through the nodes \(c_1, .., c_s\). For the order \(p \geq s\), follows with \(L_j(c_k) = \delta_{jk}\)
 
 $$
-\int_0^1 L_j(x) dx = \sum^s b_k L_j(ck) = b_j
+\int_0^1 L_j(x) dx = \sum^s b_k L_j(c_k) = b_j
 $$
 
 {{< /details >}}
@@ -2558,7 +2558,7 @@ $$
 \sum b_k f(c_k) = \sum b_k M(c_k)g(c_k) + \sum b_k r_k(c_k)
 $$
 
-And because \(p \geq s\) the last summands of both formulas are the same. Hence the polynomial inteprolcation calculates the exact integral.
+And because \(p \geq s\) the last summands of both formulas are the same. Hence the polynomial interpolation calculates the exact integral.
 
 From this follows that the order is exactly then \(m +s\) when
 
@@ -2621,7 +2621,7 @@ $$
 
 {{< details "Solution c)" "false" >}}
 
-Because \(Ax=b\) we can rwrite
+Because \(Ax=b\) we can rewrite
 
 $$
 x - \hat{x} = A^{-1}b - A^{-1}\hat{b}
@@ -2641,15 +2641,15 @@ $$
 
 For this approximation to be useful the error of \(\frac{||b - \hat{b}||}{||b||}\) needs to be small.
 
-If our condition number is small this approximation guarantees, that small errors in \(b\) lead to small innacuracies from \(x\).
-Is the condition number nig, so can even a small error lead to a big error in our solution, but it doesnt have to be, because the right side of the approximation is so loose.
+If our condition number is small this approximation guarantees, that small errors in \(b\) lead to small inaccuracies from \(x\).
+If the condition number is big, even a small error can lead to a big error in our solution, but it does not have to be, because the right side of the approximation is so loose.
 
 {{< /details >}}
 
 
 {{< details "Solution d)" "false" >}}
 
-Because \(e \neq 0\), is \(ee^T\) a Matrix with rang 1. Hence 0 is a eigenvalue with the multiplicity of \(N-1\).
+Because \(e \neq 0\), is \(ee^T\) a matrix with rank 1. Hence 0 is an eigenvalue with the multiplicity of \(N-1\).
 
 Next, \(Kern(ee^T) = span\{e\}^T\).
 
@@ -2677,7 +2677,7 @@ We have \(\phi(x) = \frac{1}{2}x^TAx - x^Tb\), which gets minimized by the CG-Al
 
 A necessary condition for the minima \(x^*\) is that \(\phi(x^*) = (Ax^* -b)^T = 0^T\). This condition is because of \(\phi''(x) = A\) symmetrical and positive definite also sufficient.
 
-Hence is \(x^*\) then the minima from \(\phi\), if \(x^*\) solves the LGS \(Ax = b\).
+Hence \(x^*\) is then the minimum of \(\phi\), if \(x^*\) solves the LGS \(Ax = b\).
 
 {{< /details >}}
 
@@ -2719,7 +2719,7 @@ $$
 
 {{< details "Solution b)" "false" >}}
 
-A choleky decomposition exists if and only if, the matrix **symmetrical** and **positive definite**(spd).
+A Cholesky decomposition exists if and only if the matrix is **symmetric** and **positive definite** (spd).
 
 $$
 \begin{pmatrix}
@@ -2763,9 +2763,9 @@ $$
 \(A^TAx = A^Tb\)
 
 (ii)
-Is the rang of \(A\) maximal so is \(A^TA\) symmetrical and positive definite and can thus be solves using the cholesky decomposition.
+If the rank of \(A\) is maximal, then \(A^TA\) is symmetric and positive definite and can thus be solved using the Cholesky decomposition.
 
-The cholesky deocmpositon needs \(1/2 MN^2\) operation, but because \(N=M\) and it is symmetrcial, we need \(1/6 N^3\) operations.
+The Cholesky decomposition needs \(1/2 MN^2\) operations, but because \(N=M\) and it is symmetric, we need \(1/6 N^3\) operations.
 
 (iii)
 Another algorithm we can use to solve the normal equation is the CG-Algorithm.
@@ -2787,13 +2787,13 @@ The cg-method is used to solve linear systems of equations of the form \(Ax=b\) 
 symmetrical and positive definite
 
 (b)
-\( \phi = 1/2x^Txx^Tb \)
+\( \Phi(x) = \frac{1}{2}x^TAx - x^Tb \)
 
 (c)
 Search direction
 
 (d)
-(\\phi'(\alpha_k) = 0\)
+\(\varphi'(\alpha_k) = 0\)
 
 (e)
 \(x^{k+1} = x^k + \alpha_kd^k\)
@@ -2870,7 +2870,7 @@ Q = \frac{1}{15}
 \end{pmatrix},
 \quad A =
 \begin{pmatrix} 1 & 1 \\ 2 & -3 \\ 2 & 4
-\end{pmatrix}0
+\end{pmatrix}
 .$$
 
 It holds that \(A=QR\), where you can use the fact that \(Q\) is an orthogonal matrix.
@@ -2937,15 +2937,15 @@ Q^T\tilde{b} = \frac{1}{15}
 \end{pmatrix}
 $$
 
-This is not solvable because the last entry is not \(0\), and in the LGS we have has a \(0\) there.
+This is not solvable, because the last entry is not \(0\), while the LGS has a \(0\) there.
 
 {{< /details >}}
 
 {{< details "Solution b)" "false" >}}
 
-See (a) for \(b\) the solution is \(x = (-1, 1)^T\).
+See (a): for \(b\) the solution is \(x = (-1, 1)^T\).
 
-For \(\tilde{b}\), the LGS might not be solvable but we can solve the corresponding least square problem. For that we solve
+For \(\tilde{b}\), the LGS might not be solvable but we can solve the corresponding least squares problem. For that we solve
 
 $$
 \left(
@@ -2963,9 +2963,9 @@ which is \(x^* = (-29/45, \ 19/15)^T\).
 
 {{< details "Solution c)" "false" >}}
 
-The residium for \(b\) is \(Ax -b = Q(Rx - Q^Tb) = 0\)
+The residual for \(b\) is \(Ax -b = Q(Rx - Q^Tb) = 0\)
 
-The residium for \(\tilde{b}\) is
+The residual for \(\tilde{b}\) is
 
 $$
 Ax - \tilde{b} = Q(R\tilde{x} - Q^T)\tilde{b} = \frac{2}{9} (2 \ -2 \ 1)^T
@@ -3069,7 +3069,7 @@ $$
 {{< /details >}}
 
 
-### Problem 32:  Quadraturformula
+### Problem 32: Quadrature formula
 
 (a) Let a quadrature formula with nodes \(c_k\) and weights \(b_k\), for \(k=1, \dots, s\), be given.
 (i) Give the definition of the order \(p\) of a quadrature formula.
@@ -3093,13 +3093,13 @@ $$
 A quadrature formula has exactly order \(p\) if and only if the integral of the interpolation polynomial is exactly the solution for all polynomials with degree less than \(p-1\), whereby \(p\) is the maximum.
 
 (ii)
-The general quadratur formula order condition is
+The general quadrature formula order condition is
 $$
 \frac{1}{q} = \sum_{k=1}^s b_k c_k^{q-1}
 $$
 a formula has the order p if this condition is fulfilled for p but not for \(q = p +1\).
 
-This means we have the following two coniditons
+This means we have the following two conditions
 $$
 \begin{align*}
 1 &= \sum^s b_k \\
@@ -3138,20 +3138,20 @@ $$
 \Gamma_p(x) = (0 \ v_0)^T + (1 \ v_1)^Tx + ... + (0 \ v_n)x^N
 $$
 
-The control points are the coefficients of \(p\) of the berstein polynomial \(p(x) = \sum_{n=0}^{N} b_n B_n^N(x)\).
+The control points are the coefficients of \(p\) of the Bernstein polynomial \(p(x) = \sum_{n=0}^{N} b_n B_n^N(x)\).
 
 {{< /details >}}
 
 {{< details "Solution e)" "false" >}}
 
 (i)
-The newton method solves zero point problems, thus \(F(x, y) := (x^2 + y^2 - 2, x^2 - y² -1)^T = 0\)
+The newton method solves zero point problems, thus \(F(x, y) := (x^2 + y^2 - 2, x^2 - y^2 - 1)^T = 0\)
 
 (ii)
 To calculate the first iteration \(x^1 = x^0 + \delta x\) we need to solve the LGS
 
 $$
-\delta x = -F'(1, -1)^{-1}F(-1, 1)^T
+\delta x = -F'(1, -1)^{-1}F(1, -1)^T
 $$
 
 The Jacobi Matrix of this is
@@ -3224,7 +3224,7 @@ An \(LR\)-decomposition \(PA = LR_A\) of \(A\) and a \(QR\)-decomposition \(C = 
 
 {{< details "Solution a)" "false" >}}
 
-For LR-Decomposition we need \(1/3 N^3\) operation. For QR-Decomposition we need \(2/3MN^2=2/3K^3\) operation.
+For LR-Decomposition we need \(1/3 N^3\) operations. For QR-Decomposition we need \(2/3MN^2=2/3K^3\) operation.
 
 {{< /details >}}
 
@@ -3246,7 +3246,7 @@ Hence
 
 1. Solve \(Q c = b_2 \iff c = Q^Tb_2\)
 2. Solve \(R x_2 = c\) using backward substitution
-3. Solve \(Rc = P(b_a - Bx_2)\) forward substitution
+3. Solve \(Rc = P(b_1 - Bx_2)\) forward substitution
 4. Solve \(L x_1 = c\) backwards substitution
 
 {{< /details >}}
@@ -3292,7 +3292,7 @@ $$
 C = QR \iff C^T = R_c^TQ^T
 $$
 
-Then solve (i) using the first decomposition and (ii) using the second decompsotion.
+Then solve (i) using the first decomposition and (ii) using the second decomposition.
 
 {{< /details >}}
 
@@ -3314,7 +3314,7 @@ The goal is to approximate \(\sqrt{a}\) for \(a > 1\).
 
 {{< details "Solution a)" "false" >}}
 
-The newton-method works as follows:
+The Newton method works as follows:
 
 $$
 x^{k+1} = x^k + d^k
@@ -3348,7 +3348,7 @@ In IEEE we have \(a = (1+m)2^e\) with \(0 \leq m \le 1\).
 
 If \(e\) is even, then \(a = (1+m)2^2k\), hence \(\sqrt{a} = \sqrt{(1+m)}2^k\), where \(m' \in (1, 2)\)
 
-If \(e\) is uneven, then \(a = (1+m)2^{2k+1}\), hence \(\sqrt{a} = \sqrt{(1+m)}2^{(2k+1)/2} = \sqrt{2(2+m)}2^{(2k)/2}\) where \(m' \in (2,4)\)
+If \(e\) is odd, then \(a = (1+m)2^{2k+1}\), hence \(\sqrt{a} = \sqrt{(1+m)}2^{(2k+1)/2} = \sqrt{2(2+m)}2^{(2k)/2}\) where \(m' \in (2,4)\)
 
 
 {{< /details >}}
@@ -3357,7 +3357,7 @@ If \(e\) is uneven, then \(a = (1+m)2^{2k+1}\), hence \(\sqrt{a} = \sqrt{(1+m)}2
 
 Because of \(x^2 = \pi^2 \cdot 10^{320} >  10^{308}\) we have an overflow.
 
-We can use the hint and \(\sqrt{x^2 +y^2} = x \sqrt{1 + \frac{y}{x}}^2\). Here we have no overflow, because
+We can use the hint and \(\sqrt{x^2 +y^2} = x \sqrt{1 + (\frac{y}{x})^2}\). Here we have no overflow, because
 
 $$
 0 \le (y/x)^2 \le e^2/\pi^2 10^{-20} \le eps/2
@@ -3437,7 +3437,7 @@ Let a quadrature formula \((b_k, c_k)_{k=1,\ldots,s}\) be given.
 
 {{< details "Solution a)" "false" >}}
 
-A quadraturformel has the order \(p\) then, when it can **exactly** integrate for all polynomial with degree \(\leq p-1\) and where \(p\) is maximal.
+A quadrature formula has the order \(p\) then, when it can **exactly** integrate for all polynomial with degree \(\leq p-1\) and where \(p\) is maximal.
 
 {{< /details >}}
 
@@ -3452,7 +3452,7 @@ $$
 
 {{< details "Solution c)" "false" >}}
 
-Trapezrule \((a-b)(f(a)-f(b))/2\).
+Trapezoidal rule \((a-b)(f(a)-f(b))/2\).
 
 {{< /details >}}
 
@@ -3476,7 +3476,7 @@ Briefly explain why the \(*\)-structure is achieved this way.
 
 {{< details "Solution a)" "false" >}}
 
-Linear least square problem:
+Linear least squares problem:
 
 $$
 min ||A(\alpha \ \ \beta \ \ \gamma)^T - b||_2
@@ -3540,15 +3540,15 @@ And because \(Qe^1 = e^1\) we have \(QAQ\) as in the task.
 
 \(l_n\) is a cubic interpolation spline with the roots \((x_n, y_n)\) with \(l_n'(a) = l_n(b) = 0\).
 
-And: \(s_n(x) = \sum y_n l_n(x_)\)
+And: \(s(x) = \sum y_n l_n(x)\)
 
 {{< /details >}}
 
 {{< details "Solution d)" "false" >}}
 
-The identity matrix because its eigenvaleus are 1 and the square root of 1 is 1.
+The identity matrix because its eigenvalues are 1 and the square root of 1 is 1.
 
-**Better Alternative:** All spd Matrices, because \(\lambda\) EV from A \(\iff\) \(\lambda^2\) EV from \(A^TA\) \(\iff\) \(\lambda = \sqrt{\lambda^2}\) Singular value from \(A\).
+**Better Alternative:** All spd matrices, because \(\lambda\) EV from A \(\iff\) \(\lambda^2\) EV from \(A^TA\) \(\iff\) \(\lambda = \sqrt{\lambda^2}\) Singular value from \(A\).
 
 {{< /details >}}
 
@@ -3573,7 +3573,7 @@ with unknown solution \(\mathbf{x}^* \in \mathbb{R}^N\) and \(y^* \in \mathbb{R}
 
 {{< details "Solution a)" "false" >}}
 
-Since the matrix is spd we can do a cholesky decomposition in \(A = LL^T\) with \(det(A) = det(L)det(L^T)\) cholesky takes \(1/6N^2\) operations and we can calculate the determinant by \(\prod l_{nn}\).
+Since the matrix is spd we can do a Cholesky decomposition in \(A = LL^T\) with \(det(A) = det(L)det(L^T)\) Cholesky takes \(1/6N^3\) operations and we can calculate the determinant by \(\prod l_{nn}\).
 
 {{< /details >}}
 
@@ -3601,12 +3601,12 @@ $$
 
 {{< details "Solution c)" "false" >}}
 
-The expensive part to calculate is \(v^TA^{-1}\), we thus want to calculate this efficiently by using the cholesky decomposition.
+The expensive part to calculate is \(v^TA^{-1}\), we thus want to calculate this efficiently by using the Cholesky decomposition.
 For this we define \(\hat{v} = v^TA^{-1}\) then \(v^TA^{-1} = v^TA^{-1} \iff A^Tv^TA^{-1} = v \iff A^T\hat{v} = v\). Then we can solve as follows
 
 1. \(L^ \hat{\hat{v}} = v\) forward substitution
 2. \(L^T \hat{v} = \hat{\hat{v}}\) backward substitution
-3. Calculate Scalarproduct of \(\hat{v}^Tb\) and \(\hat{v}^Tu\)
+3. Calculate scalar product of \(\hat{v}^Tb\) and \(\hat{v}^Tu\)
 
 This takes in total \(N^2 + 2N\) operations.
 
@@ -3631,7 +3631,7 @@ This means the matrix is then symmetrical if \(v = u\).
 
 Positive definite:
 
-The matrix is exactly then positive definite if a cholesky decomposition exists.
+The matrix is exactly then positive definite if a Cholesky decomposition exists.
 
 {{< /details >}}
 
@@ -3649,13 +3649,13 @@ Let \(p\) be the interpolation polynomial then the following needs to apply:
 1. \(p_{|x_{n-1};x_{n}} \in P\)
 2. \(p(x_n) = y_n\)
 
-We can display it using the lagrange base
+We can express it using the Lagrange basis
 
 $$
 p(x) = \sum f_n L_n
 $$
 
-the lagrange polynomial fulfills \(L_n(x_{nm}) = \delta_{nm}\)
+the Lagrange polynomial fulfills \(L_n(x_{nm}) = \delta_{nm}\)
 
 {{< /details >}}
 
@@ -3702,7 +3702,7 @@ $$
 
 {{< details "Solution b)" "false" >}}
 
-We never calculate the householder matrix \(Q\), instead we clauclate the househodler vector \(Qy = (I-2ww^T)y\), which takes \(2N\) operations, which consists of one scala product, one difference of vector and one vector vector product.
+We never calculate the Householder matrix \(Q\), instead we calculate the product \(Qy = (I-2ww^T)y\), which takes \(2N\) operations, which consists of one scalar product, one difference of vector and one vector vector product.
 
 {{< /details >}}
 
@@ -3724,7 +3724,7 @@ $$
 \end{cases}
 $$
 
-where \(a_1\) is the fist column of \(A\) and \(v = e^1\).
+where \(a_1\) is the first column of \(A\) and \(v = e^1\).
 
 {{< /details >}}
 
@@ -3763,7 +3763,7 @@ O(N^3)
 Addition + multiplication
 
 (d)
-Tridiagonalmatrix
+Tridiagonal matrix
 
 (e)
 \(H - \mu I_N= QR\)
@@ -3786,7 +3786,7 @@ doubling
 {{< /details >}}
 
 
-### Problem 42: Quadratur formula
+### Problem 42: Quadrature formula
 
 We consider quadrature formulas with weights and nodes \((b_k, c_k)_{k=1,\ldots,s}\), where the nodes are pairwise distinct.
 
@@ -3808,7 +3808,7 @@ $$
 
 {{< details "Solution b)" "false" >}}
 
-A quadrature formula has then order p if it integrates all polynomial with degree \(\leq p-1\) exactly where p is maximal.
+A quadrature formula has then order p if it integrates all polynomials of degree \(\leq p-1\) exactly where p is maximal.
 
 We can then write our quadrature formula as
 
@@ -3852,9 +3852,9 @@ Formulate a conjecture as to whether the sequence of calculated approximations \
 
 One can see that \(g_{n} \to 0\) for \( n \to \infty\)
 
-Because of that the inner root over times goes towards 4. Because of that subtracts two values which have enarly the identical norm i.e. 2 -2.
+Because of that the inner root over times goes towards 4. Because of that subtracts two values which have nearly the identical norm i.e. 2 -2.
 
-Hence we have a problem, the significant digits of the mantisse are destroyed while the lesser important ones which are subject to rounding errors dominate.
+Hence we have a problem, the significant digits of the mantissa are destroyed while the lesser important ones which are subject to rounding errors dominate.
 
 A better formula would be \(g_{2n} = \frac{g_n}{\sqrt{2 + \sqrt{4 - g_n^2}}}\)
 
@@ -3870,7 +3870,7 @@ $$
 and
 
 $$
-f'(x)d_k ) = - f(x)
+f'(x^k) d^k = -f(x^k)
 $$
 
 In the simple newton method we instead do
@@ -3881,7 +3881,7 @@ $$
 
 where \(A \approx f'(x_0)\).
 
-In the simple newton method we only need calculate once the derivative i.e. the jacobi matrix and we only need once to decompose it. We still need to solve every step a LGS. But it only converges locally linearly isnetad of quardtaic.
+In the simple newton method we only need calculate once the derivative i.e. the Jacobian matrix and we only need once to decompose it. We still need to solve an LGS in every step. But it only converges locally linearly instead of quadratically.
 
 
 {{< /details >}}
@@ -3925,7 +3925,7 @@ $$
 {{< /details >}}
 
 
-### Problem 44: Choleksy and LR
+### Problem 44: Cholesky and LR
 
 Given:
 $$A_{\alpha,\beta} = \begin{pmatrix} 2 & \alpha & 1 \\ \beta & 4 & 0 \\ 1 & 0 & 2 \end{pmatrix}, \quad \alpha, \beta \in \mathbb{R}, \quad \mathbf{b} = \begin{pmatrix} 3 \\ 4 \\ 5 \end{pmatrix}$$
@@ -3937,7 +3937,7 @@ b) For \(\alpha = 1, \beta = 4\), calculate the \(LR\)-decomposition of \(A_{1,4
 
 {{< details "Solution a)" "false" >}}
 
-For a cholesky matrix to exist it need to be symmetrical and positive definite. It is symmetrical when \(\alpha = \beta\).
+For a Cholesky decomposition to exist, the matrix needs to be symmetric and positive definite. It is symmetrical when \(\alpha = \beta\).
 
 For positive definite we calculate the determinant of the main minors
 
@@ -3991,7 +3991,7 @@ The LR-decomposition yields \(PA=LR\) with a permutation matrix \(P\). This can,
 False, you flip the sign of a column in Q and the corresponding row in R, the product QR remains unchanged.
 
 (c)
-False, its exactly the opposite.
+False, it is exactly the opposite.
 
 (d)
 True
@@ -3999,7 +3999,7 @@ True
 {{< /details >}}
 
 
-### Problem 46: Least Square Problem
+### Problem 46: Least Squares Problem
 
 Given are the 5 pairs of values:
 $$
@@ -4033,7 +4033,7 @@ $$
 A =
 \begin{pmatrix}
 -1 & 1 \\
-\pi & 1 \\
+\tau & 1 \\
 1 & 1 \\
 2 & 1 \\
 4 & 1
@@ -4054,8 +4054,8 @@ We solve \(A^TAx = A^Tb\), hence
 
 $$
 \begin{pmatrix}
-22 + \pi & 6 + \pi \\
-6 + \pi & 5
+22 + \tau^2 & 6 + \tau \\
+6 + \tau & 5
 \end{pmatrix}
 \begin{pmatrix}
 1 \\
@@ -4067,7 +4067,7 @@ b
 \end{pmatrix}
 $$
 
-which is \(\pi \in \{0, 1/4\}\).
+which is \(\tau \in \{0, 1/4\}\).
 
 {{< /details >}}
 
@@ -4115,7 +4115,7 @@ Given the function \(f(t) = \sin(\pi t)\) and the support points \(t_0 = -2, t_1
 
 {{< details "Solution" "false" >}}
 
-The splines needs to fulfill
+The spline needs to fulfill
 
 $$
 p(x_n) = y_n, \quad p_{|x_n; x_{n+1}}
@@ -4217,7 +4217,7 @@ $$
 We continue
 
 $$
-Q_1 = I - 2\frac{ww^T}{|ww^T|} = I - \frac{3}{4} ww^T =
+Q_2 = I - 2\frac{ww^T}{|ww^T|} = I - \frac{3}{4} ww^T =
 \begin{pmatrix}
 -1/3 & 2\sqrt{2}/3 \\
 2\sqrt{2}/3 & 1/3
@@ -4321,7 +4321,7 @@ R =
 \end{pmatrix}
 $$
 
-And such a LR-decomposition exist if and only if main minors are ivnertible/regular, this is then the case when the determinant is non zero. Hence
+And such an LR-decomposition exists if and only if the leading principal minors are invertible (regular), this is then the case when the determinant is non zero. Hence
 
 $$
 det_1(A) = \alpha , \quad det_2(A) = \alpha \delta - \beta \gamma
@@ -4379,15 +4379,15 @@ $$
 DF(x^k) d^k = -F(x^k)
 $$
 
-To calculate this efficiently, instead of caculatign the inverse of the matrix we use an LGS.
+To calculate this efficiently, instead of calculating the inverse of the matrix we solve an LGS.
 
 {{< /details >}}
 
 {{< details "Solution d)" "false" >}}
 
-The Problem: For very big x are the terms nearly identical big, as such it comes to destruction.
+The problem: for very large x the terms are nearly identical and large, so cancellation occurs.
 
-To solve this we need to avoid subtracing two nmumbers that are nearly identical big
+To solve this we need to avoid subtracting two numbers that are nearly identical and large
 
 $$
 \sqrt{x^2+1} - x = \left(\sqrt{x^2+1} - x\right) \frac{\sqrt{x^2+1} + x}{\sqrt{x^2+1} + x} = \frac{(x^2+1) - x^2}{\sqrt{x^2+1} + x} = \frac{1}{\sqrt{x^2+1} + x}
@@ -4398,17 +4398,17 @@ $$
 {{< details "Solution e)" "false" >}}
 
 Advantages:
-- Less requirement, choelsky needs spd.
+- Fewer requirements: Cholesky needs spd.
 
 Disadvantages:
-- LR Decomposition takes more operation i.e. more expensiver.
+- LR decomposition takes more operations, i.e. it is more expensive.
 
 {{< /details >}}
 
 {{< details "Solution f)" "false" >}}
 
 (i)
-in the inverse iteration we get one eigenvalue and its eigenvector. In QR-iteration we get the entire spectrum i.e. all eigenvalues in from of a matrix.
+in the inverse iteration we get one eigenvalue and its eigenvector. In QR-iteration we get the entire spectrum, i.e. all eigenvalues in the form of a matrix.
 
 (ii)
 We start with \(e^N\), that is the N-th unit vector.
@@ -4462,7 +4462,7 @@ w^1 =
 \end{pmatrix}
 $$
 
-Further \(|w_1|^2_2 = 24\), hence we become the householder matrix
+Further \(|w_1|^2_2 = 24\), hence we obtain the Householder matrix
 
 $$
 Q = I - 2 \frac{ww^T}{w^Tw} = I- \frac{1}{12}
@@ -4479,7 +4479,7 @@ Q = I - 2 \frac{ww^T}{w^Tw} = I- \frac{1}{12}
 \end{pmatrix}
 $$
 
-We apply the householder matrix
+We apply the Householder matrix
 
 $$
 Q_1 \cdot A =
@@ -4509,7 +4509,7 @@ w^2 =
 \end{pmatrix}
 $$
 
-Further \(|w^2|^2_2 = 80\). We get the second housholder matrix
+Further \(|w^2|^2_2 = 80\). We get the second Householder matrix
 
 $$
 \hat{Q}_2 = I - 2 \frac{ww^T}{w^Tw} = I- \frac{1}{40}
@@ -4555,28 +4555,28 @@ $$
 
 {{< details "Solution b)" "false" >}}
 
-The linear least square/curve fitting problem is defined as
+The linear least squares/curve fitting problem is defined as
 
 $$
 \min_x \ |Ax - b|_2
 $$
 
-This problem is then exact solvable when A has full rank. In our case, since the columns are linear independent this is the case and the problem has one unique solution.
+This problem is then exactly solvable when A has full rank. In our case, since the columns are linearly independent this is the case and the problem has one unique solution.
 
 {{< /details >}}
 
 {{< details "Solution c)" "false" >}}
 
-From the lecture we know that the normal equation solves a linear least square problem
+From the lecture we know that the normal equation solves a linear least squares problem
 
 $$
-A^TAb = A^Tb
+A^TAx = A^Tb
 $$
 
 We can now use the QR-decomposition, by inserting them in our equation
 
 $$
-(QR)^T(QR)b = R^TQ^TQRb = R^TRb = A^Tb
+(QR)^T(QR)x = R^TQ^TQRx = R^TRx = A^Tb
 $$
 
 which can be solved using forward and backward substitution.
@@ -4660,7 +4660,7 @@ Because the polynomial has n-th degree, it is uniquely determined by n-points, h
 {{< /details >}}
 
 
-### Problem 53: Quadratur
+### Problem 53: Quadrature
 
 
 We consider the interval \(I = [a, b]\) for \(a, b \in \mathbb{R}\) and \(a < b\).
@@ -4691,7 +4691,7 @@ $$\left| \int_a^b f(t) \, dt - Q(f) \right| \leq \frac{b-a}{2} h \sup_{t \in [a,
 Recall:
 
 $$
-Q_T(f) \sum_\xi w_\xi f(\xi)
+Q_T(f) = \sum_\xi w_\xi f(\xi)
 $$
 
 For the quadrature to be exact, the following needs to be true
@@ -4700,7 +4700,7 @@ $$
 \forall P \in \mathbb{P}_1 : \int_a^b P(x) dx = Q_T(P)
 $$
 
-We can show that, by showing it for the monom base \(1, x  \in \mathbb{P}_1\)
+We can show that, by showing it for the monomial basis \(1, x  \in \mathbb{P}_1\)
 
 $$
 \int^b_a 1 dx = [x]^b_a = b - a = \frac{b - a}{2} (1 + 1) = Q_T(1)
@@ -4726,7 +4726,7 @@ $$
 {{< details "Solution b)" "false" >}}
 
 (i)
-We do a taylor development for \(f\) with \(t_n \in [\xi_{n-1}, \xi_n]\)
+We do a Taylor expansion for \(f\) with \(t_n \in [\xi_{n-1}, \xi_n]\)
 
 $$
 f(t) = f(\xi_n) +  f'(t_n)(t - \xi_n)
@@ -4753,10 +4753,10 @@ $$
 
 Explanations:
 - From Line 1 to 2: Split the integral over \([a,b]\) into the sum of the integrals on the subintervals \([\xi_{n−1}, \xi_n]\).
-- From Line 2 to 3: Then group each subinterval's integral with the corresponding right-endpoint rectangle \(hf(\xi_n))\).
-- From Line 3 to 4: Insert the taylor development
+- From Line 2 to 3: Then group each subinterval's integral with the corresponding right-endpoint rectangle \(hf(\xi_n)\).
+- From Line 3 to 4: Insert the Taylor expansion
 - From Line 4 to 7: Integrate the summands independent
-- From Line 7 to 8: \(hf(\xi)\) cancels each other out.
+- From Line 7 to 8: \(hf(\xi_n)\) cancel each other out.
 - From Line 8 to 9: Replace one \(h\) by its definition, pull the other before the sum.
 
 
@@ -4803,7 +4803,7 @@ $$
 x^{k+1} = x^k + B(b-Ax^k)
 $$
 
-where \(x^k\) the iterative is of the method.
+where \(x^k\) is the iterate of the method.
 
 
 **Alternative:**
@@ -4826,7 +4826,7 @@ where \(x^k\) the iterative is of the method.
 
 {{< details "Solution b)" "false" >}}
 
-From the Lecture we know a generel linear iteration method converges with start vector \(x^0\) when \(p(I - BA) \le 1\).
+From the lecture we know a general linear iteration method converges with start vector \(x^0\) when \(p(I - BA) \le 1\).
 
 (i)
 For Jacobi-Method we have \(B = D^{-1}\) and hence
@@ -4861,7 +4861,7 @@ This means for the method to converge \(|\lambda_{1,2}| < 1\) needs to be true, 
 
 
 (ii)
-For Gauß-Seidel-Method we have \(B = (L + D)^{-1}\) and hence
+For the Gauß-Seidel method we have \(B = (L + D)^{-1}\) and hence
 
 $$
 B =
@@ -4905,7 +4905,7 @@ This means for the method to converge \(|\lambda_{1,2}| < 1\) needs to be true, 
 {{< addspace height="100px" >}}
 
 
-## Problems with Non-Confirmed Solution
+## Problems with Unconfirmed Solutions
 
 
 ### Problem 55: Iterations method
@@ -4927,14 +4927,14 @@ b =
 \end{pmatrix}
 $$
 
-a) Give step for step the algorithm for the Geis-Seidel iteration algorithm.
+a) Give step by step the algorithm for the Gauss-Seidel iteration algorithm.
 
 
 {{< details "Solution a)" "false" >}}
 
 0. \(A = L + D + R\) with \(B = L + D\)
 1. Choose \(\epsilon, x_0\)
-2. For as long \(||r^k|| < \epsilon ||b||\)
+2. As long as \(||r^k|| < \epsilon ||b||\)
 3. Calculate
 $$
 Bc^k = r^k
@@ -4992,7 +4992,7 @@ Addition: Smallest positive number in general \(B^{e_{min} - 1}\)
 
 {{< details "Solution c)" "false" >}}
 
-A givens rotations looks like this
+A Givens rotation looks like this
 
 $$
 \begin{pmatrix}
@@ -5065,7 +5065,7 @@ $$L = \begin{pmatrix} 1 & 0 & 0 \\ 1 & 1 & 0 \\ \frac{1}{4} & 0 & 1 \end{pmatrix
 
 {{< details "Solution a)" "false" >}}
 
-Choleksy exist if spd, it is symmetrical when \(\alpha = \beta\).
+A Cholesky decomposition exists if A is spd. It is symmetric when \(\alpha = \beta\).
 
 And positive definite if \(\alpha < \sqrt{6}\)
 
@@ -5128,7 +5128,7 @@ We consider the \(QR\)-algorithm with variable shift for the simultaneous comput
 
 {{< details "Solution a)" "false" >}}
 
-We transform \(A\) first into its Hessenbergform. The algorithm then takes \(O(N^3)\).
+We transform \(A\) first into its Hessenberg form. The algorithm then takes \(O(N^3)\).
 
 {{< /details >}}
 
@@ -5152,13 +5152,13 @@ $$
 A_{k+1} = RQ + \mu I = Q^T(R + \mu)Q_k + \mu I = Q^TAQ
 $$
 
-Thus we do in every step a orthogonal transformation, which leave eigenvalues intact.
+Thus we perform an orthogonal transformation in every step, which leaves the eigenvalues intact.
 
 {{< /details >}}
 
 {{< details "Solution d)" "false" >}}
 
-Its faster.
+It is faster.
 
 {{< /details >}}
 
@@ -5197,7 +5197,7 @@ $$
 
 {{< details "Solution a)" "false" >}}
 
-We want to find a polynomial for that is
+We want to find a polynomial \(p\) such that
 
 $$
 p(x_n) = f_n
@@ -5281,7 +5281,7 @@ $$
 \frac{1}{q} = \sum c^{q-1}b_k
 $$
 
-where \(q = p + 1\) with \(p\) the maixmal order.
+where \(q = p + 1\) with \(p\) the maximal order.
 
 {{< /details >}}
 
@@ -5303,11 +5303,11 @@ Has a better error.
 
 Let \(Ax = b\) a LGS with \(A \in \mathbb{R}^{n \times n}\) regular and \(b \in \mathbb{R}^{n}\).
 
-Let \(B \sim A^{-1}\) a pre-condition to \(A\). What is the iterations method of a LGS with pre condiiton.
+Let \(B \approx A^{-1}\) be a preconditioner for \(A\). What is the iteration method for an LGS with a preconditioner?
 
 {{< details "Solution" "false" >}}
 
-Our LGS with pre condition is \(BA = Bb\) adn the iteration method
+Our preconditioned LGS is \(BA = Bb\) and the iteration method is
 
 $$
 x^{k+1} = x^k + B(b - Ax^k)
@@ -5370,7 +5370,7 @@ det(\lambda I_n - C) = det(
 )
 $$
 
-We have \(\lambda_1 = 0, \lambda_{2,3} \pm \frac{1}{\sqrt{6}}\), which are all smaller as \(1\), thus it converges.
+We have \(\lambda_1 = 0, \lambda_{2,3} \pm \frac{1}{\sqrt{6}}\), which are all smaller than \(1\), thus it converges.
 
 {{< /details >}}
 
@@ -5390,7 +5390,7 @@ $$
 
 {{< /details >}}
 
-What is least quare problem?
+What is the least squares problem?
 
 {{< details "Solution" "false" >}}
 
@@ -5400,7 +5400,7 @@ $$
 Search \ x \in \mathbb{R}^n \ with \ |Ax - b|_2 = min!
 $$
 
-We do this when we cant solve \(Ax = b\) directly and thus instead solve it approximately.
+We do this when we can't solve \(Ax = b\) directly and thus instead solve it approximately.
 
 {{< /details >}}
 
@@ -5414,7 +5414,7 @@ $$
 A^TAx = A^Tb
 $$
 
-we get this by taking our least square problem to the power of two.
+we get this by squaring our least squares problem.
 
 {{< /details >}}
 
@@ -5423,7 +5423,7 @@ How can we solve the normal equation?
 
 {{< details "Solution" "false" >}}
 
-We can use the singular decomposition.
+We can use the singular value decomposition.
 
 $$
 A^TA = V \Sigma U^T
@@ -5434,7 +5434,7 @@ $$
 
 ### Problem 62
 
-1. What is the **Raleigh-Constant** ?<D-lt>
+1. What is the **Rayleigh quotient**?
 
 {{< details "Solution" "false" >}}
 
@@ -5446,11 +5446,11 @@ $$
 
 it approximates eigenvalues.
 
-We can use it as startvalue in inverse iteration with shift.
+We can use it as a start value in inverse iteration with shift.
 
 {{< /details >}}
 
-2. What is the **Kylov method**?
+2. What is the **Krylov method**?
 
 {{< details "Solution" "false" >}}
 
@@ -5458,17 +5458,17 @@ Also known as **cg** method. It is an iterative method to solve sparse LGS.
 
 {{< /details >}}
 
-3. What is a **matrixnorm**?
+3. What is a **matrix norm**?
 
 {{< details "Solution" "false" >}}
 
-We have defined the associated matrixnorm as
+We have defined the associated matrix norm as
 
 $$
 ||X||_A = \sup{x \neq 0} \frac{ ||xX||_A}{||x||}
 $$
 
-A norm is general has three attributes
+A norm in general has three properties
 
 1. Positive definite $$||A|| > 0$$
 2. Triangle inequality $$||AB|| > ||A||||B||$$
@@ -5501,7 +5501,7 @@ $$
 
 {{< details "Solution" "false" >}}
 
-If we subtract two numbers from wach other which are nearly identical the most significant digits will become 0, while the least significant digits will counts, this leads to a result that is very inaccurate, the number explodes in size.
+If we subtract two numbers from each other which are nearly identical the most significant digits will become 0, while the least significant digits will count, this leads to a result that is very inaccurate, the number explodes in size.
 
 {{< /details >}}
 
@@ -5538,7 +5538,7 @@ $$
 
 {{< /details >}}
 
-7. What is the lagrange basis? And why are the solution always unique?
+7. What is the Lagrange basis? And why are the solution always unique?
 
 {{< details "Solution" "false" >}}
 
@@ -5546,7 +5546,7 @@ $$
 P(x) = \sum f_n L_n (x), \quad L_n = \prod_{n \neq m} \frac{x  - x_n}{x_n - x_m}
 $$
 
-They are always 0, except where the roots are, there they are 1, we multiply that than with the function value at that place.
+They are always 0, except at their own node, where they are 1. We then multiply that with the function value at that node.
 
 
 Suppose there are **two** polynomials ( p(x) ) and ( q(x) ) of degree ≤ n that both satisfy
@@ -5575,7 +5575,7 @@ Therefore, ( r(x) ) must be the **zero polynomial**, i.e. ( p(x) = q(x) ).
 
 {{< details "Solution" "false" >}}
 
-1. Newton-method: to solve non linear problems.
+1. Newton method: to solve non-linear problems.
 2. Jacobi, Gauß-Seidel method: To solve linear problems.
 
 {{< /details >}}
@@ -5584,14 +5584,14 @@ Therefore, ( r(x) ) must be the **zero polynomial**, i.e. ( p(x) = q(x) ).
 
 {{< details "Solution" "false" >}}
 
-We do it, because the convergence speed it bettert han cholesky but it has more requriemenst. Can be used to solve LGS or to determine eigenvalues like this
+We do it because its convergence speed is better than that of Cholesky, but it has more requirements. Can be used to solve LGS or to determine eigenvalues like this
 
 $$
 A_k = QR
-A_{k+1} RQ
+A_{k+1} = RQ
 $$
 
-We can speed up convergence speed, by starting with an hessian matrix and a shift. To get the hessenbergform we do
+We can speed up convergence speed, by starting with a Hessenberg matrix and a shift. To get the Hessenberg form we do
 
 $$
 H = Q^TAQ
@@ -5606,7 +5606,7 @@ What is the Tikhonov Regularization? How can it be solved?
 
 {{< details "Solution" "false" >}}
 
-When we have a least square problem \(|Ax - b| = min!\), we cab have the problem that \(A\) has bad condition, which leads to an increase of errors in the solution.
+When we have a least square problem \(|Ax - b| = min!\), we can have the problem that \(A\) has bad condition, which leads to an increase of errors in the solution.
 To solve this we can use the Tikhonov Regularization, the problem is then formulated as
 
 $$
@@ -5620,7 +5620,7 @@ x = (A^TA + \alpha I_n)^{-1}A^Tb
 $$
 
 When choosing \(\alpha\) keep in mind:
-- The bigger \(\alpha\), the bigger the approximations error.
+- The bigger \(\alpha\), the bigger the approximation error.
 - The smaller \(\alpha\), the bigger the conditioning error.
 
 {{< /details >}}
@@ -5648,12 +5648,12 @@ $$
 Q(f) = \sum w_x f(x)
 $$
 
-They ared use to numericaly solve integrals.
+They are used to numerically solve integrals.
 
 {{< /details >}}
 
 
-What is the QR-Iteration? How does it work? What do we need to do that QR_iteration gives the same result as the ivnerse iteraiton with shift? What can we do to increase the speed of QR-iteration?
+What is the QR-Iteration? How does it work? What do we need to do so that the QR iteration gives the same result as the inverse iteration with shift? What can we do to increase the speed of QR-iteration?
 
 {{< details "Solution" "false" >}}
 
@@ -5669,7 +5669,7 @@ $$
 
 In inverse shift choose \(v = e^N\).
 
-To increase the speed we transform our matrix \(A\) into hessenbergfrom using \(H = Q^TAQ\).
+To increase the speed we transform our matrix \(A\) into Hessenberg form using \(H = Q^TAQ\).
 
 {{< /details >}}
 
@@ -5699,7 +5699,7 @@ The identity matrix is a preconditioning matrix.
 {{< /details >}}
 
 
-What are Kylov-methods? What are they used for?
+What are Krylov methods? What are they used for?
 
 {{< details "Solution" "false" >}}
 
@@ -5707,12 +5707,12 @@ Examples include:
 - CG-method
 - GMRES-method
 
-They are used to so solve iterative LGS.
+They are used to solve iterative LGS.
 
 {{< /details >}}
 
 
-How does a QR decomposition work? How is a householder transformation defined? What is another method to do the decomposition? What is the advantage of Givens compared to householder? What is the computation complexity of QR? What is the advnatage if A is tridiagonal(hessenberg)?
+How does a QR decomposition work? How is a Householder transformation defined? What is another method to do the decomposition? What is the advantage of Givens compared to householder? What is the computation complexity of QR? What is the advantage if A is tridiagonal (Hessenberg)?
 
 {{< details "Solution" "false" >}}
 
@@ -5722,8 +5722,8 @@ $$
 A = QR
 $$
 
-with \(Q\) and orthogonal matrix and \(R\) upper triangular matrix.
-We determine \(Q\) with the help of householder transformation and
+with \(Q\) an orthogonal matrix and \(R\) upper triangular matrix.
+We determine \(Q\) with the help of Householder transformations and
 
 $$
 R = Q_N ... Q_2 Q_1 A
@@ -5735,13 +5735,13 @@ $$
 Q = Q_1 Q_2 ... Q_N
 $$
 
-A householder transformation is defined as follows
+A Householder transformation is defined as follows
 
 $$
-Q = I - 2\frac{ww}{w^Tw}
+Q = I - 2\frac{ww^T}{w^Tw}
 $$
 
-We can also use givens-rotations
+We can also use Givens rotations
 
 $$
 \begin{pmatrix}
@@ -5750,22 +5750,22 @@ c & s \\
 \end{pmatrix}, \quad c^2 + s^2 = 1
 $$
 
-Givens is better in spare matrices. needs fewer operations.
+Givens rotations are better for sparse matrices, as they need fewer operations.
 
-Computational complexit is \(\frac{4}{3}N^3\).
+Computational complexity is \(\frac{4}{3}N^3\).
 
 If the matrix is tridiagonal we can calculate the QR-decomposition in N operations.
 
 {{< /details >}}
 
 
-Given a integral with a range of \(|b-a| >> 1\), how can this be approximated with a quadrature formuka? How does it formula look like? How does the error look when we double the number of roots? Which qudrature formula is the error otpimal?
+Given an integral over a large range \(|b-a| \gg 1\), how can it be approximated with a quadrature formula? What does the formula look like? How does the error look when we double the number of roots? Which quadrature formula gives the optimal error?
 
 {{< details "Solution" "false" >}}
 
-We use a summed quadrature formula. H
+We use a summed quadrature formula.
 
-The formula for the summed quardture formula is
+The formula for the summed quadrature formula is
 
 $$
 I_N(f) h \sum_{m = 1} \sum_{n = 1} w_n f(\phi_m(\xi_n))
@@ -5778,11 +5778,11 @@ The Gauß quadrature is optimal.
 {{< /details >}}
 
 
-What happens during the lagrange format in polynomialinterpolation with äquidistant roots? How can we calculate a interpolationpolynomial? What is the name of the algorithm with which we calculate it?
+What happens when the Lagrange form is used in polynomial interpolation with equidistant roots? How can we calculate an interpolation polynomial? What is the name of the algorithm with which we calculate it?
 
 {{< details "Solution" "false" >}}
 
-The condition with äquidistant roots is bad, and with that also the condition of the interpolation polynomial.
+The condition with equidistant roots is bad, and with that also the condition of the interpolation polynomial.
 
 Newton-method.
 
@@ -5791,7 +5791,7 @@ Neville Scheme.
 {{< /details >}}
 
 
-Given the non-linear system of equation
+Given the non-linear system of equations
 
 $$
 -u^2  +v + 1 = 0, \quad uv = 0
@@ -5799,7 +5799,7 @@ $$
 
 (i) determine the exact solution
 (ii) do the first step of the newton method on the start value \((u_0, v_0 = (\pm \epsilon, 0)^T\)
-(iii) discuss the choosens tart value.
+(iii) discuss the chosen start value.
 
 {{< details "Solution" "false" >}}
 
@@ -5843,7 +5843,7 @@ $$
 from this we get \(X = (u, v) = (\pm \frac{1}{2}(1/\epsilon - \epsilon), 0)\).
 
 (iii)
-start value was badly chosen, because we are in two separate convergent ranges, for \(\epsilon \to 0\) is the jacobi matrix not regular anymore and thus we cannot continue the method.
+start value was badly chosen, because we are in two separate convergent ranges, for \(\epsilon \to 0\) the Jacobian matrix is not regular anymore and thus we cannot continue the method.
 
 {{< /details >}}
 

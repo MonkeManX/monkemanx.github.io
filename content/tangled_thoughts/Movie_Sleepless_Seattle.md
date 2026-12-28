@@ -2,6 +2,7 @@
 title: Sleepless in Seattle (1993)
 date: 2025-02-12 21:00:00
 tags: ["Movie"]
+aliases: ["/tangled_thoughts/movie_sleepless_seatle/"]
 ---
 
 {{< thought_image image="/attachments/sleepless_seattle.png" >}}

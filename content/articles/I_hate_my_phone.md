@@ -51,7 +51,7 @@ We become distracted from wholeheartedly embracing an activity and instead run o
 Let's think about why people take photos. The most common response is probably something like: *I want to preserve this beautiful moment so I can look at it later.* But this is problematic on multiple levels.
 1. As already described, only the present truly exists. We are trading the nonexistent future for the existing present. When we are not wholeheartedly present and instead think about future plans, we are not really living in the present.
 2. This mentality of preservation contains the idea of capturing a moment and somehow eternalizing it. But this is fundamentally at odds with the fact that everything is constantly changing. Reality never remains fixed. By these little acts of preservation, we reinforce the illusion that things can remain unchanged. This can lead to nostalgia for the past, even though the past no longer exists.
-3. it also undermines the future present. When that future moment finally arrives, instead of focusing on the present, we may find ourselves focused on the past and trying to recreate or remember something that has already passed.
+3. It also undermines the future present. When that future moment finally arrives, instead of focusing on the present, we may find ourselves focused on the past and trying to recreate or remember something that has already passed.
 
 {{< img src="/attachments/phones/160526_TRA_004_xgaplus.jpg" width="70%" >}}
 

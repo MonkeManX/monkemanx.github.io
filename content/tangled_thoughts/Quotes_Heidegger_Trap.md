@@ -29,4 +29,4 @@ tags: ["Quotes", "Philosophy"]
 >
 > And nature is more complicated than having just a single framing.
 >
-> ~ Philosophize This! Epsiode: 214
+> ~ Philosophize This! Episode: 214

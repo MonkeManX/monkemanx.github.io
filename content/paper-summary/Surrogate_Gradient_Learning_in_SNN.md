@@ -1,7 +1,7 @@
 ---
 title: 'Surrogate Gradient Learning in Spiking Neural Networks'
 date: 2025-10-10 11:00:00
-tags: ["paper-summary", "Neuromorphic"]
+tags: ["Paper-Summary", "Neuromorphic"]
 ---
 
 **Paper Title:** Surrogate Gradient Learning in Spiking Neural Networks

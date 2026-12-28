@@ -2,7 +2,7 @@
 title: 'My Homelab Part 11: Backup'
 updated: 2024-01-29 09:11:57Z
 date: 2024-01-27 11:33:02Z
-tags: ["homelab"]
+tags: ["Homelab"]
 ---
 
 It goes without saying that backups are crucial. If you aim to preserve your data for the future, proper backup practices are a necessity. The golden rule of backing up is the 3-2-1 rule, which advises having three copies of your data, on two different media, with one copy off-site.
@@ -37,7 +37,7 @@ rsync -r /origin/ /target
 
 Keep in mind that rsync is slower than a simple move or clone command because it checks every file. For the initial backup, it's recommended to use the cloning command.
 
-To regularly back up my home folder, I use cron(see "My Homelab Part 0: Prologue"), which allows me to schedule commands. To do that, start crontab with:
+To regularly back up my home folder, I use cron (see "My Homelab Part 0: Prologue"), which allows me to schedule commands. To do that, start crontab with:
 ```sh
 crontab -e
 ```
@@ -65,5 +65,5 @@ That's it, and always remember, backups are crucial.
 
 ## Off-Site Backups
 
-In the beginning I talked about the 3-2-1 backup rule, one part of this is to have a backup offsite. Which I didn't quite address in this post, one way to achieve that is by placing your server not inside the house you live, this could be in the home of your parents or a friend. Another way could be to rent a server, and use synthing again there to sync your data between your rented server and your home server.
+In the beginning I talked about the 3-2-1 backup rule, one part of this is to have a backup offsite. Which I didn't quite address in this post, one way to achieve that is by placing your server outside the house you live in, for example in the home of your parents or a friend. Another way could be to rent a server, and use Syncthing again there to sync your data between your rented server and your home server.
 

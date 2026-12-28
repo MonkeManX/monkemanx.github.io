@@ -1,7 +1,7 @@
 ---
 title: 'Comparison of Various Learning Rate Scheduling Techniques on Convolutional Neural Network'
 date: 2025-10-26 08:00:00
-tags: ["paper-summary", "Deep-Learning"]
+tags: ["Paper-Summary", "Deep Learning"]
 ---
 
 **Paper Title:** Comparison of Various Learning Rate Scheduling Techniques on Convolutional Neural Network

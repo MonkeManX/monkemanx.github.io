@@ -13,4 +13,4 @@ I asked her what was wrong, and she told me she had a sickness. She used the Ger
 
 I hugged her and then sat down at the dinner table with my mother, thinking about what to do. 
 
-I woke up - It was 4 AM. 
+I woke up. It was 4 AM. 

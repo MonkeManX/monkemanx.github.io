@@ -1,7 +1,7 @@
 ---
 title: 'A Love Poem'
 date: 2026-02-16 08:00:00
-tags: ["quotes", "augustine"]
+tags: ["Quotes", "Augustine"]
 ---
 
 > Late have I loved you, beauty so old and so new: late have I loved

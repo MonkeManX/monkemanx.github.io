@@ -1,5 +1,5 @@
 ---
-title: 'My Methaethical Position'
+title: 'My Metaethical Position'
 date: 2024-12-26
 tags: ["Philosophy", "Morality"]
 ---
@@ -125,4 +125,4 @@ One way this owe could arise is if we, as a society, agree to have rules imposed
 
 ---
 Resources:
-- "Fictionalism" Stanford Encylopedia
+- "Fictionalism" Stanford Encyclopedia

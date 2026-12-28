@@ -1,7 +1,7 @@
 ---
 title: 'An Enquiry Concerning Human Understanding and Other Writings: Sceptical doubts'
 date: 2025-01-24
-tags: ["paper-summary", "philosophy"]
+tags: ["Paper-Summary", "Philosophy"]
 ---
 
 **Paper Title:** An Enquiry Concerning Human Understanding and Other Writings: Sceptical doubts concerning the operations of the understanding  
