@@ -371,7 +371,7 @@ Contra:
 
 ## Agent-Relativism
 
-The basic premise of agent-relativism is that something is right or wrong depending on the moral framework of the agent. For example, someone protesting against stealing is right [if and only if]((https://en.wikipedia.org/wiki/If_and_only_if)) it is prescribed by their moral framework. This does not mean that what is right is simply whatever we want it to be, as it could still be forbidden by our moral framework.
+The basic premise of agent-relativism is that something is right or wrong depending on the moral framework of the agent. For example, someone protesting against stealing is right [if and only if](https://en.wikipedia.org/wiki/If_and_only_if) it is prescribed by their moral framework. This does not mean that what is right is simply whatever we want it to be, as it could still be forbidden by our moral framework.
 
 Agent-relativism makes two important claims:
 1. There is no shared universal moral framework between agents.

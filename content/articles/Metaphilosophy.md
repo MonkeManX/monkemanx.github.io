@@ -36,7 +36,7 @@ Another significant benefit of philosophy is its ability to enhance conversation
 
 Beyond avoiding fallacies, understanding the difference between valid and sound arguments can further improve the quality of discussions. A valid argument ensures that if all the premises are true, the conclusion must also be true. A sound argument, on the other hand, is both valid and has true premises. Recognizing these distinctions helps us identify problems in reasoning and refine arguments to make them more robust.
 
-Philosophy of language also contributes to better conversations. For instance, **[contextualism]((https://monkemanx.github.io/articles/what_is_knowledge/))**—the idea that the standard of evidence required for knowledge varies by situation—helps us understand how language and meaning adapt to different contexts. This understanding ensures more precise and effective communication.
+Philosophy of language also contributes to better conversations. For instance, **[contextualism](https://monkemanx.github.io/articles/what_is_knowledge/)**—the idea that the standard of evidence required for knowledge varies by situation—helps us understand how language and meaning adapt to different contexts. This understanding ensures more precise and effective communication.
 
 
 # Philosophy as a Model

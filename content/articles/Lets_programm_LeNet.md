@@ -105,7 +105,7 @@ The [pooling layer](https://pytorch.org/docs/stable/generated/torch.nn.AvgPool2d
 self.pool1 = nn.AvgPool2d(2, 2)
 ```
 
-For the fully connected ([linear]((https://pytorch.org/docs/stable/generated/torch.nn.Linear.html))) layer, we specify the number of input neurons and output neurons:
+For the fully connected ([linear](https://pytorch.org/docs/stable/generated/torch.nn.Linear.html)) layer, we specify the number of input neurons and output neurons:
 
 ```python
 self.fc1 = nn.Linear(400, 120) 

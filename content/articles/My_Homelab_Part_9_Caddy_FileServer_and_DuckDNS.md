@@ -261,7 +261,7 @@ The file server of caddy has a bunch of more settings that can be adjusted like 
 
 ### HTTP header
 
-HTTP headers enable the client and server to exchange additional information with an HTTP request or response, contributing to website security. The OWASP [HTTP Headers Cheat Sheet]((https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html)) offers a comprehensive overview of possible headers, and it is advisable to follow their recommendations when setting HTTP header. You can assess the security of your website using [securityheaders.com](https://securityheaders.com/), which evaluates your website's headers and provides a ranking based on them.
+HTTP headers enable the client and server to exchange additional information with an HTTP request or response, contributing to website security. The OWASP [HTTP Headers Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html) offers a comprehensive overview of possible headers, and it is advisable to follow their recommendations when setting HTTP header. You can assess the security of your website using [securityheaders.com](https://securityheaders.com/), which evaluates your website's headers and provides a ranking based on them.
 
 HTTP headers let the client and the server pass additional information with an HTTP request or response. 
 

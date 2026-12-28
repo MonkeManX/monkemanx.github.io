@@ -48,7 +48,7 @@ After some consideration, I opted for the "ITead Sonoff Zigbee 3.0 USB Dongle Pl
 </figure>
 {{< /rawhtml >}}
 
-Additionally, it is [recommended](https://www.zigbee2mqtt.io/advanced/zigbee/02_improve_network_range_and_stability.html) to use an extension cable (approximately 50cm in length) between the Zigbee adapter and the server, rather than directly connecting the adapter to the server. This precaution is taken to mitigate [potential interference]((https://www.unit3compliance.co.uk/2-4ghz-intra-system-or-self-platform-interference-demonstration/) ) from the electronics on the server that could affect the radio signals transmitted by the antenna. It's crucial to ensure that the USB extension cable is shielded to maintain optimal performance.
+Additionally, it is [recommended](https://www.zigbee2mqtt.io/advanced/zigbee/02_improve_network_range_and_stability.html) to use an extension cable (approximately 50cm in length) between the Zigbee adapter and the server, rather than directly connecting the adapter to the server. This precaution is taken to mitigate [potential interference](https://www.unit3compliance.co.uk/2-4ghz-intra-system-or-self-platform-interference-demonstration/) from the electronics on the server that could affect the radio signals transmitted by the antenna. It's crucial to ensure that the USB extension cable is shielded to maintain optimal performance.
 
 ## Installing Home Assistant and Zigbee2MQTT
 
