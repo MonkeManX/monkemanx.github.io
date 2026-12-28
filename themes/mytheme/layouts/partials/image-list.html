@@ -1,0 +1,10 @@
+{{- /* Every jpg, png and webp in assets/<folder>, including subfolders. Sorted by file name, so phone photos are in the order they were taken */ -}}
+{{- $list := slice -}}
+{{- range resources.Match (printf "%s/**" (strings.Trim . "/")) -}}
+  {{- if in (slice "jpeg" "png" "webp") .MediaType.SubType -}}
+    {{- $list = $list | append (dict "key" (replaceRE `^IMG|_` "" (path.Base .Name)) "image" .) -}}
+  {{- end -}}
+{{- end -}}
+{{- $images := slice -}}
+{{- range sort $list "key" }}{{ $images = $images | append .image }}{{ end -}}
+{{- return $images -}}

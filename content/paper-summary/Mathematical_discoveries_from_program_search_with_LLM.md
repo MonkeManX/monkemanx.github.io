@@ -2,7 +2,7 @@
 title: Mathematical discoveries from program search with large language models
 date: 2024-02-04 17:44:58Z
 created: 2024-02-04 16:46:07Z
-tags: ["Paper-Summary", "LLM", "Evolutionary-Algorithm"]
+tags: ["LLM", "Evolutionary-Algorithm"]
 ---
 
 **Paper Title:** Mathematical discoveries from program search with large language models  

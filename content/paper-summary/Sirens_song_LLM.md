@@ -1,7 +1,7 @@
 ---
 title: "Siren’s Song in the AI Ocean:A Survey on Hallucination in Large Language Models"
 date: 2024-04-02
-tags: ["Paper-Summary", "LLM", "Hallucination"]
+tags: ["LLM", "Hallucination"]
 ---
 
 **Paper Title:** Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models   

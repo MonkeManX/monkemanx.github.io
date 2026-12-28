@@ -1,0 +1,6 @@
+{{- /* Shows all photos of a folder in assets/, for example a part of an album: photos "scotland/museum" */ -}}
+{{- $folder := .Get 0 -}}
+{{- $images := partial "image-list.html" $folder -}}
+{{- if not $images }}{{ errorf "photos shortcode: no images in assets/%s (%s)" $folder .Position }}{{ end -}}
+{{- .Page.Store.SetInMap "photoFolders" (index (split (strings.Trim $folder "/") "/") 0) true -}}
+{{- partial "photo-rows.html" (dict "page" .Page "images" $images) -}}

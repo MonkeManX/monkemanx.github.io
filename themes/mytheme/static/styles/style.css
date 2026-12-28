@@ -365,6 +365,7 @@ summary {
 
 /* Ensure the nav container centers its contents */
 nav[aria-label="Page navigation"] {
+  box-sizing: border-box; /* Padding counts as part of the width, else phones scroll sideways */
   text-align: center;
   width: 100%;
   /* Remove any conflicting margins or paddings if necessary */
@@ -973,4 +974,328 @@ figure.article-audio {
   .article-audio-time {
     margin-left: auto;
   }
+}
+
+/*
+* For the Photo Albums
+* ------------------
+*/
+.album-page {
+  padding: 0 20px;
+}
+
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.album-box {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border: solid 1px gray;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #222;
+  text-decoration: none;
+}
+
+.album-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.7;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.album-box:hover img,
+.album-box:focus-visible img {
+  opacity: 0.9;
+  transform: scale(1.04);
+}
+
+.album-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  text-align: center;
+  color: white;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9);
+}
+
+.album-title {
+  font-size: 1.5em;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.album-meta {
+  font-size: 0.85em;
+}
+
+/* Every row fills the full width while the photos keep their proportions */
+.photo-rows {
+  --row-height: 160px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.photo-rows::after {
+  content: "";
+  flex: 1000 0 0; /* Keeps the last row from being stretched */
+}
+
+.photo {
+  flex: var(--ratio) 1 calc(var(--ratio) * var(--row-height));
+  aspect-ratio: var(--ratio);
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.photo-single {
+  margin: 20px 0;
+}
+
+.photo-single .photo {
+  display: block;
+  aspect-ratio: auto;
+}
+
+.photo-single .photo img {
+  height: auto;
+}
+
+.photo-single figcaption {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.album-link {
+  padding: 0 20px;
+}
+
+.photo-viewer {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: rgba(0, 0, 0, 0.93);
+}
+
+.photo-viewer img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.photo-viewer button {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.photo-viewer .photo-prev { left: 10px; top: calc(50% - 24px); }
+.photo-viewer .photo-next { right: 10px; top: calc(50% - 24px); }
+.photo-viewer .photo-close { right: 10px; top: 10px; }
+
+.photo-count {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 2px 10px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+@media (max-width: 800px) {
+  .album-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .photo-rows { --row-height: 130px; }
+}
+
+@media (max-width: 500px) {
+  .album-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Tags as colored blocks: topic rows and the tag cloud */
+.tag-chip {
+  display: inline-block;
+  padding: 0.2em 0.55em;
+  border-radius: 0.35em;
+  background-color: #e9e9ec;
+  color: #44474d;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.tag-chip[data-type="articles"] { background-color: #d9ecfa; color: #0b5786; }
+.tag-chip[data-type="tangled_thoughts"] { background-color: #fde9cc; color: #7f4600; }
+.tag-chip[data-type="paper-summary"] { background-color: #d9f0e0; color: #1a6236; }
+
+a.tag-chip:hover,
+a.tag-chip:focus-visible {
+  background-color: #1a5f8a;
+  color: #fff;
+}
+
+a.tag-chip[data-type="tangled_thoughts"]:hover,
+a.tag-chip[data-type="tangled_thoughts"]:focus-visible { background-color: #8a4d00; }
+a.tag-chip[data-type="paper-summary"]:hover,
+a.tag-chip[data-type="paper-summary"]:focus-visible { background-color: #1f6f3f; }
+
+.topic-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 20px;
+}
+
+.tag-chip.all-tags {
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px #b4b7bd;
+  color: #55585e;
+}
+
+a.tag-chip.all-tags:hover,
+a.tag-chip.all-tags:focus-visible {
+  background-color: #55585e;
+  box-shadow: none;
+  color: #fff;
+}
+
+.tag-legend .tag-chip {
+  font-size: 0.85em;
+}
+
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 25px 0;
+}
+
+.tag-cloud .all-tags {
+  font-size: 0.85rem;
+}
+
+.tag-cloud a {
+  overflow-wrap: anywhere;
+}
+
+/* Pages of one type on a tag page */
+.tag-group {
+  list-style: none;
+  padding: 0;
+}
+
+.tag-group li:not([hidden]) {
+  display: flex;
+  margin-bottom: 5px;
+}
+
+.tag-group-date {
+  flex: 0 0 120px;
+}
+
+/* Picture slider (gallery shortcode) */
+.slider {
+  position: relative;
+  max-width: 100%;
+  margin: 15px auto;
+}
+
+.slider-track {
+  display: flex;
+  height: var(--slider-height);
+  max-height: 80vh;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  border-radius: 8px;
+  background-color: #e9e9ec;
+}
+
+.slider-track::-webkit-scrollbar {
+  display: none;
+}
+
+.slider-track .photo {
+  flex: 0 0 100%;
+  aspect-ratio: auto;
+  height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.slider-track img {
+  max-width: none;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.slider button {
+  position: absolute;
+  top: 50%;
+  width: 40px;
+  height: 40px;
+  margin-top: -20px;
+  padding: 0 0 4px;
+  border: 0;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.slider button:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.slider-prev { left: 12px; }
+.slider-next { right: 12px; }
+
+.slider-count {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 0.8em;
+}
+
+@media (max-width: 600px) {
+  .slider-track { height: min(var(--slider-height), 75vw); }
 }

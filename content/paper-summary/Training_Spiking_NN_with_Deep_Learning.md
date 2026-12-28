@@ -1,7 +1,7 @@
 ---
 title: 'Training Spiking Neural Network Using Lessongs from Deep Learning'
 date: 2025-06-24
-tags: ["Paper-Summary", "Neuromorphic"]
+tags: ["Neuromorphic"]
 ---
 
 **Paper Title:** Training Spiking Neural Network Using Lessongs from Deep Learning  

@@ -1,7 +1,7 @@
 ---
 title: 'Testing for Multiple Faults in Deep Neural Networks'
 date: 2026-06-17 15:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** Testing for Multiple Faults in Deep Neural Networks

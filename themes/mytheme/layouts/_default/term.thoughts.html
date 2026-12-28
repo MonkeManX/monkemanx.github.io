@@ -1,0 +1,15 @@
+{{/* /thoughts/tags/<tag>/: like the Thoughts page, but only thoughts with this tag */}}
+{{ define "main" }}
+  {{ $thoughts := where .Pages.ByDate.Reverse "Section" "tangled_thoughts" }}
+  {{ $paginator := .Paginate $thoughts 5 }}
+  <h1>{{ .Title }}</h1>
+  <p class="tag-intro">
+    {{- if $thoughts -}}
+      {{ if gt (len .Pages) (len $thoughts) }}Only showing the {{ end }}{{ len $thoughts }} thought{{ if ne (len $thoughts) 1 }}s{{ end }} tagged with "{{ .Title }}".
+    {{- else -}}
+      There are no thoughts tagged with "{{ .Title }}".
+    {{- end -}}
+    {{- if gt (len .Pages) (len $thoughts) }} <a href="{{ (.OutputFormats.Get "html").RelPermalink }}">Show everything with this tag</a>.{{ end -}}
+  </p>
+  {{ if $thoughts }}{{ partial "thought-list.html" . }}{{ end }}
+{{ end }}

@@ -1,7 +1,7 @@
 ---
 title: 'Statistical fault injection: Quantified error and confidence'
 date: 2026-05-13 10:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** Statistical fault injection: Quantified error and confidence

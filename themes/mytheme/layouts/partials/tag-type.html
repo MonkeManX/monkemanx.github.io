@@ -1,0 +1,9 @@
+{{- /* The type a tag is used for most: decides its color */ -}}
+{{- $type := "other" -}}
+{{- $most := 0 -}}
+{{- $pages := .Pages -}}
+{{- range slice "articles" "tangled_thoughts" "paper-summary" -}}
+  {{- $count := len (where $pages "Section" .) -}}
+  {{- if gt $count $most }}{{ $most = $count }}{{ $type = . }}{{ end -}}
+{{- end -}}
+{{- return $type -}}

@@ -38,6 +38,7 @@
     {{- partial "header.html" . -}}
     <div id="content">
     {{- block "main" . }}{{- end }}
+    {{- if .Store.Get "hasPhotos" }}{{ partial "photo-viewer.html" . }}{{ end }}
     </div>
     {{- partial "footer.html" . -}}
   </body>

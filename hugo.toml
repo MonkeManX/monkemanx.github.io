@@ -3,6 +3,8 @@ locale = 'en-us'
 title = "Notes from the Wired"
 theme = ["mytheme", "hugo-shortcode-gallery", "hugo-embed-pdf-shortcode"]
 enableInlineShortcodes = true
+# Creating the small photo copies takes a while on a fresh build (GitHub)
+timeout = "15m"
 
 [Author]
   name = "MonkeMan"
@@ -19,6 +21,15 @@ enableInlineShortcodes = true
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
+  term = ["HTML", "RSS", "thoughts"]
+
+# /thoughts/tags/<tag>/: the thoughts with a tag, shown like on the Thoughts page
+[outputFormats.thoughts]
+  mediaType = "text/html"
+  path = "thoughts"
+  baseName = "index"
+  isHTML = true
+  permalinkable = true
 
 [frontmatter]
   lastmod = ["lastmod", ":fileModTime"]
@@ -30,7 +41,6 @@ enable = true
   block = [ [ "\\[", "\\]" ], [ "$$", "$$" ] ]
   inline = [ [ "\\(", "\\)" ], ["$", "$"] ]
 
-timeout = 60000
 
 pygmentsUseClasses = true
 pygmentsCodefences = true
@@ -48,3 +58,28 @@ pygmentsCodefences = true
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+
+# Hugo's default folders, listed because adding one replaces them all
+[module]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "data"
+    target = "data"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "archetypes"
+    target = "archetypes"
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  # Lets the gallery shortcode make small copies of pictures in static/attachments
+  [[module.mounts]]
+    source = "static/attachments"
+    target = "assets/attachments"

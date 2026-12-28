@@ -1,7 +1,7 @@
 ---
 title: 'Language Model Inversion through End-to-End Differentiation'
 date: 2026-06-19 14:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** Language Model Inversion through End-to-End Differentiation

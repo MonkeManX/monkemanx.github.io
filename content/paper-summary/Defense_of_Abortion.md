@@ -1,7 +1,7 @@
 ---
 title: A Defense of Abortion by Judith Thomson
 date: 2024-10-31
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 {{< info "Info" >}}  

@@ -1,7 +1,7 @@
 ---
 title: 'DeepHunter: Hunting Deep Neural Network Defects via Coverage-Guided Fuzzing'
 date: 2026-05-14 10:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** DeepHunter: Hunting Deep Neural Network Defects via Coverage-Guided Fuzzing

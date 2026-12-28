@@ -1,7 +1,7 @@
 ---
 title: 'The Elimination of Metaphysics Through Logical Analysis of Language'
 date: 2025-11-07 10:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** The Elimination of Metaphysics Through Logical Analysis of Language

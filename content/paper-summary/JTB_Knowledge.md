@@ -1,7 +1,7 @@
 ---
 title: 'Is Justified True Belief Knowledge?'
 date: 2025-04-22
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** Is Justified True Belief Knowledge?  

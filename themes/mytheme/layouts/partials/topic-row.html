@@ -1,0 +1,7 @@
+{{- /* Links to the main topics of a section, on its page. They open the tag page with only that section */ -}}
+<p class="topic-row">
+  {{- range first 8 (partial "topics.html" .RegularPages) }}
+  <a class="tag-chip" data-type="{{ $.Section }}" href="{{ if eq $.Section "tangled_thoughts" }}{{ (.OutputFormats.Get "thoughts").RelPermalink }}{{ else }}{{ .RelPermalink }}?only={{ $.Section }}{{ end }}">{{ .Title }}</a>
+  {{- end }}
+  <a class="tag-chip all-tags" href="/tags/">All tags &rarr;</a>
+</p>

@@ -1,7 +1,7 @@
 ---
 title: 'The Sybil Attack'
 date: 2025-07-03 14:00:00
-tags: ["Paper-Summary", "Decentralized Systems"]
+tags: ["Decentralized Systems"]
 ---
 
 **Paper Title:** The Sybil Attack  

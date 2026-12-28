@@ -1,7 +1,7 @@
 ---
 title: 'Dynamics of Faiths: From Hope to Knowledge'
 date: 2025-12-05 10:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** Dynamics of Faiths: From Hope to Knowledge

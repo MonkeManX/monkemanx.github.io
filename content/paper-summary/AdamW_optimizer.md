@@ -1,7 +1,7 @@
 ---
 title: 'AdamW: Decoupled Weight Decay Regularization'
 date: 2025-10-27 07:00:00
-tags: ["Paper-Summary", "Deep Learning"]
+tags: ["Deep Learning"]
 ---
 
 **Paper Title:** AdamW: Decoupled Weight Decay Regularization

@@ -2,67 +2,37 @@
 
 {{ if and (eq .Kind "taxonomy") (eq .Name "Tags") }}
   <h1> Tags </h1>
-  <ul class="list-ul">
-    {{ range .Data.Terms.Alphabetical }}
-      <li class="tags-li"><a href="{{ .Page.Permalink }}">{{ .Page.Title }}</a> ({{ .Count }})</li>
-    {{ end }}
-  </ul>
+  {{ partial "tag-cloud.html" . }}
 
 {{ else if and (eq .Kind "term") (eq .Type "tags") }}
-  <h1>Writing on "{{ .Title }}"</h1>
-  These are all the writings that I tagged with "{{ .Title }}". If you want to see more writings on a specific topic, check out the <a href="/tags/">tags page</a>.
+  <h1>{{ .Title }}</h1>
+  {{ partial "tag-intro.html" . }}
   <div class="combined-div">
     {{ with where .Pages "Draft" true }}
-      <h2>Drafts</h2>
-      <ul class="list-ul">
-        {{ range . }}
-          {{ partial "list_element.html" . }}
-        {{ end }}
-      </ul>
+      {{ partial "tag-group.html" (dict "name" "Drafts" "pages" .) }}
     {{ end }}
 
-    {{ $currentYear := "" }}
-    {{ range .Pages.ByPublishDate.Reverse }}
-      {{ if not .Draft }}
-        {{ $postYear := .PublishDate.Format "2006" }}
-        {{ if ne $postYear $currentYear }}
-          {{ if ne $currentYear "" }}
-            </ul> <!-- Close the previous year's list -->
-          {{ end }}
-          <h2>{{ $postYear }}</h2>
-          <ul class="list-ul">
-          {{ $currentYear = $postYear }}
-        {{ end }}
-        {{ partial "list_element.html" . }}
+    {{/* Published pages, grouped by type */}}
+    {{ $published := where .Pages.ByPublishDate.Reverse "Draft" false }}
+    {{ $sections := slice "articles" "tangled_thoughts" "paper-summary" "poetry" "photos" }}
+    {{ $names := dict "articles" "Articles" "tangled_thoughts" "Thoughts" "paper-summary" "Papers" "poetry" "Poetry" "photos" "Photos" }}
+    {{ range $section := $sections }}
+      {{ with where $published "Section" $section }}
+        {{ partial "tag-group.html" (dict "id" $section "name" (index $names $section) "pages" .) }}
       {{ end }}
     {{ end }}
-    </ul> <!-- Close the last year's list -->
+    {{ with where $published "Section" "not in" $sections }}
+      {{ partial "tag-group.html" (dict "name" "More" "pages" .) }}
+    {{ end }}
   </div>
+  {{ partial "tag-filter.html" . }}
 
 {{ else if eq .Section "tangled_thoughts"}}
 
-  <ul class="thought-list">
-    {{ range (.Paginator 5).Pages }}
-      <li class="thought-box">
-        <div class="thought-title">{{ .Title }}</div>
-        <div class="thought-meta">
-          <div class="thought-date">{{ .Date.Format "January 2, 2006" }}</div>
-          <div class="thought-tags">
-            {{ range .Params.tags }}
-              <span class="thought-tag">
-                <a href="/tags/{{ . | urlize }}/">#{{ . }}</a>
-              </span>
-            {{ end }}
-          </div>
-        </div>
-        <div class="thought-content">{{ .Content }}</div>
-      </li>
-    {{ end }}
-  </ul>
+  {{ partialCached "topic-row.html" . .Section }}
 
-  <div class="custom-pagination">
-    {{ partial "custom-pagination.html" . }}
-  </div>
+  {{ $paginator := .Paginator 5 }}
+  {{ partial "thought-list.html" . }}
 
 {{ else if (eq .Type "poetry") }}
 
@@ -83,6 +53,7 @@
       <p>These are Paper-Summaries and as such they only represent my understanding of the papers and only the information I personally found noteworthy.
       I recommend reading the papers instead for the complete picture.</p>
     {{ end }}
+    {{ partial "topic-row.html" . }}
 
     {{/* DRAFTS SECTION (only shown when built with --buildDrafts — draft pages aren't in .Pages otherwise) */}}
     {{ with where .Pages "Draft" true }}

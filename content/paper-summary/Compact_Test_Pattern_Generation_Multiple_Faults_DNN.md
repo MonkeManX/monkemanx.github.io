@@ -1,7 +1,7 @@
 ---
 title: 'Compact Test Pattern Generation For Multiple Faults In Deep Neural Networks'
 date: 2026-06-17 10:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** Compact Test Pattern Generation For Multiple Faults In Deep Neural Networks

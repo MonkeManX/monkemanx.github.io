@@ -1,7 +1,7 @@
 ---
 title: 'Dropout: A Simple Way to Prevent Neural Networks from Overfitting'
 date: 2025-10-31 12:00:00
-tags: ["Paper-Summary"]
+tags: ["Deep Learning"]
 ---
 
 **Paper Title:** Dropout: A Simple Way to Prevent Neural Networks from Overfitting

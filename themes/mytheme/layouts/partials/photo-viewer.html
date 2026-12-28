@@ -1,0 +1,69 @@
+{{- /* Full-screen viewer for all photos on a page, and links from articles to the albums they use */ -}}
+{{- with .Store.Get "photoFolders" }}
+  {{- $folders := . }}
+  {{- range where site.RegularPages "Section" "photos" }}
+    {{- if index $folders (strings.Trim (.Params.folder | default "") "/") }}
+<p class="album-link"><a href="{{ .RelPermalink }}">See all photos in the {{ .Title }} album &rarr;</a></p>
+    {{- end }}
+  {{- end }}
+{{- end }}
+<dialog class="photo-viewer" aria-label="Photo viewer">
+  <img alt="">
+  <button type="button" class="photo-prev" aria-label="Previous photo">&#8249;</button>
+  <button type="button" class="photo-next" aria-label="Next photo">&#8250;</button>
+  <button type="button" class="photo-close" aria-label="Close">&times;</button>
+  <span class="photo-count"></span>
+</dialog>
+
+<script>
+(() => {
+  const allPhotos = [...document.querySelectorAll(".photo")];
+  let photos = allPhotos; // the ones to browse through
+  const viewer = document.querySelector(".photo-viewer");
+  if (!photos.length || !viewer.showModal) return; // links still open the large image
+  const image = viewer.querySelector("img");
+  const count = viewer.querySelector(".photo-count");
+  let current = 0;
+
+  function show(index) {
+    current = (index + photos.length) % photos.length;
+    image.src = photos[current].href;
+    image.alt = photos[current].querySelector("img").alt;
+    count.textContent = `${current + 1} / ${photos.length}`;
+    new Image().src = photos[(current + 1) % photos.length].href; // preload the next one
+  }
+
+  allPhotos.forEach((photo) => photo.addEventListener("click", (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    // Stay inside the slider if the photo is part of one
+    const slider = photo.closest(".slider");
+    photos = allPhotos.filter((other) => other.closest(".slider") === slider);
+    show(photos.indexOf(photo));
+    viewer.showModal();
+  }));
+  viewer.querySelector(".photo-prev").addEventListener("click", () => show(current - 1));
+  viewer.querySelector(".photo-next").addEventListener("click", () => show(current + 1));
+  viewer.querySelector(".photo-close").addEventListener("click", () => viewer.close());
+  viewer.addEventListener("click", (event) => { if (event.target === viewer) viewer.close(); });
+  viewer.addEventListener("close", () => {
+    image.removeAttribute("src");
+    photos[current].focus();
+  });
+  viewer.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") show(current - 1);
+    if (event.key === "ArrowRight") show(current + 1);
+  });
+
+  let startX = null;
+  viewer.addEventListener("touchstart", (event) => {
+    startX = event.touches.length === 1 ? event.touches[0].clientX : null;
+  }, { passive: true });
+  viewer.addEventListener("touchend", (event) => {
+    if (startX === null) return;
+    const moved = event.changedTouches[0].clientX - startX;
+    if (Math.abs(moved) > 50) show(current + (moved < 0 ? 1 : -1));
+    startX = null;
+  });
+})();
+</script>

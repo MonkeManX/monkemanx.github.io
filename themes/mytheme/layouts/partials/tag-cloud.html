@@ -1,0 +1,7 @@
+{{- /* The tags page: a legend and all tags */ -}}
+<p class="tag-legend">The bigger a tag, the more I wrote about it. The color shows where I use it most:
+  <span class="tag-chip" data-type="articles">Articles</span>
+  <span class="tag-chip" data-type="tangled_thoughts">Thoughts</span>
+  <span class="tag-chip" data-type="paper-summary">Papers</span>
+</p>
+{{ partial "tag-block.html" (dict "terms" .Data.Terms.Alphabetical "smallest" 0.85 "largest" 2.6) }}

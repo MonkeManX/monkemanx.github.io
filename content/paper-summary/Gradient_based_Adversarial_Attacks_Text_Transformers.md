@@ -1,7 +1,7 @@
 ---
 title: 'Gradient-based Adversarial Attacks against Text Transformers'
 date: 2026-06-19 09:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** Gradient-based Adversarial Attacks against Text Transformers

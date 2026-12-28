@@ -1,7 +1,7 @@
 ---
 title: 'Take A Shortcut Back: Mitigating the Gradient Vanishing for Training Spiking Neural Networks'
 date: 2025-10-26 07:00:00
-tags: ["Paper-Summary", "Neuromorphic"]
+tags: ["Neuromorphic"]
 ---
 
 **Paper Title:** Take A Shortcut Back: Mitigating the Gradient Vanishing for Training Spiking Neural Networks

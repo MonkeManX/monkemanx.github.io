@@ -1,7 +1,7 @@
 ---
 title: 'Simple framework for constructing functional spiking recurrent neural networks'
 date: 2025-10-01 07:00:00
-tags: ["Paper-Summary", "Neuromorphic"]
+tags: ["Neuromorphic"]
 ---
 
 {{< info >}}

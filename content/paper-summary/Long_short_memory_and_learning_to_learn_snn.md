@@ -1,7 +1,7 @@
 ---
 title: 'Long short-term memory and learning-to-learn in networks of spiking neurons'
 date: 2025-10-17 06:00:00
-tags: ["Paper-Summary", "Meta-Learning"]
+tags: ["Meta-Learning"]
 ---
 
 **Paper Title:** Long short-term memory and learning-to-learn in networks of spiking neurons

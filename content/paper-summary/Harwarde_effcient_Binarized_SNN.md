@@ -1,7 +1,7 @@
 ---
 title: 'Hardware Efficient Weight-Binarized Spiking Neural Networks'
 date: 2025-06-27 12:00:00
-tags: ["Paper-Summary", "Neuromorphic"]
+tags: ["Neuromorphic"]
 ---
 
 **Paper Title:** Hardware Efficient Weight-Binarized Spiking Neural Networks

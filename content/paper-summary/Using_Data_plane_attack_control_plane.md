@@ -1,7 +1,7 @@
 ---
 title: 'Losing Control of the Internet: Using the Data Plane to Attack the Control Plane'
 date: 2024-12-11
-tags: ["Paper-Summary", "Networks", "InfoSec"]
+tags: ["Networks", "InfoSec"]
 ---
 
 **Paper Title:** Losing Control of the Internet: Using the Data Plane to Attack the Control Plane  

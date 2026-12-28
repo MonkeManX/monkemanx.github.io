@@ -1,7 +1,7 @@
 ---
 title: 'Highly-Bespoke Robust Printed Neuromorphic Circuits'
 date: 2025-06-30
-tags: ["Paper-Summary", "Neuromorphic"]
+tags: ["Neuromorphic"]
 ---
 
 {{< info "Info" >}}

@@ -1,7 +1,7 @@
 ---
 title: 'Compact Functional Test Pattern Generation for DNNs Using Evolution Strategies'
 date: 2026-07-01 10:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** Compact Functional Test Pattern Generation for DNNs Using Evolution Strategies

@@ -1,7 +1,7 @@
 ---
 title: 'AutoCodeRover: Autonomous Program Improvement'
 date: 2024-04-17
-tags: ["Paper-Summary", "LLM", "Coding"]
+tags: ["LLM", "Coding"]
 ---
 
 **Paper Title:** AutoCodeRover: Autonomous Program Improvement   

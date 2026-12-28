@@ -2,7 +2,7 @@
 title: 'Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks'
 date: 2024-02-01 08:40:19Z
 created: 2024-02-01 07:48:17Z
-tags: ["Paper-Summary", "LLM"]
+tags: ["LLM"]
 ---
 
 **Paper Title:** Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks  

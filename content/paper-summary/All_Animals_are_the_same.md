@@ -1,7 +1,7 @@
 ---
 title: 'All Animals Are Equal'
 date: 2024-11-18
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 {{< info "Info" >}}  

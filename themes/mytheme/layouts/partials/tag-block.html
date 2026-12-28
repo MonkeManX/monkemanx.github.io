@@ -1,0 +1,15 @@
+{{- /* Tags as one block, in the given order. The more pages a tag has, the bigger it is: from "smallest" to "largest", in rem */ -}}
+{{- $counts := slice -}}
+{{- range .terms }}{{ $counts = $counts | append .Count }}{{ end -}}
+{{- $min := math.Min $counts -}}
+{{- $range := math.Log (div (float (math.Max $counts)) $min) | default 1 -}}
+{{- $grow := sub .largest .smallest -}}
+<div class="tag-cloud" role="group" aria-label="Tags">
+  {{- range .terms }}
+  {{- $size := add $.smallest (mul $grow (div (math.Log (div (float .Count) $min)) $range)) }}
+  <a class="tag-chip" data-type="{{ partialCached "tag-type.html" .Page .Page.RelPermalink }}" href="{{ .Page.RelPermalink }}" title="{{ .Count }} {{ cond (eq .Count 1) "entry" "entries" }}" style="font-size: {{ printf "%.2f" $size }}rem">{{ .Page.Title }}</a>
+  {{- end }}
+  {{- if .more }}
+  <a class="tag-chip all-tags" href="/tags/">All tags &rarr;</a>
+  {{- end }}
+</div>

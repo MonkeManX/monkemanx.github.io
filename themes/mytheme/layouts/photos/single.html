@@ -1,0 +1,14 @@
+{{ define "main" }}
+{{ $images := partialCached "album-images.html" . .RelPermalink }}
+<div class="album-page">
+  <h1>{{ .Title }}</h1>
+  <p class="pub-date">
+    {{ .Date.Format "January 2, 2006" }}
+    <span class="separator">|</span>
+    {{ len $images }} photo{{ if ne (len $images) 1 }}s{{ end }}
+  </p>
+  {{ .Content }}
+
+  {{ partial "album-sections.html" (dict "page" . "images" $images) }}
+</div>
+{{ end }}

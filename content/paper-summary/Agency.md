@@ -1,7 +1,7 @@
 ---
 title: 'Agency'
 date: 2025-05-23 14:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** Agency  

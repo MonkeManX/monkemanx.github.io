@@ -1,7 +1,7 @@
 ---
 title: 'Nicomachean Ethics Selected Pages from Book 3 on Action Theory'
 date: 2025-05-05 18:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 {{< Info "Info" >}}

@@ -1,7 +1,7 @@
 ---
 title: 'A Step Towards Personalized Sports Nutrition: Carbohydrate Intake During Exercise'
 date: 2026-07-22 11:00:00
-tags: ["Paper-Summary", "Sports-Nutrition"]
+tags: ["Sports-Nutrition"]
 ---
 
 **Paper Title:** A Step Towards Personalized Sports Nutrition: Carbohydrate Intake During Exercise

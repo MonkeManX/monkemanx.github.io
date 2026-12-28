@@ -1,7 +1,7 @@
 ---
 title: 'Generative Adversarial Imitation Learning'
 date: 2025-03-26 17:00:00
-tags: ["Paper-Summary", "RL"]
+tags: ["RL"]
 ---
 
 **Paper Title:** Generative Adversarial Imitation Learning  

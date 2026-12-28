@@ -1,0 +1,20 @@
+{{- /* Says what a tag page contains, for example: 4 articles, 10 thoughts and 2 papers.
+  Each links to the page with only that type, unless there is just one type */ -}}
+{{- $page := . -}}
+{{- $published := where .Pages "Draft" false -}}
+{{- $total := len $published -}}
+{{- $parts := slice -}}
+{{- range slice (slice "articles" "article" "articles") (slice "tangled_thoughts" "thought" "thoughts") (slice "paper-summary" "paper" "papers") (slice "poetry" "poetry page" "poetry pages") (slice "photos" "photo album" "photo albums") -}}
+  {{- $section := index . 0 -}}
+  {{- $count := len (where $published "Section" $section) -}}
+  {{- $label := printf "%d %s" $count (cond (eq $count 1) (index . 1) (index . 2)) -}}
+  {{- if eq $count 0 -}}
+  {{- else if eq $count $total -}}
+    {{- $parts = $parts | append (printf `<span data-count="%s">%s</span>` $section $label) -}}
+  {{- else -}}
+    {{- $url := printf "%s?only=%s" $page.RelPermalink $section -}}
+    {{- if eq $section "tangled_thoughts" }}{{ $url = ($page.OutputFormats.Get "thoughts").RelPermalink }}{{ end -}}
+    {{- $parts = $parts | append (printf `<a href="%s" data-count="%s">%s</a>` $url $section $label) -}}
+  {{- end -}}
+{{- end -}}
+<p class="tag-intro" data-tag="{{ .Title }}">Everything I tagged with "{{ .Title }}"{{ with $parts }}: {{ delimit . ", " " and " | safeHTML }}{{ end }}. For other topics, see <a href="/tags/">all tags</a>.</p>

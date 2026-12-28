@@ -1,7 +1,7 @@
 ---
 title: 'Rational Animals by Donald Davidson'
 date: 2025-06-20 16:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** Rational Animals  

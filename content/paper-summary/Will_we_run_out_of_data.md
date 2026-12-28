@@ -2,7 +2,7 @@
 title: 'Will we run out of data? An analysis of the limits of scaling datasets in Machine Learning'
 updated: 2024-01-31 21:16:27Z
 date: 2024-01-31 20:45:00Z
-tags: ["Paper-Summary", "Datasets"]
+tags: ["Datasets"]
 ---
 
 **Paper Title:** Will we run out of data? An analysis of the limits of scaling datasets in Machine Learning  

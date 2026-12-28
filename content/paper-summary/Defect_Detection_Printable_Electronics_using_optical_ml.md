@@ -1,7 +1,7 @@
 ---
 title: 'Defect Detection in Transparent Printed Electronics Using Learning-Based Optical Inspection'
 date: 2025-12-15 08:00:00
-tags: ["Paper-Summary", "Neuromorphic"]
+tags: ["Neuromorphic"]
 ---
 
 **Paper Title:** Defect Detection in Transparent Printed Electronics Using Learning-Based Optical Inspection

@@ -2,7 +2,7 @@
 title: Mistral_7B
 date: 2024-01-31 20:36:46Z
 created: 2024-01-31 17:30:08Z
-tags: ["Paper-Summary", "LLM"]
+tags: ["LLM"]
 ---
 
 **Paper Title:** Mistral 7B  

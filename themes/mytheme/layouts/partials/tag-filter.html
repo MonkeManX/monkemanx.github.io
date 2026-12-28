@@ -1,0 +1,20 @@
+{{- /* Tags clicked inside a section link to e.g. /tags/theology/?only=articles. This then hides the other types. Without JavaScript, everything is shown */ -}}
+<script>
+(() => {
+  const type = new URLSearchParams(location.search).get("only");
+  const intro = document.querySelector(".tag-intro");
+  const total = [...intro.querySelectorAll("[data-count]")].find((part) => part.dataset.count === type);
+  if (!total) return;
+  document.querySelectorAll(".tag-group li").forEach((item) => { item.hidden = item.dataset.type !== type; });
+  document.querySelectorAll(".tag-section").forEach((section) => { section.hidden = !section.querySelector("li:not([hidden])"); });
+  const text = `${total.textContent} tagged with "${intro.dataset.tag}".`;
+  if (!document.querySelector(".tag-group li[hidden]")) { // nothing else has this tag
+    intro.textContent = text;
+    return;
+  }
+  const all = document.createElement("a");
+  all.href = location.pathname;
+  all.textContent = "Show everything with this tag";
+  intro.replaceChildren(`Only showing the ${text} `, all, ".");
+})();
+</script>

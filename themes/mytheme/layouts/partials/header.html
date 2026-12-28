@@ -5,12 +5,10 @@
   </a>
         <a href="/" class="{{ if .IsHome }}active{{ end }}">Home</a>
         <a href="/articles/" class="{{ if eq .Section "articles" }}active{{ end }}">Articles</a>
-        <a href="/paper-summary/" class="{{ if eq .Section "paper-summary" }}active{{ end }}">Paper-Summaries</a>
-        <a href="/tags/" class="{{ if eq .Section "tags" }}active{{ end }}">Tags</a>
-        <a href="/poetry/" class="{{ if eq .Section "poetry" }}active{{ end }}">Writings</a>
-        <a href="/tangled_thoughts/" class="{{ if eq .Section "tangled_thoughts" }}active{{ end }}">Tangled-Thoughts</a>
-        <a href="/media/" class="{{ if eq .Title "Media" }}active{{ end }}">Media</a>
-        <a href="/links/" class="{{ if eq .Title "The Old Wired" }}active{{ end }}">Links</a>
+        <a href="/paper-summary/" class="{{ if eq .Section "paper-summary" }}active{{ end }}">Papers</a>
+        <a href="/tangled_thoughts/" class="{{ if eq .Section "tangled_thoughts" }}active{{ end }}">Thoughts</a>
+        <a href="/poetry/" class="{{ if eq .Section "poetry" }}active{{ end }}">Poetry</a>
+        <a href="/photos/" class="{{ if eq .Section "photos" }}active{{ end }}">Photos</a>
         <a href="/about/" class="{{ if eq .Title "About" }}active{{ end }}">About</a>
   </nav>
 </div>

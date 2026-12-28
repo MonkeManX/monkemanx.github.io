@@ -1,7 +1,7 @@
 ---
 title: 'On Senses and References'
 date: 2025-05-05 14:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** On Senses and References  

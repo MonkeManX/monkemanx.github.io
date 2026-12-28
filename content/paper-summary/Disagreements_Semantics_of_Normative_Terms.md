@@ -1,7 +1,7 @@
 ---
 title: 'Disagreement and the Semantics of Normative and Evaluative Terms'
 date: 2026-01-09 10:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** Disagreement and the Semantics of Normative and Evaluative Terms

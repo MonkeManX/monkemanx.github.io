@@ -1,7 +1,7 @@
 ---
 title: 'An Epistemic Account of Populism'
 date: 2025-12-20 10:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** An Epistemic Account of Populism

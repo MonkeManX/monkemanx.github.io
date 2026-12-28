@@ -1,7 +1,7 @@
 ---
 title: 'MRFI: An Open Source Multi-Resolution Fault Injection Framework for Neural Network Processing'
 date: 2026-05-11 10:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** MRFI: An Open Source Multi-Resolution Fault Injection Framework for Neural Network Processing

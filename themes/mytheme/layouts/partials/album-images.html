@@ -1,0 +1,21 @@
+{{- /* All photos of an album page, except those listed under "hide" (file names or subfolders) */ -}}
+{{- $page := . -}}
+{{- $folder := strings.Trim (.Params.folder | default "") "/" -}}
+{{- $images := slice -}}
+{{- with $folder }}{{ $images = partial "image-list.html" . }}{{ end -}}
+{{- if not $images }}{{ warnf "Photo album %s: no images found in assets/%v" .File.Path .Params.folder }}{{ end -}}
+{{- range .Params.hide -}}
+  {{- $hide := strings.Trim . "/" -}}
+  {{- if $hide -}}
+    {{- $kept := slice -}}
+    {{- range $images -}}
+      {{- $name := strings.TrimPrefix (printf "%s/" $folder) (strings.TrimPrefix "/" .Name) -}}
+      {{- if not (or (eq $name $hide) (eq (path.Base $name) $hide) (strings.HasPrefix $name (printf "%s/" $hide))) -}}
+        {{- $kept = $kept | append . -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if eq (len $kept) (len $images) }}{{ warnf "Photo album %s: nothing to hide matches %q" $page.File.Path $hide }}{{ end -}}
+    {{- $images = $kept -}}
+  {{- end -}}
+{{- end -}}
+{{- return $images -}}

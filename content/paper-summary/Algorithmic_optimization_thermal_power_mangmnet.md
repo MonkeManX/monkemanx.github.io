@@ -1,7 +1,7 @@
 ---
 title: 'Algorithmic Optimization of Thermal and Power Management for Heterogeneous Mobile Platforms'
 date: 2026-05-24 08:00:00
-tags: ["Paper-Summary", "Battery"]
+tags: ["Battery"]
 ---
 
 **Paper Title:** Algorithmic Optimization of Thermal and Power Management for Heterogeneous Mobile Platforms

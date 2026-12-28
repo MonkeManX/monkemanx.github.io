@@ -1,7 +1,7 @@
 ---
 title: 'Battery-Aware Static Scheduling for Distributed Real-Time Embedded Systems'
 date: 2026-05-23 18:00:00
-tags: ["Paper-Summary", "Battery"]
+tags: ["Battery"]
 ---
 
 **Paper Title:** Battery-Aware Static Scheduling for Distributed Real-Time Embedded Systems

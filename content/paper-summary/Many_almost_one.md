@@ -1,7 +1,7 @@
 ---
 title: 'Many, but almost one'
 date: 2025-11-24 10:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** Many, but almost one

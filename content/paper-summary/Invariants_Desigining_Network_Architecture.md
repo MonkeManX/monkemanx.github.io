@@ -1,7 +1,7 @@
 ---
 title: 'Invariants: a new design methodology for network architectures'
 date: 2025-05-06
-tags: ["Paper-Summary", "Telematics"]
+tags: ["Telematics"]
 ---
 
 **Paper Title:** Invariants: a new design methodology for network architectures  

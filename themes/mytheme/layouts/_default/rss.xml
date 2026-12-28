@@ -22,13 +22,13 @@
 
 {{- /*
   Which pages go in which feed:
-    main feed      articles and dated poems
+    main feed      articles, photo albums and dated poems
     section feeds  everything in that section (poetry: dated poems)
     tag feeds      articles with that tag
 */ -}}
 {{- $pages := slice }}
 {{- if .IsHome }}
-{{- $pages = where site.RegularPages "Section" "articles" }}
+{{- $pages = where site.RegularPages "Section" "in" (slice "articles" "photos") }}
 {{- else if and .IsSection (ne .Section "poetry") }}
 {{- $pages = .RegularPages }}
 {{- else if eq .Kind "term" }}
@@ -102,6 +102,12 @@
       {{- /* Feed readers do not run styles or scripts, and line numbers would end up inside the code */ -}}
       {{- $content := $page.Content | replaceRE `(?is)<(?:style\b[^>]*>.*?</style|script\b[^>]*>.*?</script)\s*>` "" }}
       {{- $content = $content | replaceRE `<span class="?lnt?"?[^>]*>[^<]*</span>` "" }}
+      {{- if eq $page.Section "photos" }}
+      {{- range $i, $image := partialCached "album-images.html" $page $page.RelPermalink }}
+      {{- $photo := (partialCached "photo-sizes.html" $image $image.Name).small }}
+      {{- $content = printf `%s<p><img src="%s" width="%d" height="%d" alt="%s, photo %d"></p>` $content $photo.Permalink $photo.Width $photo.Height (htmlEscape $page.Title) (add $i 1) }}
+      {{- end }}
+      {{- end }}
       <description>{{ $content | transform.XMLEscape | safeHTML }}</description>
       {{- end }}
     </item>

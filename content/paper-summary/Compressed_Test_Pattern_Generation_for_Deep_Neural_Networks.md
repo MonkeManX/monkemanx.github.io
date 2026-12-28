@@ -1,7 +1,7 @@
 ---
 title: 'Compressed Test Pattern Generation for Deep Neural Networks'
 date: 2026-06-18 09:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** Compressed Test Pattern Generation for Deep Neural Networks

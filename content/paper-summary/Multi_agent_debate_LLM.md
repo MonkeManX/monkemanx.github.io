@@ -1,7 +1,7 @@
 ---
 title: Improving Factuality and Reasoning in Language Models through Multiagent Debate  
 date: 2024-04-03 
-tags: ["Paper-Summary", "LLM", "LLM-Agent"]
+tags: ["LLM", "LLM-Agent"]
 ---
 
 **Paper Title:** Improving Factuality and Reasoning in Language Models through Multiagent Debate    

@@ -1,0 +1,24 @@
+{{- /* The photos of an album, with a heading for each entry in "sections". Photos in no section come first, without a heading.
+  Needs "page" and "images" */ -}}
+{{- $page := .page -}}
+{{- $rest := .images -}}
+{{- $groups := slice -}}
+{{- range $page.Params.sections -}}
+  {{- $prefix := printf "%s/%s/" (strings.Trim $page.Params.folder "/") (strings.Trim .folder "/") -}}
+  {{- $in := slice -}}
+  {{- $out := slice -}}
+  {{- range $rest -}}
+    {{- if strings.HasPrefix (strings.TrimPrefix "/" .Name) $prefix }}{{ $in = $in | append . }}{{ else }}{{ $out = $out | append . }}{{ end -}}
+  {{- end -}}
+  {{- $rest = $out -}}
+  {{- if $in -}}
+    {{- $groups = $groups | append (dict "title" .title "images" $in) -}}
+  {{- else -}}
+    {{- warnf "Photo album %s: no photos for section %q in assets/%s" $page.File.Path .title $prefix -}}
+  {{- end -}}
+{{- end -}}
+{{- with $rest }}{{ partial "photo-rows.html" (dict "page" $page "images" .) }}{{ end -}}
+{{- range $groups }}
+<h2 id="{{ urlize .title }}">{{ .title }}</h2>
+{{ partial "photo-rows.html" (dict "page" $page "images" .images "title" .title) }}
+{{- end }}

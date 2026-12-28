@@ -2,7 +2,7 @@
 title: 'Constitutional AI: Harmlessness from AI Feedback'
 updated: 2024-02-05 07:37:01Z
 date: 2024-02-05 06:15:42Z
-tags: ["Paper-Summary", "LLM", "Alignment"]
+tags: ["LLM", "Alignment"]
 ---
 
 **Paper Title:** Constitutional AI: Harmlessness from AI Feedback  

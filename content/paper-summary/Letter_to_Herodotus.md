@@ -1,7 +1,7 @@
 ---
 title: 'Letter to Herodotus'
 date: 2025-05-21 13:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** Letter to Herodotus  

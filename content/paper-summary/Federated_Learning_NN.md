@@ -1,7 +1,7 @@
 ---
 title: 'Communication-Efficient Learning of Deep Networks from Decentralized Data'
 date: 2024-11-10
-tags: ["Paper-Summary", "Deep Learning"]
+tags: ["Deep Learning"]
 ---
 
 **Paper Title:** Communication-Efficient Learning of Deep Networks from Decentralized Data  

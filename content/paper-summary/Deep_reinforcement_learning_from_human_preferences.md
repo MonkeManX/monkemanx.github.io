@@ -2,7 +2,7 @@
 title: Deep reinforcement learning from human preferences
 date: 2024-02-05 11:18:13Z
 created: 2024-02-05 10:18:39Z
-tags: ["Paper-Summary", "RL"]
+tags: ["RL"]
 ---
 
 **Paper Title:** Deep reinforcement learning from human preferences  

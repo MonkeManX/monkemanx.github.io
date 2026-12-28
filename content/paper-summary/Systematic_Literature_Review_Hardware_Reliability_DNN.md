@@ -1,7 +1,7 @@
 ---
 title: 'A Systematic Literature Review on Hardware Reliability Assessment Methods for Deep Neural Networks'
 date: 2026-05-12 10:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** A Systematic Literature Review on Hardware Reliability Assessment Methods for Deep Neural Networks

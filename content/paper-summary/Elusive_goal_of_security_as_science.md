@@ -1,7 +1,7 @@
 ---
 title: 'SoK: Science, Security and the Elusive Goal of Security as a Scientific Pursuit'
 date: 2024-12-06
-tags: ["Paper-Summary", "InfoSec", "Philosophy"]
+tags: ["InfoSec", "Philosophy"]
 ---
 
 **Paper Title:** SoK: Science, Security and the Elusive Goal of Security as a Scientific Pursuit  

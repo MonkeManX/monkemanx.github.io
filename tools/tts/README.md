@@ -88,6 +88,10 @@ Setting `audio: false` hides the player and stops generation. It does not delete
 
 The scripts, requirements, and tests in `tools/tts/` remain versioned so the local setup can be reproduced. Hugo does not publish that directory; only the generated MP3s in `static/audio/` are served to visitors.
 
+## GPS data in photos
+
+`./hugo` also removes GPS data from every photo and video in the repository, in the original files (`strip_gps.py`). `./hugo server` cleans everything at the start and then each new file within a few seconds. `./hugo` cleans before building and stops if a file cannot be cleaned. Image quality and other camera data stay the same. The system `hugo` command does not do this.
+
 ## Listening tests and measurements
 
 The bundled voice has a Chinese reference transcript. English is a primary language of the base checkpoint; German is experimental. Listen for pronunciation errors, omissions, and voice changes before publishing. A successful run does not establish acceptable narration quality.

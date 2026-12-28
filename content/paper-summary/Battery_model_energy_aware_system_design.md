@@ -1,7 +1,7 @@
 ---
 title: 'Battery Modeling for Energy-Aware System Design'
 date: 2026-05-23 16:00:00
-tags: ["Paper-Summary", "Battery"]
+tags: ["Battery"]
 ---
 
 **Paper Title:** Battery Modeling for Energy-Aware System Design

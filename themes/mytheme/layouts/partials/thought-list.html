@@ -1,0 +1,24 @@
+{{- /* Boxes with the full thoughts of the current page number. The caller sets up the paginator */ -}}
+  <ul class="thought-list">
+    {{ range .Paginator.Pages }}
+      <li class="thought-box">
+        <div class="thought-title">{{ .Title }}</div>
+        <div class="thought-meta">
+          <div class="thought-date">{{ .Date.Format "January 2, 2006" }}</div>
+          <div class="thought-tags">
+            {{ range .GetTerms "tags" }}
+              <span class="thought-tag">
+                <a href="{{ (.OutputFormats.Get "thoughts").RelPermalink }}">#{{ .Title }}</a>
+              </span>
+            {{ end }}
+          </div>
+        </div>
+        <div class="thought-content">{{ .Content }}</div>
+        {{ if .Store.Get "hasPhotos" }}{{ $.Store.Set "hasPhotos" true }}{{ end }}
+      </li>
+    {{ end }}
+  </ul>
+
+  <div class="custom-pagination">
+    {{ partial "custom-pagination.html" . }}
+  </div>

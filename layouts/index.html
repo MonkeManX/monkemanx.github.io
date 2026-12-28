@@ -7,6 +7,9 @@
     </p>
 
 
+  <h2> Topics </h2>
+  {{ partial "top-tags.html" . }}
+
   <h2> Most Recent </h2>
   <div class="combined-div">
     {{ range first 3 (where .Site.RegularPages "Type" "in" (slice "articles" "paper-summary" "tangled_thoughts")).ByPublishDate.Reverse }}
@@ -30,7 +33,10 @@
           </div>
           {{ with $poem.date }}<div class="pinned-date">{{ time.Format "January 2, 2006" . }}</div>{{ end }}
           <div class="pinned-content">
-            <pre class="pinned-poem">{{ trim $poem.text "\r\n" | safeHTML }}</pre>
+            {{/* Only the first 4 lines */}}
+            {{ $lines := split (trim (replaceRE `<[^>]*>` "" $poem.text | htmlUnescape) "\r\n") "\n" }}
+            <pre class="pinned-poem">{{ delimit (first 4 $lines) "\n" }}{{ if gt (len $lines) 4 }}{{ "\n…" }}{{ end }}</pre>
+            {{ if gt (len $lines) 4 }}<a class="read-more-link" href="{{ $page.RelPermalink }}#{{ $poem.id }}">Read more</a>{{ end }}
           </div>
         </li>
       {{ end }}
@@ -43,19 +49,15 @@
         </div>
         <div class="pinned-date">{{ .Date.Format "January 2, 2006" }}</div>
 
-       {{ if eq .Section "articles" }}
-          <div class="pinned-content">
-
-            {{ .Summary }}
-
+        <div class="pinned-content">
+          {{ $preview := .Description | default .Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 300 }}
+          <div>{{ $preview }}</div>
+          {{/* Only when the preview leaves out text, pictures or videos */}}
+          {{ $text := .Plain | htmlUnescape | strings.TrimSpace }}
+          {{ if or (gt (strings.RuneCount $text) (strings.RuneCount $preview)) (findRE `<(img|iframe|video|audio)` .Content 1) }}
             <a class="read-more-link" href="{{ .RelPermalink }}">Read more</a>
-
-          </div>
-        {{ else if eq .Section "tangled_thoughts"}}
-          <div class="pinned-content">
-            {{ .Content }}
-          </div>
-        {{ end }}
+          {{ end }}
+        </div>
 
         <div class="pinned-tags">
           {{ range .Params.tags }}

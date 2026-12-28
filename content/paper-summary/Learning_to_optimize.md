@@ -1,7 +1,7 @@
 ---
 title: 'Learning to Optimize'
 date: 2025-03-29 17:00:00
-tags: ["Paper-Summary", "Meta-Learning", "Deep Learning"]
+tags: ["Meta-Learning", "Deep Learning"]
 ---
 
 **Paper Title:** Learning to Optimize    

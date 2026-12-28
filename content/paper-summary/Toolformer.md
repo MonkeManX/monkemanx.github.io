@@ -2,7 +2,7 @@
 title: 'Toolformer: Language Models Can Teach Themselves to Use Tools'
 date: 2024-02-01 20:56:12Z
 created: 2024-02-01 19:04:01Z
-tags: ["Paper-Summary", "LLM"]
+tags: ["LLM"]
 ---
 
 **Paper Title:** Toolformer: Language Models Can Teach Themselves to Use Tools  

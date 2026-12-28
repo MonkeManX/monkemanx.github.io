@@ -1,0 +1,4 @@
+{{- /* The 15 most-used tags, in alphabetical order, for the homepage */ -}}
+{{- $top := slice -}}
+{{- range first 15 site.Taxonomies.tags.ByCount }}{{ $top = $top | append (dict "Page" .Page "Count" .Count "key" (lower .Page.Title)) }}{{ end -}}
+{{ partial "tag-block.html" (dict "terms" (sort $top "key") "smallest" 0.78 "largest" 1.65 "more" true) }}

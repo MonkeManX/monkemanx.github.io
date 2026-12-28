@@ -1,7 +1,7 @@
 ---
-title: 'The Birth of Tragedy by Nitzsche'
+title: 'The Birth of Tragedy by Nietzsche'
 date: 2025-11-11 08:00:00
-tags: ["Paper-Summary", "Philosophy", "Nietzsche"]
+tags: ["Philosophy", "Nietzsche"]
 ---
 
 **Paper Title:** The Birth of Tragedy

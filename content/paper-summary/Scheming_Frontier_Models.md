@@ -1,7 +1,7 @@
 ---
 title: 'Frontier Models are Capable of In-context Scheming'
 date: 2024-12-08
-tags: ["Paper-Summary", "LLM", "Alignment"]
+tags: ["LLM", "Alignment"]
 ---
 
 **Paper Title:** Frontier Models are Capable of In-context Scheming   

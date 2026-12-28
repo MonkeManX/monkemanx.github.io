@@ -1,7 +1,7 @@
 ---
 title: 'RADAR: Run-time Adversarial Weight Attack Detection and Accuracy Recovery'
 date: 2026-05-26 12:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** RADAR: Run-time Adversarial Weight Attack Detection and Accuracy Recovery

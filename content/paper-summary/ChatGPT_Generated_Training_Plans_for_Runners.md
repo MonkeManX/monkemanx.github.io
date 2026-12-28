@@ -1,7 +1,7 @@
 ---
 title: 'ChatGPT Generated Training Plans for Runners are not Rated Optimal by Coaching Experts, but Increase in Quality with Additional Input Information'
 date: 2026-06-15 12:00:00
-tags: ["Paper-Summary", "Running"]
+tags: ["Running"]
 ---
 
 **Paper Title:** ChatGPT Generated Training Plans for Runners are not Rated Optimal by Coaching Experts, but Increase in Quality with Additional Input Information

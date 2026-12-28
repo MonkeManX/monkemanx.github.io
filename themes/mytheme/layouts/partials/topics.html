@@ -1,0 +1,13 @@
+{{- /* Tag pages used by at least 3 of the given pages, most used first. A tag that all of them share says nothing, so it is left out */ -}}
+{{- $pages := where . "Draft" false -}}
+{{- $counts := newScratch -}}
+{{- range $pages }}{{ range .Params.tags }}{{ $counts.Add (urlize .) 1 }}{{ end }}{{ end -}}
+{{- $topics := slice -}}
+{{- range $slug, $count := $counts.Values -}}
+  {{- if and (ge $count 3) (lt $count (len $pages)) -}}
+    {{- with site.GetPage (printf "/tags/%s" $slug) }}{{ $topics = $topics | append (dict "count" $count "page" .) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $sorted := slice -}}
+{{- range sort $topics "count" "desc" }}{{ $sorted = $sorted | append .page }}{{ end -}}
+{{- return $sorted -}}

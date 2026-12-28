@@ -70,7 +70,7 @@ On the ride, he told me about the new UK age-restriction law on adult content ([
 When I arrived at his home it was already afternoon. We ordered some pizza and watched some anime, and that was the day.
 
 
-{{< img src="/attachments/scotland/IMG_20250730_185504551.jpg" width="100%" >}}
+{{< photo "scotland/edinburgh/IMG_20250730_185504551.jpg" >}}
 
 
 
@@ -91,43 +91,25 @@ But enough about transport. In the morning my friend and I went to the city cent
 The museum itself is huge and varied, with exhibits ranging from technology and science, to the history of Scotland, to collections of animals. You can also go up to the roof, which offers a great view of the city.
 
 
-{{< gallery2
-    globalMatch="/scotland/museum/*"
-    rowHeight="150"
-    margins="5"
-    thumbnailResizeOptions="600x600 q90 Lanczos"
-    showExif=true
-    previewType="none"
-    embedPreview=false
-    loadJQuery=true
->}}
+{{< photos "scotland/edinburgh/museum" >}}
 
 
 Afterwards my friend and I split up, he had other things to attend to, and I continued exploring the inner city. Most importantly, I walked along the Royal Mile, the historic street that leads up to the famous Edinburgh Castle. The Royal Mile has many little side alleys to wander into and explore. The street was packed with people, and for good reason: I visited in August, the month of the *Fringe Festival*. Artists from all over the world come to perform, many in official halls and theaters, but also plenty right on the streets. Edinburgh was especially busy because of it.
 
 
-{{< gallery2
-    globalMatch="/scotland/royal-mile/*"
-    rowHeight="200"
-    margins="5"
-    thumbnailResizeOptions="600x600 q90 Lanczos"
-    showExif=true
-    previewType="none"
-    embedPreview=false
-    loadJQuery=true
->}}
+{{< photos "scotland/edinburgh/royal-mile" >}}
 
 
 I didn’t go into the castle itself, since I had heard it was expensive, had long wait times and wasn’t all that special. Besides, I wasn’t that curious, I’ve seen plenty of castles in Germany, like the Wartburg. Instead, I visited St. Giles’ Cathedral, which is a very beautiful place. Inside, there are a few exhibits about the religious conflicts between Protestantism and Catholicism. At the time, most of Scotland’s population was Protestant, but the monarch was Catholic. This created a general fear among the people that they might be forced back into Catholicism, leading to much conflict.
 
 
-{{< img src="/attachments/scotland/IMG_20250731_165120553.jpg" width="100%" >}}
+{{< photo "scotland/edinburgh/IMG_20250731_165120553.jpg" >}}
 
 
 For the last point on my itinerary, I made my way to Arthur’s Seat, a hill just outside of Edinburgh. Hiking up takes about 30 minutes, and another 30 to come back down. From the top you get a wonderful view of the city, though it’s also a very popular place, so you’ll never be alone. On my way up I even saw some kind of wild chicken, which was neat. I chilled up there for a while before making my way back home.
 
 
-{{< img src="/attachments/scotland/IMG_20250731_175436462.jpg" width="100%" >}}
+{{< photo "scotland/edinburgh/IMG_20250731_175436462.jpg" >}}
 
 
 ## Day 3: Edinburgh
@@ -139,7 +121,7 @@ My first stop was the Scottish Parliament, which is open to the public. Before g
 Next on my list was the Palace of Holyroodhouse, the official royal palace in Scotland, still in use today. I thought it would be a good alternative to Edinburgh Castle, maybe less crowded. As you walk through the palace room by room you get an audio guide. Honestly, much of the commentary I found unnecessary, but there were two stories that really stood out.
 
 
-{{< img src="/attachments/scotland/IMG_20250801_114011354.jpg" width="100%" >}}
+{{< photo "scotland/edinburgh/IMG_20250801_114011354.jpg" >}}
 
 
 The first was about the room full of paintings of Scottish kings. These paintings were commissioned by one of the kings to bolster his own legitimacy. They are not historically accurate but more like imagined versions of what the kings might have looked like. Strikingly, all of them were painted with a hawk nose, added deliberately by the painter so that the past kings resembled the current king, making the hawk nose itself a symbol of “kingliness.” At one point soldiers stormed the palace and fought inside; to this day you can still see sword cuts on some of the paintings.
@@ -149,19 +131,19 @@ The second story was about a queen of Scotland who was murdered in the palace. L
 The palace also has a garden you can walk through (honestly, I wasn’t impressed, I’ve seen better gardens) and the ruins of a church that was once Catholic. With the decline of Catholicism in Scotland, the church fell into disuse and ruin. Overall, I would only recommend the palace if one is particularly interested in the monarchy.
 
 
-{{< img src="/attachments/scotland/IMG_20250801_124325703.jpg" width="100%" >}}
+{{< photo "scotland/edinburgh/IMG_20250801_124325703.jpg" >}}
 
 
 As a philosophy buff, I couldn’t pass up the chance to visit the grave of David Hume. He is most famous for standing on the side of empiricism in the great philosophical fight between empiricism and rationalism. (Here’s [a paper from him](/paper-summary/enquiry_human_understanding/) if you want to read.) Before coming to Edinburgh I didn’t even know he was buried there, but while searching for sightseeing spots I came across Calton Cemetery, which is in fact Hume’s resting place.
 
 
-{{< img src="/attachments/scotland/IMG_20250801_134951693.jpg" width="100%" >}}
+{{< photo "scotland/edinburgh/IMG_20250801_134951693.jpg" >}}
 
 
 Finding the grave took me much longer than expected, because the Calton burial grounds are split between “Old” and “New” cemeteries. If you just look up “Calton graveyard” on Google Maps you’ll get sent to the old one. It has a very cool atmosphere (I can imagine it being quite spooky at night), but Hume isn’t buried there. I recommend searching directly for “David Hume grave” instead, as this will guide you to the right place. I must have wandered around for two or three hours before finding it.
 
 
-{{< img src="/attachments/scotland/IMG_20250801_150327427.jpg" width="100%" >}}
+{{< photo "scotland/edinburgh/IMG_20250801_150327427.jpg" >}}
 
 
 Next to Calton Cemetery is also Calton Hill, which in my opinion offers a better view of Edinburgh than Arthur’s Seat. From the top, you can walk down the “David Hume Walk,” named after him because he used to stroll there regularly and advocated keeping the hill in its natural form so the people of Edinburgh could enjoy it. Ironically, walking down that path was one of the reasons it took me so long to find his grave.
@@ -173,16 +155,7 @@ Before moving on to the final stop on my itinerary, I did a quick supermarket ru
 For the final destination of the day I went to the Royal Botanic Garden. It has all kinds of plants, trees, and flowers, not only native to Scotland but from all around the world. For example, there’s an area for Chinese plants. One of the information signs explained that the garden regularly sends people abroad to find unique plants to bring back to Edinburgh.
 
 
-{{< gallery2
-    globalMatch="/scotland/botanic-garden/*"
-    rowHeight="150"
-    margins="5"
-    thumbnailResizeOptions="600x600 q90 Lanczos"
-    showExif=true
-    previewType="none"
-    embedPreview=false
-    loadJQuery=true
->}}
+{{< photos "scotland/edinburgh/botanic-garden" >}}
 
 
 Although the variety is impressive, I found the garden lacked a cohesive vision. Because of that, I didn’t find it particularly beautiful, just interesting. In other words, I’ve seen better botanical gardens. Maybe it’s just that I was missing the sheer abundance of flowers, like at the *Bundesgartenschau* in Germany.
@@ -197,7 +170,7 @@ In the evening, my friend’s mom invited us to join her and her friends at the 
 I also got complimented on my hair twice that night. At the time I had been growing it out for a few months, so I basically had a very scruffy afro.
 
 
-{{< img src="/attachments/scotland/IMG_20250802_233937968.jpg" width="100%" >}}
+{{< photo "scotland/edinburgh/IMG_20250802_233937968.jpg" >}}
 
 
 ## Day 5: Drugs
@@ -259,7 +232,7 @@ Even though I was still sick, I hadn’t seen much of Scotland beyond Edinburgh,
 Early in the morning I took the bus, as usual, into the center of Edinburgh. My plan was to catch an intercity bus to Pitlochry. That didn’t work out, twice I tried and both times even though I had booked tickets (which cost about 50 pounds each), the bus didn’t stop for me. Lesson learned: don’t take the bus, take the train! That worked perfectly.
 
 
-{{< img src="/attachments/scotland/IMG_20250806_125619882.jpg" width="100%" >}}
+{{< photo "scotland/pitlochry/IMG_20250806_125619882.jpg" >}}
 
 
 The first thing I did upon arriving was grab some lunch. Since I had never had fish and chips before, I decided to try it, it’s iconic in the United Kingdom. Honestly, I found it highly overrated: crispy, yes, but it tastes like all fried food and is rather bland.
@@ -271,16 +244,7 @@ For my place to stay, I booked a backpacker hotel that cost about 30 pounds a ni
 For dinner, I wasn’t very hungry, so I had a small plate full of grapes.
 
 
-{{< gallery2
-    globalMatch="/scotland/pitlochry/*"
-    rowHeight="150"
-    margins="5"
-    thumbnailResizeOptions="600x600 q90 Lanczos"
-    showExif=true
-    previewType="none"
-    embedPreview=false
-    loadJQuery=true
->}}
+{{< photos "scotland/pitlochry/town" >}}
 
 
 ## Day 9: Hiking Ben Vrackie
@@ -292,16 +256,7 @@ That said, the landscape was absolutely beautiful. Finally, I felt like I was se
 After coming back down, I had lunch and bought some souvenirs for my parents: handmade soap and a wool scarf from Scotland. Then it was time to take the train back to Edinburgh.
 
 
-{{< gallery2
-    globalMatch="/scotland/ben-vrackie/*"
-    rowHeight="150"
-    margins="5"
-    thumbnailResizeOptions="600x600 q90 Lanczos"
-    showExif=true
-    previewType="none"
-    embedPreview=false
-    loadJQuery=true
->}}
+{{< photos "scotland/ben-vrackie" >}}
 
 
 

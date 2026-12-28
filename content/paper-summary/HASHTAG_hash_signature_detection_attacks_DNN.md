@@ -1,7 +1,7 @@
 ---
 title: 'HASHTAG: Hash Signatures for Online Detection of Fault-Injection Attacks on Deep Neural Networks'
 date: 2026-05-15 08:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:**  HASHTAG: Hash Signatures for Online Detection of Fault-Injection Attacks on Deep Neural Networks

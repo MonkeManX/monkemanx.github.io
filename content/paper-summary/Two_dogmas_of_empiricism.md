@@ -1,7 +1,7 @@
 ---
 title: 'Two Dogmas Of Empiricism'
 date: 2025-11-05 10:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** Two Dogmas Of Empiricism

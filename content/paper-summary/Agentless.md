@@ -1,7 +1,7 @@
 ---
 title: 'Agentless: Demystifying LLM-based Software Engineering Agents'
 date: 2024-08-24
-tags: ["Paper-Summary", "LLM", "Coding"]
+tags: ["LLM", "Coding"]
 ---
 
 **Paper Title:** Agentless: Demystifying LLM-based Software Engineering Agents   

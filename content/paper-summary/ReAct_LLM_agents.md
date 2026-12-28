@@ -2,7 +2,7 @@
 title: 'REACT : SYNERGIZING REASONING AND ACTING IN
 LANGUAGE MODELS'
 date: 2024-04-04 14:29:16Z
-tags: ["Paper-Summary", "LLM"]
+tags: ["LLM"]
 ---
 
 **Paper Title:** ReAct: Synergizing Reasoning and Acting in Language Models   

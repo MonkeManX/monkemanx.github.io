@@ -1,7 +1,7 @@
 ---
 title: 'SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering'
 date: 2024-05-30 20:50:00Z
-tags: ["Paper-Summary", "LLM", "Coding"]
+tags: ["LLM", "Coding"]
 ---
 
 **Paper Title:** SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering  

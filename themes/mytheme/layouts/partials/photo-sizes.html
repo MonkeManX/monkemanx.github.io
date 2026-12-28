@@ -1,0 +1,3 @@
+{{- /* The two published sizes of a photo. The originals stay unpublished, and the copies contain no location data */ -}}
+{{- $upright := .Filter images.AutoOrient -}}
+{{- return dict "small" ($upright.Fit "700x700 jpg q82") "large" ($upright.Fit "2000x2000 jpg q85") -}}

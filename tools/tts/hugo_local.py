@@ -6,6 +6,8 @@ import subprocess
 import sys
 import threading
 
+import strip_gps
+
 try:
     from generate_audio import Cancelled, Generator
 except ImportError as exc:
@@ -40,6 +42,8 @@ def main():
                           future=flag(args, "-F", "--buildFuture"),
                           expired=flag(args, "-E", "--buildExpired"))
     if command not in {"server", "serve"}:
+        if not strip_gps.strip(strip_gps.media_files()):
+            return 1
         try:
             with generator.lock():
                 success, _ = generator.scan(stop)
@@ -48,6 +52,7 @@ def main():
             return 130
     worker = threading.Thread(target=generator.watch, args=(stop,), name="article-narration", daemon=True)
     worker.start()
+    threading.Thread(target=strip_gps.watch, args=(stop,), name="strip-gps", daemon=True).start()
     process = None
     try:
         process = subprocess.Popen([binary, *args], start_new_session=True)

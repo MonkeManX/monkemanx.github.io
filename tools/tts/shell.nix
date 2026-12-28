@@ -13,6 +13,7 @@ pkgs.mkShell {
     uv
     git
     ffmpeg
+    exiftool        # removes GPS data from photos
   ];
 
   shellHook = ''

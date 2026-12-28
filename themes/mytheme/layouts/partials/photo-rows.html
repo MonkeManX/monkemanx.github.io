@@ -1,0 +1,9 @@
+{{- /* Rows of photos. Needs "page" and "images", optional "title" */ -}}
+{{- .page.Store.Set "hasPhotos" true -}}
+{{- $title := .title | default .page.Title -}}
+<div class="photo-rows">
+  {{- range $i, $image := .images }}
+  {{- $sizes := partialCached "photo-sizes.html" $image $image.Name }}
+  <a class="photo" href="{{ $sizes.large.RelPermalink }}" style="--ratio: {{ div (float $sizes.small.Width) $sizes.small.Height }}"><img src="{{ $sizes.small.RelPermalink }}" width="{{ $sizes.small.Width }}" height="{{ $sizes.small.Height }}" alt="{{ $title }}, photo {{ add $i 1 }}" loading="lazy"></a>
+  {{- end }}
+</div>

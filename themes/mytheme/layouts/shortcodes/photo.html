@@ -1,0 +1,16 @@
+{{- /* Shows one photo from assets/, for example from an album: photo "scotland/IMG_1.jpg" "Optional caption" */ -}}
+{{- $file := strings.TrimPrefix "/" (.Get 0) -}}
+{{- $caption := .Get 1 | default "" -}}
+{{- with resources.Get $file -}}
+  {{- $sizes := partialCached "photo-sizes.html" . .Name -}}
+  {{- $.Page.Store.Set "hasPhotos" true -}}
+  {{- $.Page.Store.SetInMap "photoFolders" (index (split $file "/") 0) true -}}
+<figure class="photo-single">
+  <a class="photo" href="{{ $sizes.large.RelPermalink }}"><img src="{{ $sizes.large.RelPermalink }}" srcset="{{ $sizes.small.RelPermalink }} {{ $sizes.small.Width }}w, {{ $sizes.large.RelPermalink }} {{ $sizes.large.Width }}w" sizes="(max-width: 960px) 100vw, 920px" width="{{ $sizes.large.Width }}" height="{{ $sizes.large.Height }}" alt="{{ $caption | default (printf "Photo from %s" $.Page.Title) }}" loading="lazy"></a>
+  {{- with $caption }}
+  <figcaption>{{ . }}</figcaption>
+  {{- end }}
+</figure>
+{{- else -}}
+  {{- errorf "photo shortcode: assets/%s not found (%s)" $file .Position -}}
+{{- end -}}

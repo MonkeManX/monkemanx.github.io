@@ -1,7 +1,7 @@
 ---
 title: 'Learning to learn by gradient descent by gradient descent'
 date: 2025-03-29 12:00:00
-tags: ["Paper-Summary", "Meta-Learning", "Deep Learning"]
+tags: ["Meta-Learning", "Deep Learning"]
 ---
 
 **Paper Title:** Learning to learn by gradient descent by gradient descent  

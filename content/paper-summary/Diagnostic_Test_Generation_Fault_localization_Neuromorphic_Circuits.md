@@ -1,7 +1,7 @@
 ---
 title: 'Diagnostic Test Generation for Fault Localization in Printed Neuromorphic Circuits'
 date: 2026-05-14 14:00:00
-tags: ["Paper-Summary", "Project-ATPG"]
+tags: ["Project-ATPG"]
 ---
 
 **Paper Title:** Diagnostic Test Generation for Fault Localization in Printed Neuromorphic Circuits

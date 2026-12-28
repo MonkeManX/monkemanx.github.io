@@ -10,7 +10,7 @@
       <a class="post-title" href="{{ .RelPermalink }}">
           {{ .Title }}
       </a>
-      {{ .Description | default .Summary | plainify }}
+      {{ .Description | default .Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 300 }}
     </div>
   </div>
 </li>

@@ -1,7 +1,7 @@
 ---
 title: 'Seneca on Trial: The Case of the Opulent Stoic'
 date: 2025-02-08 20:00:00
-tags: ["Paper-Summary", "Philosophy"]
+tags: ["Philosophy"]
 ---
 
 **Paper Title:** Seneca on Trial: The Case of the Opulent Stoic  
