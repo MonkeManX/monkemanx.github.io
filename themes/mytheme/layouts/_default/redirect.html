@@ -1,0 +1,11 @@
+{{- /* Forwards to the address in "redirect", which may include a #part. The page's text is shown elsewhere with page_content. */ -}}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ .Title }}</title>
+    <link rel="canonical" href="{{ .Params.redirect | absURL }}">
+    <meta http-equiv="refresh" content="0; url={{ .Params.redirect | absURL }}">
+  </head>
+  <body><a href="{{ .Params.redirect | relURL }}">{{ .Title }}</a></body>
+</html>

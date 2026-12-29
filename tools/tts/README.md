@@ -94,7 +94,7 @@ The scripts, requirements, and tests in `tools/tts/` remain versioned so the loc
 
 ## Movie posters
 
-A movie review with `favorite: true` appears in the poster grid on the About page (groups and entries without a review: `data/favorites.yaml`). If it has no `poster:` in its front matter, `./hugo` looks the movie up on Wikipedia by title and year (`posters.py`) and saves the poster as `assets/posters/<review file name>.jpg`. To use another picture, replace that file or set `poster: "/attachments/x.jpg"`. If nothing is found, the grid shows the first picture of the review. The system `hugo` command does not look up posters.
+A movie review with `favorite: true` appears in the poster grid on the Favorites page (groups and entries without a review: `data/favorites.yaml`). If it has no `poster:` in its front matter, `./hugo` looks the movie up on Wikipedia by title and year (`posters.py`) and saves the poster as `assets/posters/<review file name>.jpg`. To use another picture, replace that file or set `poster: "/attachments/x.jpg"`. If nothing is found, the grid shows the first picture of the review. The system `hugo` command does not look up posters.
 
 ## Listening tests and measurements
 

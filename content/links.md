@@ -2,13 +2,18 @@
 title: The Old Wired
 date: 2023-12-24 15:54:51Z
 created: 2023-12-18 06:24:57Z
+# The text below is shown on the Favorites page, /links/ itself only forwards there
+layout: redirect
+redirect: /favorites/#links
+sitemap:
+  disable: true
 ---
 
 Gone is the era when each click to a website felt exciting and full of life, now replaced by a sterile, artificial, corporate look full of trackers and [hostile to their netizens](https://neustadt.fr/essays/the-small-web/). With the links below, I'll try to counter that by offering something interesting or useful with each link.
 
-## Interesting Stuff
+{{< link_groups >}}
 
-{{< link_cards >}}
+{{< link_cards "Interesting" >}}
 - [bestweb.net](https://web.archive.org/web/20130318043835/http://users.bestweb.net/~bkoser/marnen/funstuff/email/index.html) - Only available on the Wayback-Machine, this site offers interesting finds, found in the late 90s and early 2000s in email exchanges, the highlight for me is a list of haikus dedicated to error messages.
 - [matias.ma](https://matias.ma/nsfw/) - The conga!
 - [sftn.io](https://sftn.github.io/) - A collection of beautiful poetry inspired by computer science and the lain aesthetics.
@@ -38,9 +43,7 @@ Gone is the era when each click to a website felt exciting and full of life, now
 - [Buddhism for Vampires](https://buddhism-for-vampires.com/the-vetalis-gift) - Interesting idea, I wish it had more chapters.
 {{< /link_cards >}}
 
-## Tools
-
-{{< link_cards >}}
+{{< link_cards "Tools" >}}
 - [cobalt.tools](https://cobalt.tools/) - A tool to download videos from various websites.
 - [avestian.org](https://avestian.org) - A dictionary for the Avestan language that also contains scripture of Zoroastrianism.
 - [letsdecentralize](https://letsdecentralize.org/) - A website listing different methods for decentralization on the web.
@@ -56,13 +59,13 @@ Gone is the era when each click to a website felt exciting and full of life, now
 - [Internet Standards RFC](https://www.rfc-editor.org/search/rfc_search_detail.php?sortkey=Number&sorting=DESC&page=All&pubstatus%5B%5D=Standards%20Track&std_trk=Internet%20Standard) - A collection of the most important internet protocols described in *excruciating* detail.
 {{< /link_cards >}}
 
-## Things I wanna Investigate
-
-{{< link_cards >}}
+{{< link_cards "To Explore" >}}
 - [Ontology of Divinity](https://www.degruyter.com/document/doi/10.1515/9783111332536/html?lang=en)
 - [A divine consistency proof of mathematics](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=d59fa64aa1249b29ff2971b089acb23c034a9870)
 - [Meshtastic](https://meshtastic.org/)
 {{< /link_cards >}}
+
+{{< /link_groups >}}
 
 ## Lainchan-Webring
 

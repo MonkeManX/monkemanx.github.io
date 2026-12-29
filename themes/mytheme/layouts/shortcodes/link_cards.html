@@ -1,24 +1,33 @@
-{{- /* Turns a list of "- [name](address) - description" lines into cards. The first 8 are shown, a button opens the rest. */ -}}
+{{- /*
+  One group of links: link_cards "Heading" around a list of "- [name](address) - description" lines.
+  Only the first ones are shown, a button opens the rest across the full width.
+*/ -}}
 {{- $items := findRESubmatch `(?m)^[-*] +(.+?\))(?: +[-–—] +(.*))?$` .Inner -}}
+<section>
+<h2 id="{{ anchorize (.Get 0) }}">{{ .Get 0 }}</h2>
 <div class="link-cards">
 {{- range $items }}
 <div class="link-card"><span class="link-name">{{ index . 1 | markdownify }}</span>{{ with index . 2 }}<span class="link-text" title="{{ . | markdownify | plainify | htmlUnescape }}">{{ . | markdownify }}</span>{{ end }}</div>
 {{- end }}
 </div>
-{{- if gt (len $items) 8 }}
 <button type="button" class="favorites-more" hidden></button>
 <script>
 (() => {
-  const button = document.currentScript.previousElementSibling, cards = [...button.previousElementSibling.children];
+  const button = document.currentScript.previousElementSibling, grid = button.previousElementSibling;
+  const section = grid.parentElement, cards = [...grid.children];
   let open = false;
   const update = () => {
-    cards.forEach((card, i) => { card.hidden = !open && i >= 8; });
+    section.classList.toggle('open', open);
+    const columns = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+    const some = columns === 1 ? 5 : columns * 2;
+    cards.forEach((card, i) => { card.hidden = !open && i >= some; });
+    button.hidden = !open && cards.length <= some;
     button.textContent = open ? 'Show less' : `Show all ${cards.length}`;
     button.setAttribute('aria-expanded', open);
   };
   button.addEventListener('click', () => { open = !open; update(); });
-  button.hidden = false;
+  addEventListener('resize', update);
   update();
 })();
 </script>
-{{- end }}
+</section>

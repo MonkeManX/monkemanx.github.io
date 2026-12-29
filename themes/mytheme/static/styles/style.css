@@ -1295,7 +1295,7 @@ a.tag-chip.all-tags:focus-visible {
   .slider-track { height: min(var(--slider-height), 75vw); }
 }
 
-/* Favorites: grid of posters on the Media and About pages */
+/* Favorites: grid of posters on the Favorites page */
 .favorite-groups {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1423,12 +1423,29 @@ a.tag-chip.all-tags:focus-visible {
 
 
 /* Links page: links as small cards */
+.link-groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 26px;
+}
+
+.link-groups .open { grid-column: 1 / -1; }
+
+/* Small headings, also for the webring below */
+.link-groups h2,
+#lainchan-webring {
+  margin: 10px 0 8px;
+  font-size: 1.1em;
+}
+
 .link-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 8px;
-  margin: 0 0 20px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  margin: 0 0 10px;
 }
+
+.link-groups .open .link-cards { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
 
 .link-card {
   padding: 6px 9px;
@@ -1459,8 +1476,12 @@ a.tag-chip.all-tags:focus-visible {
   line-height: 1.3;
 }
 
+@media (max-width: 800px) {
+  .link-groups { grid-template-columns: minmax(0, 1fr); }
+  .link-cards, .link-groups .open .link-cards { grid-template-columns: repeat(auto-fill, minmax(min(200px, 45%), 1fr)); }
+}
+
 @media (max-width: 500px) {
-  .link-cards { grid-template-columns: 1fr 1fr; }
   .link-text { -webkit-line-clamp: 3; line-clamp: 3; }
 }
 

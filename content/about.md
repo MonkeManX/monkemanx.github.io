@@ -83,13 +83,3 @@ Feel free to contact me, I am happy about every email I receive: monkeman@cock.l
 {{< rawhtml >}}
 <a download href="/monkeman_public.asc">public PGP Key</a>.
 {{</ rawhtml >}}
-
-
-# Media
-
-{{< page_content "/media" >}}
-
-
-# Links
-
-{{< page_content "/links" >}}
