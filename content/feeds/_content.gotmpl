@@ -1,0 +1,24 @@
+{{- /*
+  Makes a feed for every combination in the subscribe box (partials/subscribe.html),
+  for example /feeds/articles-tangled_thoughts/index.xml. Single sections and the main feed
+  (articles, photos and poetry) already have their own.
+*/ -}}
+{{- $sections := slice "articles" "photos" "poetry" "tangled_thoughts" -}}
+{{- $names := dict "articles" "Articles" "photos" "Photos" "poetry" "Poetry" "tangled_thoughts" "Thoughts" -}}
+{{- range $a := slice 0 1 -}}{{- range $b := slice 0 1 -}}{{- range $c := slice 0 1 -}}{{- range $d := slice 0 1 -}}
+  {{- $picked := slice -}}
+  {{- $title := slice -}}
+  {{- range $i, $on := slice $a $b $c $d -}}
+    {{- if $on }}{{ $picked = $picked | append (index $sections $i) }}{{ $title = $title | append (index $names (index $sections $i)) }}{{ end -}}
+  {{- end -}}
+  {{- $key := delimit $picked "-" -}}
+  {{- if and (gt (len $picked) 1) (ne $key "articles-photos-poetry") -}}
+    {{- $.AddPage (dict
+      "path" $key
+      "title" (delimit $title ", " " and ")
+      "outputs" (slice "rss")
+      "params" (dict "feed" $picked)
+      "build" (dict "list" "never" "render" "always")
+    ) -}}
+  {{- end -}}
+{{- end -}}{{- end -}}{{- end -}}{{- end -}}

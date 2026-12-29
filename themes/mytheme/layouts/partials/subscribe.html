@@ -1,0 +1,45 @@
+{{- /* Opened by the RSS icon: tick what you want, get one feed address. The feeds come from content/feeds/_content.gotmpl. */ -}}
+<dialog id="subscribe" class="subscribe" aria-labelledby="subscribe-title">
+  <form method="dialog">
+    <button class="subscribe-close" aria-label="Close">&times;</button>
+    <div id="subscribe-title" class="subscribe-title">Subscribe to</div>
+    <div class="subscribe-options">
+      <label><input type="checkbox" value="articles" checked> Articles</label>
+      <label><input type="checkbox" value="photos" checked> Photos</label>
+      <label><input type="checkbox" value="poetry" checked> Poems</label>
+      <label><input type="checkbox" value="tangled_thoughts"> Thoughts</label>
+    </div>
+    <div class="subscribe-address">
+      <input type="text" readonly aria-label="Feed address" value="{{ "index.xml" | absURL }}">
+      <button type="button">Copy</button>
+    </div>
+    <p>Paste this address into your RSS reader. Paper summaries have <a href="{{ "paper-summary/index.xml" | relURL }}">their own feed</a>.</p>
+  </form>
+</dialog>
+<script>
+(() => {
+  const box = document.getElementById('subscribe'), base = {{ "/" | absURL }};
+  const address = box.querySelector('.subscribe-address input'), copy = box.querySelector('.subscribe-address button');
+  const options = [...box.querySelectorAll('input[type=checkbox]')];
+  const update = () => {
+    const key = options.filter((o) => o.checked).map((o) => o.value).join('-');
+    const path = key === 'articles-photos-poetry' ? '' : key.includes('-') ? `feeds/${key}/` : `${key}/`;
+    address.value = key ? `${base}${path}index.xml` : 'Pick at least one';
+    copy.disabled = !key;
+    copy.textContent = 'Copy';
+  };
+  options.forEach((o) => o.addEventListener('change', update));
+  copy.addEventListener('click', async () => {
+    address.select();
+    try { await navigator.clipboard.writeText(address.value); } catch { document.execCommand('copy'); }
+    copy.textContent = 'Copied';
+  });
+  box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+  document.querySelector('.rss-link').addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || !box.showModal) return;
+    e.preventDefault();
+    update();
+    box.showModal();
+  });
+})();
+</script>

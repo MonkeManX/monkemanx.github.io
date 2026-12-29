@@ -25,10 +25,13 @@
     main feed      articles, photo albums and dated poems
     section feeds  everything in that section (poetry: dated poems)
     tag feeds      articles with that tag
+    subscribe box  the sections in "feed" (content/feeds/_content.gotmpl)
 */ -}}
 {{- $pages := slice }}
 {{- if .IsHome }}
 {{- $pages = where site.RegularPages "Section" "in" (slice "articles" "photos") }}
+{{- else if .Params.feed }}
+{{- $pages = where (where site.RegularPages "Section" "in" .Params.feed) "Section" "ne" "poetry" }}
 {{- else if and .IsSection (ne .Section "poetry") }}
 {{- $pages = .RegularPages }}
 {{- else if eq .Kind "term" }}
@@ -38,7 +41,7 @@
 {{- range $pages }}
 {{- $items = $items | append (dict "time" .PublishDate.Unix "page" .) }}
 {{- end }}
-{{- if or .IsHome (and .IsSection (eq .Section "poetry")) }}
+{{- if or .IsHome (and .IsSection (eq .Section "poetry")) (in (.Params.feed | default slice) "poetry") }}
 {{- range $page := where site.RegularPages "Section" "poetry" }}
 {{- $rendered := $page.Content }}{{/* renders the page, so its poem shortcodes register themselves */}}
 {{- range $poem := $page.Store.Get "feedPoems" }}
@@ -65,7 +68,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>{{ partial "feed-title.html" . }}</title>
-    <link>{{ .Permalink }}</link>
+    <link>{{ if .Params.feed }}{{ site.Home.Permalink }}{{ else }}{{ .Permalink }}{{ end }}</link>
     <description>Recent content from {{ partial "feed-title.html" . }}</description>
     <generator>Hugo</generator>
     <language>{{ site.Language.Locale }}</language>{{ with $authorEmail }}

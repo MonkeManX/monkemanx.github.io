@@ -1490,3 +1490,66 @@ details.more summary { font-weight: normal; }
 
 /* Built into the page and in the text color, so dark mode extensions can recolor it */
 nav a.rss-link { color: #000; }
+
+/* Subscribe box behind the RSS icon */
+.subscribe {
+  width: min(430px, calc(100vw - 40px));
+  box-sizing: border-box;
+  padding: 18px 20px;
+  border: 1px solid #bbb;
+  border-radius: 10px;
+  background: #fff;
+  color: #000;
+}
+
+.subscribe::backdrop { background: rgba(0, 0, 0, 0.4); }
+
+.subscribe-title { font-size: 1.2em; font-weight: bold; }
+
+.subscribe-close {
+  float: right;
+  border: 0;
+  background: none;
+  color: #555;
+  font-size: 1.6em;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.subscribe-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 14px 0;
+}
+
+.subscribe-options label { cursor: pointer; }
+
+.subscribe-address { display: flex; gap: 8px; }
+
+.subscribe-address input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  background: #f4f4f4;
+  color: #000;
+  font: inherit;
+  font-size: 0.85em;
+}
+
+.subscribe-address button {
+  padding: 6px 12px;
+  border: 1px solid #444;
+  border-radius: 6px;
+  background: #444;
+  color: #fff;
+  font: inherit;
+  font-size: 0.85em;
+  cursor: pointer;
+}
+
+.subscribe-address button:disabled { opacity: 0.4; cursor: default; }
+
+.subscribe p { margin: 10px 0 0; color: #555; font-size: 0.85em; }
