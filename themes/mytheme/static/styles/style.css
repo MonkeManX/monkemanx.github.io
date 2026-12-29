@@ -1487,3 +1487,6 @@ details.more {
 }
 
 details.more summary { font-weight: normal; }
+
+/* Built into the page and in the text color, so dark mode extensions can recolor it */
+nav a.rss-link { color: #000; }
