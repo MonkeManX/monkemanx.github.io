@@ -1,7 +1,9 @@
 ---
 title: Scotland
 date: 2025-08-25 12:00:00
+taken: "July–August 2025"
 tags: ["Photography", "Travel"]
+group: Places
 folder: scotland
 cover: "IMG_20250807_090554035.jpg"
 sections:

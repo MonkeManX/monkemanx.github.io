@@ -1,7 +1,9 @@
 ---
 title: Namibia
 date: 2025-03-25 12:00:00
+taken: "February–March 2025"
 tags: ["Photography", "Travel"]
+group: Places
 folder: namibia
 cover: "20250309154053.JPG"
 sections:

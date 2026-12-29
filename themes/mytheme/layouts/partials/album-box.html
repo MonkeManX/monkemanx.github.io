@@ -1,0 +1,18 @@
+{{- /* One album on the Photos page */ -}}
+{{ $images := partialCached "album-images.html" . .RelPermalink }}
+{{ $cover := false }}
+{{ with $images }}{{ $cover = index . 0 }}{{ end }}
+{{ with .Params.cover }}
+  {{ $name := . }}
+  {{ range $images }}{{ if eq (path.Base .Name) (path.Base $name) }}{{ $cover = . }}{{ end }}{{ end }}
+{{ end }}
+<a class="album-box" href="{{ .RelPermalink }}">
+  {{ with $cover }}
+    {{ $thumb := (.Filter images.AutoOrient).Fill "640x480 jpg q82" }}
+    <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="" loading="lazy">
+  {{ end }}
+  <span class="album-label">
+    <span class="album-title">{{ .Title }}</span>
+    <span class="album-meta">{{ with .Params.taken }}{{ . }}{{ else }}{{ .Date.Format "2006" }}{{ end }} · {{ len $images }} photo{{ if ne (len $images) 1 }}s{{ end }}</span>
+  </span>
+</a>
