@@ -1155,26 +1155,17 @@ figure.article-audio {
   display: inline-block;
   padding: 0.2em 0.55em;
   border-radius: 0.35em;
-  background-color: #e9e9ec;
-  color: #44474d;
+  background-color: var(--tag-gray, #ececec);
+  color: #222;
   line-height: 1.2;
   text-decoration: none;
 }
 
-.tag-chip[data-type="articles"] { background-color: #d9ecfa; color: #0b5786; }
-.tag-chip[data-type="tangled_thoughts"] { background-color: #fde9cc; color: #7f4600; }
-.tag-chip[data-type="paper-summary"] { background-color: #d9f0e0; color: #1a6236; }
-
 a.tag-chip:hover,
 a.tag-chip:focus-visible {
-  background-color: #1a5f8a;
+  background-color: #444;
   color: #fff;
 }
-
-a.tag-chip[data-type="tangled_thoughts"]:hover,
-a.tag-chip[data-type="tangled_thoughts"]:focus-visible { background-color: #8a4d00; }
-a.tag-chip[data-type="paper-summary"]:hover,
-a.tag-chip[data-type="paper-summary"]:focus-visible { background-color: #1f6f3f; }
 
 .topic-row {
   display: flex;
@@ -1186,19 +1177,15 @@ a.tag-chip[data-type="paper-summary"]:focus-visible { background-color: #1f6f3f;
 
 .tag-chip.all-tags {
   background-color: transparent;
-  box-shadow: inset 0 0 0 1px #b4b7bd;
-  color: #55585e;
+  box-shadow: inset 0 0 0 1px #bbb;
+  color: #555;
 }
 
 a.tag-chip.all-tags:hover,
 a.tag-chip.all-tags:focus-visible {
-  background-color: #55585e;
+  background-color: #444;
   box-shadow: none;
   color: #fff;
-}
-
-.tag-legend .tag-chip {
-  font-size: 0.85em;
 }
 
 .tag-cloud {

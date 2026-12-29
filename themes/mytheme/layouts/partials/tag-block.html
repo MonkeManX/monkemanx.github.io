@@ -1,4 +1,4 @@
-{{- /* Tags as one block, in the given order. The more pages a tag has, the bigger it is: from "smallest" to "largest", in rem */ -}}
+{{- /* Tags as one block, in the given order. The more pages a tag has, the bigger (from "smallest" to "largest", in rem) and the darker (gray 243 to 196) it is */ -}}
 {{- $counts := slice -}}
 {{- range .terms }}{{ $counts = $counts | append .Count }}{{ end -}}
 {{- $min := math.Min $counts -}}
@@ -6,8 +6,10 @@
 {{- $grow := sub .largest .smallest -}}
 <div class="tag-cloud" role="group" aria-label="Tags">
   {{- range .terms }}
-  {{- $size := add $.smallest (mul $grow (div (math.Log (div (float .Count) $min)) $range)) }}
-  <a class="tag-chip" data-type="{{ partialCached "tag-type.html" .Page .Page.RelPermalink }}" href="{{ .Page.RelPermalink }}" title="{{ .Count }} {{ cond (eq .Count 1) "entry" "entries" }}" style="font-size: {{ printf "%.2f" $size }}rem">{{ .Page.Title }}</a>
+  {{- $share := div (math.Log (div (float .Count) $min)) $range }}
+  {{- $size := add $.smallest (mul $grow $share) }}
+  {{- $gray := int (math.Round (sub 243 (mul 47 $share))) }}
+  <a class="tag-chip" data-type="{{ partialCached "tag-type.html" .Page .Page.RelPermalink }}" href="{{ .Page.RelPermalink }}" title="{{ .Count }} {{ cond (eq .Count 1) "entry" "entries" }}" style="{{ printf "font-size: %.2frem; --tag-gray: #%02x%02x%02x" $size $gray $gray $gray | safeCSS }}">{{ .Page.Title }}</a>
   {{- end }}
   {{- if .more }}
   <a class="tag-chip all-tags" href="/tags/">All tags &rarr;</a>
