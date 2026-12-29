@@ -45,6 +45,6 @@ In the rest of the article I want to go through these two main assumptions and s
 The first assumption of the non-universal self I have already explored in [a previous article](/tangled_thoughts/philosophy_philosophical_ramblings_what_is_self/).
 
 
-While for the latter I have already explored to some extent in the article [How to live?](/articles/how_to_live/) and [What to value?](/tangled_thoughts/philosophical_rambling_what_to_value/)
+While for the latter I have already explored to some extent in the article [How to live?](/articles/how_to_live/) and [What to value?](/tangled_thoughts/philosophy_philosophical_ramblings_what_to_value/)
 
 ## 2. The Argument

@@ -8,7 +8,7 @@ tags: ["Philosophy"]
 
 
 
-This is an extended version of something I previously wrote. If you're more interested in the core idea or essence, read [Philosophical Ramblings #08: What to Value?](/tangled_thoughts/philosophical_rambling_what_to_value/) instead.
+This is an extended version of something I previously wrote. If you're more interested in the core idea or essence, read [Philosophical Ramblings #08: What to Value?](/tangled_thoughts/philosophy_philosophical_ramblings_what_to_value/) instead.
 
 For this article, I used voice dictation and corrected the resulting errors using ChatGPT, so the style may feel a bit different from my other writings.
 

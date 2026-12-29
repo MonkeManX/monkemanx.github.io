@@ -78,7 +78,7 @@ The deeper issue is that we assume there is a fixed referent, "Paris," "the Eiff
 
 ### 5.3 Negotiation of Meaning
 
-As argued in the paper [*Disagreement and the Semantics of Normative and Evaluative Terms*](/articles/paper-summary/disagreements_semantics_of_normative_terms/), a constant process of negotiation occurs whenever we use evaluative language. But this is not limited to values, it applies to *all* essences. Every time we use a term like "tree," "grace," "morality," or "Paris," we participate in the creation and modification of its essence.
+As argued in the paper [*Disagreement and the Semantics of Normative and Evaluative Terms*](/paper-summary/disagreements_semantics_of_normative_terms/), a constant process of negotiation occurs whenever we use evaluative language. But this is not limited to values, it applies to *all* essences. Every time we use a term like "tree," "grace," "morality," or "Paris," we participate in the creation and modification of its essence.
 
 Consider: someone points to a shrub and calls it a tree. Someone else says: "No, that is not a tree, you are wrong." What is happening here is not that there is some essence of "treeness" and one person is right while the other is wrong. Rather, they are negotiating what the term means. They are in the process of creating meaning.
 

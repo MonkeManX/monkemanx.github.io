@@ -96,4 +96,4 @@ The problem with language is, as this article points out, that we often mean dif
 
 On top of that, sometimes we ourselves don’t even fully know what we mean. This was highlighted in the paper [Many, but Almost One](/paper-summary/many_almost_one/), where even apparently simple terms like house are underspecified, is the garage included? The lawn? A shed? It’s not obvious, even to the speaker.
 
-Further complicating matters, everyday language isn’t only about conveying meanings. We also try to get others to accept our meaning, as pointed out in [Disagreement and the Semantics of Normative and Evaluative Terms]((/paper-summary/disagreements_semantics_ofnormative_terms/).). Conversation becomes partly a negotiation over definitions.
+Further complicating matters, everyday language isn’t only about conveying meanings. We also try to get others to accept our meaning, as pointed out in [Disagreement and the Semantics of Normative and Evaluative Terms](/paper-summary/disagreements_semantics_of_normative_terms/). Conversation becomes partly a negotiation over definitions.

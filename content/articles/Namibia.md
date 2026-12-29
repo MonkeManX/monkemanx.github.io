@@ -312,7 +312,7 @@ Not much happened today. We drove from our campsite to visit Vingerklip Rock, wh
 
 {{< photo "namibia/vingerklip/IMG_20250228_085137180.jpg" >}}
 
-In the afternoon, I found myself in a reflective mood. Maybe it was because I had some time during the drive and finished reading the book *Stoner*. It made me think about what it means to live a fulfilling life, about the journey so far, about the mundane versus the divine, and about virtue. I ended up writing down my [incoherent ramblings](/tangled_thoughts/stoicism_and_ramblings/).
+In the afternoon, I found myself in a reflective mood. Maybe it was because I had some time during the drive and finished reading the book *Stoner*. It made me think about what it means to live a fulfilling life, about the journey so far, about the mundane versus the divine, and about virtue. I ended up writing down my [incoherent ramblings](/tangled_thoughts/philosophy_philosophical_ramblings_stoicism_and_ramblings/).
 
 On a happier note, we spotted some Chacma baboons by the roadside. They looked so fluffy! And just like in Sossusvlei, the night sky was breathtaking. There were so many stars, all shining so brightly.
 
