@@ -1,6 +1,8 @@
 ---
 title: Lain
 date: 2024-07-10
+weight: 8
+cover: "attachments/lain-wired.jpg"
 ---
 
 [Serial Experiment Lain](https://en.wikipedia.org/wiki/Serial_Experiments_Lain) is an anime from 1998, dealing with a variety of themes such as identity and consciousness, these are poems based on it.

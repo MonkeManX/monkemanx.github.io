@@ -1674,9 +1674,10 @@ In Phase 2, we iteratively construct a new basic solution, improving the objecti
 The **simplex algorithm** has a very insightful geometric interpretation, particularly in the context of two-dimensional optimization problems.
 
 <figure style="text-align: center; margin: auto;">
-    <iframe width="600" height="300" 
-            src="https://www.youtube.com/watch?v=mHgv6kKOl6g&t=226" 
-            style="display: block; margin: auto;" 
+    <iframe width="600"
+            src="https://www.youtube.com/embed/mHgv6kKOl6g?start=226"
+            style="display: block; margin: auto; border: 0; aspect-ratio: 16 / 9;"
+            referrerpolicy="strict-origin-when-cross-origin"
             allowfullscreen>
     </iframe>
     <figcaption style="margin-top: 10px; text-align: center;">

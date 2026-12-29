@@ -44,7 +44,7 @@
          Use (index $paginator.Pagers (sub $i 1)) because the pager slice is 0-indexed.
       */}}
       {{ $page := index $paginator.Pagers (sub $i 1) }}
-      <li class="page-item{{ if eq $paginator.PageNumber $i }} active{{ end }}">
+      <li class="page-item{{ if eq $paginator.PageNumber $i }} active{{ else if gt (math.Abs (sub $paginator.PageNumber $i)) 1 }} page-far{{ end }}">
         <a class="page-link" href="{{ $page.URL }}">{{ $i }}</a>
       </li>
     {{ end }}

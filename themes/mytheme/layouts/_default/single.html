@@ -2,9 +2,10 @@
 <div class="article-content"> 
   <h1> {{ .Title }} </h1>
   
+  {{ if not (or (eq .Section "poetry") (eq .Title "Favorites")) }}
   <p class="pub-date">
   
-  {{ if or (eq .Title "Favorites") (eq .Title "Lost") (eq .Title "俳句") (eq .Title "Lain") (eq .Title "About" )}}
+  {{ if eq .Title "About" }}
     {{ .Lastmod.Format "January 2, 2006" }}
   {{ else }}
       {{ time.Format "January 2, 2006" .PublishDate }}
@@ -18,10 +19,15 @@
     {{ .ReadingTime }}min read
   {{ end }}
 </p>
+  {{ end }}
   
   {{ partial "article-audio.html" . }}
 
-  {{ .Content }}
+  {{ if eq .Section "poetry" }}
+    {{ partial "poems.html" . }}
+  {{ else }}
+    {{ .Content }}
+  {{ end }}
 
 {{ if or (eq .Section "articles") (eq .Section "paper-summary") }}
 

@@ -67,7 +67,7 @@ Gone is the era when each click to a website felt exciting and full of life, now
 
 {{< /link_groups >}}
 
-## Lainchan-Webring
+### Lainchan-Webring
 
 {{< webring >}}
 <a href="https://yukinu.com"><img src="/banner/yukinu.gif" alt="Yukinu" /></a>

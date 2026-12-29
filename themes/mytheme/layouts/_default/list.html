@@ -36,12 +36,11 @@
 
 {{ else if (eq .Type "poetry") }}
 
+  <h1>Poetry Collections</h1>
   <p>Various unoriginal pieces of data, sometimes arranged to sound like they are more than they are, conjured up by my mind and transferred to 0s and 1s on the wired -- to form a minuscule thread, in a vain attempt to leave a trace; becoming part of someone else's ghost.
   More to calm myself than to elude the unavoidable fate of total data loss.</p>
 
-  <ul class="poetry-ul">
-    {{ partial "writings.html" . }}
-  </ul>
+  {{ partial "writings.html" . }}
 
 {{ else }}
 
@@ -49,8 +48,8 @@
     {{ if eq .Name "Articles" }}
       <h1> Articles </h1>
     {{ else }}
-      <h1> Paper-Summaries </h1>
-      <p>These are Paper-Summaries and as such they only represent my understanding of the papers and only the information I personally found noteworthy.
+      <h1> Paper Summaries </h1>
+      <p>These are paper summaries and as such they only represent my understanding of the papers and only the information I personally found noteworthy.
       I recommend reading the papers instead for the complete picture.</p>
     {{ end }}
     {{ partial "topic-row.html" . }}

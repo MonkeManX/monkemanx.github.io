@@ -1,0 +1,87 @@
+{{- /* A collection of poems: the names on the left, one poem at a time on the right */ -}}
+<div class="poems">
+{{ .Content }}
+{{- /* Links from before a poem moved to another collection */ -}}
+{{ range $old, $new := .Params.moved }}<span id="{{ $old }}" data-poem="{{ relURL $new }}"></span>{{ end }}
+</div>
+<script>
+(() => {
+  // Old links to a poem that moved lead to its new place
+  const wanted = () => document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  const moved = wanted()?.dataset.poem;
+  if (moved) return location.replace(moved);
+
+  // Without JavaScript the poems are simply below each other
+  const box = document.querySelector('.poems');
+  const poems = [...box.querySelectorAll('.complete-container')];
+  if (poems.length < 2) return;
+
+  const name = poem => {
+    const title = poem.querySelector('.poem-title');
+    if (title) return title.textContent.trim();
+    // Without a title: the name at the end ("~ Soup"), or the first line
+    const lines = poem.querySelector('pre').textContent.trim().split('\n');
+    const last = lines[lines.length - 1].trim();
+    if (last.startsWith('~')) return last.slice(1).trim();
+    const line = lines[0].replace(/[\s,.;:–—-]+$/, '');
+    return line.length > 45 ? line.slice(0, 45).replace(/\s+\S*$/, '') + ' …' : line;
+  };
+  const link = (text, className) => Object.assign(document.createElement('a'), { textContent: text, className });
+
+  const names = document.createElement('div'), stage = document.createElement('div'), pager = document.createElement('div');
+  names.className = 'poem-names';
+  names.setAttribute('role', 'navigation');
+  names.setAttribute('aria-label', 'Poems');
+  stage.className = 'poem-stage';
+  pager.className = 'poem-pager';
+  const links = poems.map(poem => link(name(poem), ''));
+  // The same names as a selection box, shown instead of the list on phones
+  const select = document.createElement('select');
+  select.className = 'poem-select';
+  select.setAttribute('aria-label', 'Poem');
+  select.append(...poems.map(poem => new Option(name(poem), '#' + poem.id)));
+  const back = link('← Previous', 'poem-back'), next = link('Next →', 'poem-next');
+  names.append(...links);
+  pager.append(back, next);
+  poems[0].before(names, select, stage);
+  stage.append(...poems, pager);
+
+  const show = i => {
+    select.selectedIndex = i;
+    poems.forEach((poem, k) => { poem.hidden = k !== i; });
+    links.forEach((a, k) => {
+      a.href = '#' + poems[k].id;
+      if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+    [[back, i - 1], [next, i + 1]].forEach(([a, k]) => {
+      a.hidden = !poems[k];
+      if (poems[k]) a.href = '#' + poems[k].id;
+    });
+  };
+  const go = address => {
+    if (address !== location.hash) history.pushState(null, '', address);
+    fromAddress();
+  };
+  const fromAddress = () => show(Math.max(0, poems.indexOf(wanted())));
+
+  box.addEventListener('click', event => {
+    const a = event.target.closest('.poem-names a, .poem-pager a');
+    if (!a || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    go(a.getAttribute('href'));
+    const top = stage.getBoundingClientRect().top;
+    if (top < 0 || top > innerHeight / 2) stage.scrollIntoView();
+  });
+  // Left and right arrow keys, but not while typing or with the subscribe box open
+  addEventListener('keydown', event => {
+    const a = { ArrowLeft: back, ArrowRight: next }[event.key];
+    if (!a || a.hidden || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    if (event.target.closest?.('input, textarea, select') || document.querySelector('dialog[open]')) return;
+    event.preventDefault();
+    a.click();
+  });
+  select.addEventListener('change', () => go(select.value));
+  addEventListener('popstate', fromAddress);
+  fromAddress();
+})();
+</script>

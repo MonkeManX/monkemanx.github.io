@@ -8,7 +8,7 @@ When I was a child, I regularly went to guitar practice, where I would sit with 
 
 {{< rawhtml >}}
 <figure>
-    <iframe width="600" height="300" style="display: block; margin: auto;"src="https://youtu.be/aleh4SL6mfY?si=GwVzxI9C4fWubMgi"></iframe>
+    <iframe width="600" style="display: block; margin: auto; border: 0; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/aleh4SL6mfY" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     <figcaption style="margin-top: 10px">Here, you can see a <i>Rumba Flamenco</i> song. Naturally, I was much worse than him and played much easier songs.</figcaption>
 </figure>
 {{< /rawhtml >}}

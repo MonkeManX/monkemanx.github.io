@@ -179,7 +179,7 @@ This can be explained by first realizing that humans have free will and differen
 
 {{< rawhtml >}}
 <figure>
-    <iframe width="600" height="300" style="display: block; margin: auto;" src="https://www.youtube.com/watch?v=CgYGyRt5kVI"></iframe>
+    <iframe width="600" style="display: block; margin: auto; border: 0; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/CgYGyRt5kVI" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     <figcaption style="margin-top: 10px">Here, you can see a chaotic pendulum, which showcases how small changes in the beginning configuration can lead to radically different results.</figcaption>
 </figure>
 {{< /rawhtml >}}

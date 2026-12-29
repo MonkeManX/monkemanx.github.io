@@ -34,7 +34,7 @@
   {{- end -}}
   {{- with $cards }}
 <section>
-<h2 id="{{ anchorize $group.name }}">{{ $group.name }}</h2>
+<h3 id="{{ anchorize $group.name }}">{{ $group.name }}</h3>
 <div class="favorites{{ if $group.square }} square{{ end }}">{{ range . }}{{ partial "favorite-card.html" (dict "card" . "square" $group.square) }}{{ end }}</div>
 <button type="button" class="favorites-more" hidden></button>
 </section>

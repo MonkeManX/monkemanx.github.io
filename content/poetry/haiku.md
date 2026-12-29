@@ -1,6 +1,8 @@
 ---
 title: 俳句
 date: 2024-06-03
+weight: 7
+cover: "attachments/japanese_landscape.png"
 ---
 
 Haiku is a Japanese poem structure that consists out of three lines with the first and last line having 5 syllables and the second line having 7 syllables.
@@ -40,7 +42,7 @@ Chirp Chirp! Silence again.
 
 
 {{< haiku >}}
-Leaves flattering erratically 
+Leaves fluttering erratically 
 Thud! Foliage descent
 Calm Leaves again
 

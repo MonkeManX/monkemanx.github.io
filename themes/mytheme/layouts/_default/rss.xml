@@ -95,7 +95,8 @@
       {{- with $authorEmail }}<author>{{ . }}{{ with $authorName }} ({{ . }}){{ end }}</author>{{ end }}
       {{- with .poem }}
       <category>Poetry</category>
-      <guid isPermaLink="false">{{ $page.Permalink }}#{{ .date }}-{{ .title | default .id | urlize }}</guid>
+      {{- /* The same for every collection, so moving a poem does not make it new */}}
+      <guid isPermaLink="false">{{ "poetry/lost/" | absURL }}#{{ .date }}-{{ .title | default .id | urlize }}</guid>
       <description>{{ printf "<pre style=\"white-space: pre-wrap; font-family: inherit;\">%s</pre>" (trim .text "\r\n") | transform.XMLEscape | safeHTML }}</description>
       {{- else }}
       {{- range $page.Params.tags }}

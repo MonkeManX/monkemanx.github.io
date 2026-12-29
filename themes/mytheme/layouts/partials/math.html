@@ -5,6 +5,20 @@
     tex: {
       displayMath: [['\\[', '\\]'], ['$$', '$$']],  // block
       inlineMath: [['\\(', '\\)']]                  // inline
+    },
+    options: {
+      renderActions: {
+        // Mark formulas within a sentence that are wider than the text, so they can scroll on phones
+        wide: [210, doc => {
+          for (const math of doc.math) {
+            const box = math.typesetRoot;
+            if (!box || math.display || math.measured || box.querySelector('mjx-lazy')) continue;
+            math.measured = true;
+            const text = box.closest('p, li, td, div');
+            if (text && box.offsetWidth > text.clientWidth) box.classList.add('wide-formula');
+          }
+        }, () => {}]
+      }
     }
   };
 </script>

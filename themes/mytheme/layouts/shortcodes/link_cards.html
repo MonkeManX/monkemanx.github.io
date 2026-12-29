@@ -4,7 +4,7 @@
 */ -}}
 {{- $items := findRESubmatch `(?m)^[-*] +(.+?\))(?: +[-–—] +(.*))?$` .Inner -}}
 <section>
-<h2 id="{{ anchorize (.Get 0) }}">{{ .Get 0 }}</h2>
+<h3 id="{{ anchorize (.Get 0) }}">{{ .Get 0 }}</h3>
 <div class="link-cards">
 {{- range $items }}
 <div class="link-card"><span class="link-name">{{ index . 1 | markdownify }}</span>{{ with index . 2 }}<span class="link-text" title="{{ . | markdownify | plainify | htmlUnescape }}">{{ . | markdownify }}</span>{{ end }}</div>

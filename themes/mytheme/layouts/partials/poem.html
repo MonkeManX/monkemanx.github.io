@@ -1,0 +1,6 @@
+<div class="complete-container" id="{{ .id }}">
+  <div class="p-container">
+    {{ with .title }}<div class="poem-title">{{ . }}</div>{{ end }}
+    <pre class="poem-pre">{{ trim .text "\r\n" | safeHTML }}</pre>
+  </div>
+</div>
