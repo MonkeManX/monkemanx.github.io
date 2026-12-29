@@ -2,6 +2,7 @@
 title: "Frida (2002)"
 date: 2025-04-09 22:00:00
 tags: ["Movie"]
+rating: 9
 ---
 
 {{< thought_image image="/attachments/frida.png" >}}

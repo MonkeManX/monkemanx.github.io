@@ -578,9 +578,17 @@ nav[aria-label="Page navigation"] {
 * For the lainchan Webring
 * -------
 */
+.banners {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
 .banners img {
-	height: 60px;
-	width: 240px;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 1;
 }
 
 /*
@@ -1299,3 +1307,183 @@ a.tag-chip.all-tags:focus-visible {
 @media (max-width: 600px) {
   .slider-track { height: min(var(--slider-height), 75vw); }
 }
+
+/* Favorites: grid of posters on the Media and About pages */
+.favorite-groups {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px 26px;
+  margin: 0 0 20px;
+}
+
+.favorite-groups h2 {
+  margin: 10px 0 8px;
+  font-size: 1.1em;
+}
+
+.favorites {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.favorite[hidden], .favorites-more[hidden] { display: none; }
+
+.favorites-more {
+  display: block;
+  margin: 0 0 20px;
+  padding: 0.35em 0.8em;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  background: none;
+  color: #444;
+  font: inherit;
+  font-size: 0.9em;
+  cursor: pointer;
+}
+
+.favorites-more:hover, .favorites-more:focus-visible { background: #444; color: #fff; }
+
+.favorite {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #222;
+  color: #fff;
+  text-decoration: none;
+}
+
+.favorites.square .favorite { aspect-ratio: 1; }
+
+.favorite img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.favorite-info {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  overflow: hidden;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.82);
+  opacity: 0;
+  transition: opacity 0.12s ease;
+}
+
+.favorite:hover .favorite-info,
+.favorite:focus-visible .favorite-info { opacity: 1; }
+
+.favorite-title {
+  font-weight: bold;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.favorite-text {
+  font-size: 0.8em;
+  line-height: 1.35;
+}
+
+.favorite-rating {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  padding: 1px 5px;
+  border-radius: 5px;
+  font-size: 0.72em;
+  font-weight: bold;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.78);
+}
+
+/* The small posters grow on hover, towards the middle of their group, so the text is readable */
+@media (hover: hover) {
+  .favorite { transition: transform 0.12s ease-out; }
+  .favorite:nth-child(odd) { transform-origin: left center; }
+  .favorite:nth-child(even) { transform-origin: right center; }
+  .favorite:hover, .favorite:focus-visible { transform: scale(1.5); z-index: 5; }
+  /* A short delay, so nothing moves when the mouse only passes over */
+  .favorite:hover, .favorite:hover .favorite-info { transition-delay: 0.12s; }
+  .favorites.square .favorite:hover, .favorites.square .favorite:focus-visible { transform: scale(1.6); }
+  .favorite-info { padding: 6px; gap: 2px; font-size: 0.54em; }
+  .favorite-text { font-size: 0.88em; line-height: 1.3; }
+  .favorite:hover .favorite-rating, .favorite:focus-visible .favorite-rating { font-size: 0.45em; right: 5px; bottom: 5px; padding: 1px 4px; }
+}
+
+@media (max-width: 800px) {
+  .favorite-groups { grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+}
+
+/* Touch screens have no hover: always show the title at the top */
+@media (hover: none) {
+  .favorite-info {
+    inset: 0 0 auto;
+    padding: 6px;
+    font-size: 0.7em;
+    opacity: 1;
+    background: rgba(0, 0, 0, 0.68);
+  }
+  .favorite-text { display: none; }
+}
+
+
+/* Links page: links as small cards */
+.link-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+  margin: 0 0 20px;
+}
+
+.link-card {
+  padding: 6px 9px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.link-card[hidden] { display: none; }
+
+.link-name {
+  display: block;
+  font-weight: bold;
+  font-size: 0.88em;
+  line-height: 1.25;
+}
+
+/* Two lines at most; the full text appears when hovering */
+.link-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  margin-top: 2px;
+  color: #555;
+  font-size: 0.76em;
+  line-height: 1.3;
+}
+
+@media (max-width: 500px) {
+  .link-cards { grid-template-columns: 1fr 1fr; }
+  .link-text { -webkit-line-clamp: 3; line-clamp: 3; }
+}
+
+/* "Read more" without the box of other details elements */
+details.more {
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+details.more summary { font-weight: normal; }

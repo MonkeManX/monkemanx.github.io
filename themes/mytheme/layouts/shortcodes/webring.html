@@ -1,0 +1,26 @@
+{{- /* Two rows of random banners, a button opens the rest. The others sit in a template, so they load only when shown. */ -}}
+<div class="banners"></div>
+<button type="button" class="favorites-more" hidden></button>
+<template>{{ .Inner | safeHTML }}</template>
+<script>
+(() => {
+  const template = document.currentScript.previousElementSibling;
+  const button = template.previousElementSibling, grid = button.previousElementSibling;
+  const banners = [...template.content.querySelectorAll('a')];
+  for (let i = banners.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [banners[i], banners[j]] = [banners[j], banners[i]];
+  }
+  let open = false;
+  const update = () => {
+    const some = getComputedStyle(grid).gridTemplateColumns.split(' ').length * 2;
+    grid.replaceChildren(...(open ? banners : banners.slice(0, some)));
+    button.hidden = banners.length <= some;
+    button.textContent = open ? 'Show less' : `Show all ${banners.length}`;
+    button.setAttribute('aria-expanded', open);
+  };
+  button.addEventListener('click', () => { open = !open; update(); });
+  addEventListener('resize', () => { if (!open) update(); });
+  update();
+})();
+</script>

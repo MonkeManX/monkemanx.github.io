@@ -6,6 +6,7 @@ import subprocess
 import sys
 import threading
 
+import posters
 import strip_gps
 
 try:
@@ -42,6 +43,7 @@ def main():
                           future=flag(args, "-F", "--buildFuture"),
                           expired=flag(args, "-E", "--buildExpired"))
     if command not in {"server", "serve"}:
+        posters.fetch_missing(stop)
         if not strip_gps.strip(strip_gps.media_files()):
             return 1
         try:
@@ -53,6 +55,7 @@ def main():
     worker = threading.Thread(target=generator.watch, args=(stop,), name="article-narration", daemon=True)
     worker.start()
     threading.Thread(target=strip_gps.watch, args=(stop,), name="strip-gps", daemon=True).start()
+    threading.Thread(target=posters.watch, args=(stop,), name="posters", daemon=True).start()
     process = None
     try:
         process = subprocess.Popen([binary, *args], start_new_session=True)

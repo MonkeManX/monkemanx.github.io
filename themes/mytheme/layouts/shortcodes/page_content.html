@@ -1,0 +1,2 @@
+{{- /* Shows the content of another page here: page_content "/media" */ -}}
+{{- with site.GetPage (.Get 0) }}{{ .Content }}{{ else }}{{ errorf "page_content: page %q not found (%s)" (.Get 0) .Position }}{{ end -}}

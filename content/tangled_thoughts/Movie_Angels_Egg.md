@@ -2,6 +2,9 @@
 title: Angel's Egg (1985)
 date: 2025-01-12 23:00:00
 tags: ["Movie"]
+favorite: true
+rating: 9
+poster: "/attachments/AngelsEgg1985.jpg"
 aliases: ["/tangled_thoughts/movie_angles_egg/"]
 ---
 

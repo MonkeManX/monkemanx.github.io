@@ -1,0 +1,64 @@
+{{- /* Poster grids from data/favorites.yaml and every page with "favorite" in its front matter */ -}}
+{{- $marked := slice -}}
+{{- range site.RegularPages.ByDate.Reverse }}{{ if .Params.favorite }}{{ $marked = $marked | append . }}{{ end }}{{ end -}}
+{{- $names := slice -}}
+{{- $placed := slice -}}
+{{- range hugo.Data.favorites.groups }}{{ $names = $names | append .name }}{{ end -}}
+<div class="favorite-groups">
+{{- range $group := hugo.Data.favorites.groups -}}
+  {{- $cards := slice -}}
+  {{- range $marked -}}
+    {{- $here := false -}}
+    {{- if ne (printf "%T" .Params.favorite) "bool" -}}
+      {{- $here = eq (string .Params.favorite) $group.name -}}
+    {{- else if $group.tag -}}
+      {{- $here = gt (len (intersect (.Params.tags | default slice) (slice | append $group.tag))) 0 -}}
+    {{- end -}}
+    {{- if and $here (not (in $placed .RelPermalink)) -}}
+      {{- $placed = $placed | append .RelPermalink -}}
+      {{- $image := .Params.poster -}}
+      {{- $file := resources.GetMatch (printf "posters/%s.*" .File.ContentBaseName) -}}
+      {{- if and (not $image) (not $file) -}}
+        {{- with findRESubmatch `image="([^"]+)"` .RawContent 1 }}{{ $image = index . 0 1 }}{{ end -}}
+      {{- end -}}
+      {{- $text := .Description -}}
+      {{- if not $text -}}
+        {{- $text = .Content | replaceRE `(?s)<(style|script)[^>]*>.*?</(style|script)>` "" | plainify | htmlUnescape | strings.TrimSpace -}}
+      {{- end -}}
+      {{- $card := dict "title" .Title "link" .RelPermalink "text" $text "rating" .Params.rating "poster" $image "file" $file -}}
+      {{- $cards = $cards | append $card -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range $group.items -}}
+    {{- $cards = $cards | append (merge . (dict "text" (.text | default "" | markdownify | plainify | htmlUnescape))) -}}
+  {{- end -}}
+  {{- with $cards }}
+<section>
+<h2 id="{{ anchorize $group.name }}">{{ $group.name }}</h2>
+<div class="favorites{{ if $group.square }} square{{ end }}">{{ range . }}{{ partial "favorite-card.html" (dict "card" . "square" $group.square) }}{{ end }}</div>
+<button type="button" class="favorites-more" hidden></button>
+</section>
+  {{- end -}}
+{{- end }}
+</div>
+<script>
+(() => {
+  // Show two rows per group; the button opens and closes the rest
+  const groups = [...document.querySelectorAll('.favorites')].map((grid) => {
+    const button = grid.nextElementSibling, cards = [...grid.children];
+    let open = false;
+    const update = () => {
+      const shown = getComputedStyle(grid).gridTemplateColumns.split(' ').length * 2;
+      cards.forEach((card, i) => { card.hidden = !open && i >= shown; });
+      button.hidden = cards.length <= shown;
+      button.textContent = open ? 'Show less' : `Show all ${cards.length}`;
+      button.setAttribute('aria-expanded', open);
+    };
+    button.addEventListener('click', () => { open = !open; update(); });
+    update();
+    return update;
+  });
+  addEventListener('resize', () => groups.forEach((update) => update()));
+})();
+</script>
+{{- range $marked }}{{ if not (in $placed .RelPermalink) }}{{ warnf "Favorite %q has no group: use a tag or a name from data/favorites.yaml (%s)" .Title .File.Path }}{{ end }}{{ end -}}

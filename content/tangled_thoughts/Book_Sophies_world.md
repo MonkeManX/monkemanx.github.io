@@ -2,6 +2,7 @@
 title: "Sophie's World"
 date: 2025-04-18 15:00:00
 tags: ["Book"]
+favorite: "Philosophy Stuff"
 ---
 
 

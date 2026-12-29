@@ -1,0 +1,111 @@
+# Favorites on the Media and About pages.
+#
+# A review appears here by itself with this in its front matter:
+#   favorite: true
+#   rating: 8            # optional
+#   poster: "/attachments/x.jpg"  # optional, otherwise assets/posters/<file name>.* or the first picture
+# Its group is the one with a matching tag; favorite: "Webserials" picks a group by name.
+# Newest review first, then the items below in their order. Four are shown, a button opens the rest.
+#
+# "items" are favorites without a review. Delete one here once its review is marked as a favorite.
+
+groups:
+  - name: "Movies"
+    tag: Movie
+    items:
+  - name: "TV & Anime"
+    tag: [TV-Show, Anime]
+    items:
+      - title: "Legion"
+        poster: "/attachments/legion_show.jpg"
+        link: "https://www.imdb.com/title/tt5114356/"
+        text: "Legion follows the story of David, a man diagnosed with schizophrenia who has spent much of his life institutionalized. As the series unfolds, David starts to question if there might be more to his condition than just illness. While Legion may not be the most coherent or straightforward show (it is rather surreal at times), it stands out for its creativity, unique storytelling, visual style, and Aubrey Plaza's performance. Later seasons are worse then the earlier ones."
+      - title: "True Detective"
+        poster: "/attachments/fAZpwffGhMQvk8SrrMnILcXtbQH-2833300379.jpg"
+        link: "https://www.imdb.com/title/tt2356777/"
+        text: "All seasons are excellent (except season 2, which is merely good). Each season is stylistically and thematically unique, and every season has at least one moment where I thought: this is so unique, I’ve never seen anyone do something like this before."
+      - title: "Hinamatsuri"
+        poster: "/attachments/Hinamatsuri.jpg"
+        link: "https://myanimelist.net/anime/36296/Hinamatsuri"
+        text: "A hilarious slice-of-life anime that is also incredibly cute. It’s about a yakuza who, through surreal circumstances, suddenly becomes the caregiver of a girl, leading to their wacky adventures."
+  - name: "Books"
+    tag: Book
+    items:
+      - title: "The Things They Carried"
+        poster: "/attachments/The_Things_They_Carried.jpg"
+        link: "https://www.goodreads.com/book/show/133518.The_Things_They_Carried"
+        text: "So often, one hears sad stories, such as people dying in war. But our emotional reaction to such events is often negligible. This book, instead of trying to tell us the real truth, conveys story truth, capturing the emotion of the narrative. It is a collection of beautifully connected short stories."
+      - title: "Notes from Underground"
+        poster: "/attachments/notes_from_underground.jpg"
+        link: "https://www.goodreads.com/book/show/49455.Notes_from_Underground"
+        text: "A Russian novel, it is seperated into two parts the first part deals with the protagonist thoughts and philosophical outlook and are written as a monologue. The second part is a more regular story, which shows the consequences of the protagonist philosophical outlook. Though I like the book, it's hard to recommend, the first part is mostly an repsonse to occurrent philosophical theory at that date (e.g. determinism, rational egoism, nihilism and utopianism) and without the background hard to read, the second part is much more understable though. I think it gives an important lesson of what not to become."
+      - title: "Old Possum's Book of Practical Cats"
+        poster: "/attachments/possums_book.jpg"
+        link: "https://www.goodreads.com/book/show/402128.Old_Possum_s_Book_of_Practical_Cats"
+        text: "It's a collection of silly poems about cats. Fun to read."
+  - name: "Short stories/Fables"
+    items:
+      - title: "I Have No Mouth, and I Must Scream"
+        poster: "/attachments/IHaveNoMouth.jpg"
+        link: "https://www.goodreads.com/book/show/415459.I_Have_No_Mouth_I_Must_Scream"
+        text: "Is about technological misuse and the human resilience in the face of existential horror."
+      - title: "The Last Question"
+        poster: "/attachments/lastquestion.jpg"
+        link: "https://users.ece.cmu.edu/~gamvrosi/thelastq.html"
+        text: "Explores the limits of scientific advancement and knowledge."
+      - title: "The Fable of the Dragon Tyrant"
+        poster: "/attachments/dragon_tyrant.jpg"
+        link: "https://nickbostrom.com/fable/dragon"
+        text: "A Story about Death."
+      - title: "'The Bird' from Emerald Circus"
+        poster: "/attachments/emerald_circus.jpg"
+        link: "https://www.goodreads.com/book/show/34218720-the-emerald-circus"
+        text: "Beautiful story."
+  - name: "Webserials"
+    items:
+      - title: "I shall seal the Heaven"
+        poster: "/attachments/ISSTH.jpg"
+        link: "https://www.novelupdates.com/series/i-shall-seal-the-heavens/"
+        text: "This was the first Xianxia novel I ever read, and as such, it is dear to my heart. It is a solid book that made me shed a tear at one part, with classic Xianxia tropes, perfect for people without experience with the genre."
+      - title: "Reverend Insanity"
+        poster: "/attachments/reverend_insanity.jpg"
+        link: "https://www.novelupdates.com/series/reverend-insanity/"
+        text: "Another Xianxia book, it is famous for its ruthless protagonist and great story. If one has read enough Xianxia, it is a great story that subverts the classical Xianxia tropes. What I like most about the story are the \"Legends of Ren Zu\" interspersed throughout the novel, which tell the creation myth of the novel's world. One last thing to keep in mind is that the book wasn't finished due to it being banned for being too critical of the Chinese government."
+      - title: "Lord of Mysteries"
+        poster: "/attachments/Lord-of-the-Mysteries.jpeg"
+        link: "https://www.novelupdates.com/series/lord-of-the-mysteries/"
+        text: "To get the negatives out of the way, it's a slow story that only starts to ramp up after 200 chapters. Although the characters are fun, they are not meaningfully deep. Now for the positives: the story is good, and the world-building in this novel is among the best I've read."
+      - title: "Katalepsis"
+        poster: "/attachments/Katalepsis.jpg"
+        link: "https://katalepsis.net/"
+        text: "A great story about a girl who is constantly plagued by horrifying visions and her quest to uncover the truth behind them. It is a cosmic Lovecraftian horror novel with great characters and a compelling story, though it involves a lot of lesbian sex and character drama."
+      - title: "Necroepilogos"
+        poster: "/attachments/Necroepilogos.jpg"
+        link: "https://www.royalroad.com/fiction/59967/necroepilogos"
+        text: "From the same author of Katalepsis, this time it's an amazing post-apocalyptic sci-fi story. The world-building is deep and rich, and each character is unique, with understandable motives for their actions and well-developed character arcs."
+      - title: "Beware of the Chicken"
+        poster: "/attachments/beware_of_chicken.jpg"
+        link: "https://www.royalroad.com/fiction/39408/beware-of-chicken"
+        text: "Another web-serial that subverts the classical Xianxia tropes, where our protagonist decides against defying the heavens and pursuing cultivation for greater heights. Instead, he chooses to become a simple farmer and make the most out of his life. It's a wholesome slice-of-life story that warms one's heart."
+  - name: "Music Albums"
+    tag: Music
+    square: true
+    items:
+      - title: "La Düsseldorf by La Düsseldorf"
+        poster: "/attachments/la-dusseldorf-la-dusseldorf.jpg"
+        link: "https://rateyourmusic.com/release/album/la-dusseldorf/la-dusseldorf-4/"
+        text: "This is a Krautrock album—a genre that combines psychedelic elements with rock. The movement originated in West Germany in the 1960s and can be seen as a predecessor to punk and post-punk. *La Düsseldorf*—which is also the name of a German city—is a strong representation of this style. The first 20 minutes of the album consist of a single repeated phrase: **\"Düsseldorf\"**, sung over and over again. This is paired with a minimal, repetitive and rhythmic groove, hypnotizes and captivates the listener."
+  - name: "Philosophy Stuff"
+    items:
+      - title: "Metaethics: An Introduction"
+        poster: "/attachments/metaethics_an_introduction.jpg"
+        link: "https://www.amazon.de/-/en/Andrew-Fisher/dp/1844652580"
+        text: "A very readable introduction to metaethics, not too long, suitable even for laypeople, that covers the most important branches of the field. However, it is not a complete account, as it does not, for example, include 'response-dependence theories' or 'constructivism."
+      - title: "Knowledge: A Very Short Introduction"
+        poster: "/attachments/knowledge_introduction.jpg"
+        link: "https://academic.oup.com/book/461"
+        text: "An introduction to epistemology and the theory of knowledge, it is roughly 150 pages long and covers topics such as rationalism, empiricism, skepticism, justified true belief, Gettier problems, and much more. It includes numerous examples, most of which are highly illustrative."
+      - title: "The Symposium"
+        poster: "/attachments/symposium.jpg"
+        link: "/articles/symposium/"
+        text: "In the book Symposium by Plato, various people give eulogies on the nature of love."

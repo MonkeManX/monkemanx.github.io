@@ -2,6 +2,7 @@
 title: "I'm an Infinite Regressor, But I've Got Stories to Tell"
 date: 2025-03-08 22:00:00
 tags: ["Book"]
+favorite: "Webserials"
 ---
 
 {{< book image="/attachments/c4jerujfelw50c11fo23xv1u.webp" >}}

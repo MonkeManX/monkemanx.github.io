@@ -2,6 +2,7 @@
 title: "戸川純"
 date: 2025-03-19 17:00:00
 tags: ["Music"]
+favorite: true
 ---
 
 {{< thought_image image="/attachments/tamahime-jun-togawa.jpg" >}}

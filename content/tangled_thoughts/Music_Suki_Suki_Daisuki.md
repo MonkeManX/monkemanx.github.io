@@ -2,6 +2,7 @@
 title: "Suki-suki-daisuki (2016)"
 date: 2025-03-19 14:00:00
 tags: ["Music"]
+favorite: true
 ---
 
 {{< thought_image image="/attachments/suki-suki-jun.jpg" >}}

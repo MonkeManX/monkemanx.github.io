@@ -92,6 +92,10 @@ The scripts, requirements, and tests in `tools/tts/` remain versioned so the loc
 
 `./hugo` also removes GPS data from every photo and video in the repository, in the original files (`strip_gps.py`). `./hugo server` cleans everything at the start and then each new file within a few seconds. `./hugo` cleans before building and stops if a file cannot be cleaned. Image quality and other camera data stay the same. The system `hugo` command does not do this.
 
+## Movie posters
+
+A movie review with `favorite: true` appears in the poster grid on the About page (groups and entries without a review: `data/favorites.yaml`). If it has no `poster:` in its front matter, `./hugo` looks the movie up on Wikipedia by title and year (`posters.py`) and saves the poster as `assets/posters/<review file name>.jpg`. To use another picture, replace that file or set `poster: "/attachments/x.jpg"`. If nothing is found, the grid shows the first picture of the review. The system `hugo` command does not look up posters.
+
 ## Listening tests and measurements
 
 The bundled voice has a Chinese reference transcript. English is a primary language of the base checkpoint; German is experimental. Listen for pronunciation errors, omissions, and voice changes before publishing. A successful run does not establish acceptable narration quality.

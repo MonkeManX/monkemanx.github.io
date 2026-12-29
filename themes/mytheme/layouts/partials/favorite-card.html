@@ -1,0 +1,19 @@
+{{- /* One poster: rating in the corner, title and text on hover */ -}}
+{{- $card := .card -}}
+{{- $image := $card.file -}}
+{{- if and (not $image) $card.poster }}{{ $image = resources.Get (strings.TrimPrefix "/" $card.poster) }}{{ end -}}
+{{- $src := $card.poster -}}
+{{- with $image -}}
+  {{- $src = .RelPermalink -}}
+  {{- /* A wide screenshot is cropped to the shape of a poster. Formats Hugo cannot shrink are shown as they are. */ -}}
+  {{- $wide := try (gt .Width .Height) -}}
+  {{- $small := cond (and (not $.square) (not $wide.Err) ($wide.Value | default false)) (try (.Fill "400x600 jpg q82")) (try (.Fit "400x600 jpg q82")) -}}
+  {{- if not $small.Err }}{{ $src = $small.Value.RelPermalink }}{{ else if $card.poster }}{{ $src = $card.poster }}{{ end -}}
+{{- else -}}
+  {{- warnf "Favorite %q: picture %q not found" $card.title ($card.poster | default "") -}}
+{{- end -}}
+<a class="favorite" href="{{ $card.link }}"{{ if not (hasPrefix $card.link "/") }} target="_blank" rel="noopener noreferrer"{{ end }}>
+  {{ with $src }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}
+  <span class="favorite-info"><span class="favorite-title">{{ $card.title }}</span><span class="favorite-text">{{ $card.text | truncate (cond (eq $.square true) 100 200) }}</span></span>
+  {{ with $card.rating }}<span class="favorite-rating">{{ . }}/10</span>{{ end }}
+</a>

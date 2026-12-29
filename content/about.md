@@ -5,10 +5,6 @@ date: 2023-12-28 15:54:51Z
 
 I am a Computer Science student currently studying at the *Karlsruhe Institute of Technology in Germany*, with an interest in Artificial Intelligence (AI), especially in understanding how knowledge representation and multi-modularity can enhance the capabilities of intelligent agents.
 
-Two more pages on this site:
-- [Media](/media/): movies, books and other things I enjoyed or found interesting.
-- [Links](/links/): other websites worth visiting.
-
 
 {{< details "My Positions" "false" >}}
 
@@ -88,7 +84,12 @@ Feel free to contact me, I am happy about every email I receive: monkeman@cock.l
 <a download href="/monkeman_public.asc">public PGP Key</a>.
 {{</ rawhtml >}}
 
-{{< details "Old Contact Data" "false" >}}
-I am really unlucky with mails, monkeman@pissmail.com, is deprecated.
 
-{{< /details >}}
+# Media
+
+{{< page_content "/media" >}}
+
+
+# Links
+
+{{< page_content "/links" >}}

@@ -2,6 +2,8 @@
 title: 'Sirāt (2025)'
 date: 2025-12-16 20:00:00
 tags: ["Movie"]
+favorite: true
+poster: "/attachments/sirat-3573757048.jpg"
 ---
 
 {{< thought_image image="/attachments/sirat.jpg" >}}

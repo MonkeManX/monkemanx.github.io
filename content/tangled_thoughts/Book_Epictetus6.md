@@ -2,6 +2,7 @@
 title: "Epictetus: Discourses and Selected Writings"
 date: 2025-02-03 20:00:00
 tags: ["Book", "Epictetus"]
+favorite: "Philosophy Stuff"
 ---
 
 {{< book image="/attachments/epictetus_discourses.jpg" >}}

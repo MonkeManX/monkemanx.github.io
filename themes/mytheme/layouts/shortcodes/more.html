@@ -1,0 +1,4 @@
+{{- /* Text behind a small "Read more" */ -}}
+<details class="more"><summary>{{ .Get 0 | default "Read more" }}</summary>
+{{ .Inner | .Page.RenderString (dict "display" "block") }}
+</details>

@@ -2,6 +2,9 @@
 title: 'Ichi the Killer (2001)'
 date: 2025-10-07 20:00:00
 tags: ["Movie"]
+favorite: true
+rating: 8
+poster: "/attachments/Ichithekillerposter.jpg"
 ---
 
 {{< thought_image image="/attachments/ichi_the_killer.png" >}}

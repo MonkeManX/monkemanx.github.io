@@ -4,69 +4,69 @@ date: 2023-12-24 15:54:51Z
 created: 2023-12-18 06:24:57Z
 ---
 
-Back when the Internet was just getting started, the web was highly decentralized, consisting of many unique websites often operated by a single individual or a small group, each displaying its own distinct personality, not only in style but also in content.
-
-Nowadays, the web is far more centralized. When one searches the Internet, they most likely do it on "Google," which directs them to "YouTube" for videos, "Instagram" for personal images, and "Quora" or "Reddit" for questions.
-
-Gone is the era when each click to a website felt exciting and full of life, now replaced by a sterile, artificial, corporate look full of trackers and [hostile to their netizens](https://neustadt.fr/essays/the-small-web/). I, for one, try to follow the [Brutalist design](https://brutalist-web.design/) for most of this website.
+Gone is the era when each click to a website felt exciting and full of life, now replaced by a sterile, artificial, corporate look full of trackers and [hostile to their netizens](https://neustadt.fr/essays/the-small-web/). With the links below, I'll try to counter that by offering something interesting or useful with each link.
 
 ## Interesting Stuff
 
-- [bestweb.net](https://web.archive.org/web/20130318043835/http://users.bestweb.net/~bkoser/marnen/funstuff/email/index.html) - Only available on the Wayback-Machine, this site offers interesting finds, found in the late 90s and early 2000s in email exchanges, highlight for me is a list of haiku's dedicated to error messages.
+{{< link_cards >}}
+- [bestweb.net](https://web.archive.org/web/20130318043835/http://users.bestweb.net/~bkoser/marnen/funstuff/email/index.html) - Only available on the Wayback-Machine, this site offers interesting finds, found in the late 90s and early 2000s in email exchanges, the highlight for me is a list of haikus dedicated to error messages.
 - [matias.ma](https://matias.ma/nsfw/) - The conga!
 - [sftn.io](https://sftn.github.io/) - A collection of beautiful poetry inspired by computer science and the lain aesthetics.
 - [lainzine](https://lainzine.org) - The website of the digital lain magazine, a magazine about technology, digital life and art, in the lain aesthetics.
-- [textfiles.com](http://textfiles.com) - Offers a body of textiles mostly from the 1980s about various topics such as humour, science, politics and much more.
-- [xkcd.com](https://xkcd.com/) - Much more known than all the other sites listed her, but a classic nonetheless. This site has many comics on various topics, mostly science stuff.
+- [textfiles.com](http://textfiles.com) - Offers a body of text files, mostly from the 1980s about various topics such as humour, science, politics and much more.
+- [xkcd.com](https://xkcd.com/) - Much more known than all the other sites listed here, but a classic nonetheless. This site has many comics on various topics, mostly science stuff.
 - [annas-blog](https://annas-blog.org/) - A blog by the provider of the largest online collection of books available in the world.
 - [wiby.me](http://wiby.me/), [marginalia.nu](https://www.marginalia.nu/) - Both cool search-engines that help you find other small scale interesting sites.
-- [konaka.com/lain](http://www.konaka.com/alice6/lain/index.shtml) - personally owned site by the scenario writer of "Serial Experiments Lain", has fun stuff like the lain-font used in the anime.
-- [whatbeatsrock](https://whatbeatsrock.com) - Test yourself, what beats rock in rock, paper and scissor?
-- [tetris](https://tetr.io/) - Play tetris online, solo and against others.
+- [konaka.com/lain](http://www.konaka.com/alice6/lain/index.shtml) - Personally owned site by the scenario writer of "Serial Experiments Lain", has fun stuff like the lain-font used in the anime.
+- [whatbeatsrock](https://whatbeatsrock.com) - Test yourself, what beats rock in rock, paper, scissors?
+- [tetris](https://tetr.io/) - Play Tetris online, solo and against others.
 - [realhumanbean](https://realhumanbean.net/) - Are you a real human bean?
 - [anime dnatest](https://hardanimeshirts.com/dndtest) - How based are you?
 - [Blue vs Green](https://ismy.blue/) - Test your differentiation of blue vs green in comparison to the population.
 - [Miracle Sort](https://pages.cs.wisc.edu/~okushi/) - My favorite sorting algorithm.
-- [Submarine internet cable map](https://www.submarinecablemap.com/) - Like the title says, it shows a map of all the submarine internet cable around the world.
-- [NixOs and Flakes](https://nixos-and-flakes.thiscute.world/introduction/), [Nix Lectures](https://ayats.org/blog/nix-tuto-1), [Tour of Nix](https://nixcloud.io/tour/) - Resources for getting started with Nix and NixOS.
-- [Insult CS](https://www.cs.purdue.edu/homes/dec/essay.criticize.html) - How to efficently insult computer scientist.
-- [Against the Axiom Of Choice](https://siegelmaxwellc.wordpress.com/2023/09/30/why-i-am-against-the-full-axiom-of-choice/) - An argument of why mathemathican may should rely less on AoC.
-- [Read Great Book](https://www.readthegreatbooks.com/) - A list of some of the greatest books.
-- [Philsophy Surveys](https://survey2020.philpeople.org/survey/results/all) - A survey that asks philosopher of their current position regarding certain philosophical questions.
-- [A brief history of the 20th century Philosophy](https://www3.nd.edu/~jspeaks/courses/2011-12/83104/)
-- [BGB Table Growth](https://bgp.potaroo.net/) - Growth of the BGP Table 1994 to Present.
+- [Submarine internet cable map](https://www.submarinecablemap.com/) - Like the title says, it shows a map of all the submarine internet cables around the world.
+- [NixOS and Flakes](https://nixos-and-flakes.thiscute.world/introduction/), [Nix Lectures](https://ayats.org/blog/nix-tuto-1), [Tour of Nix](https://nixcloud.io/tour/) - Resources for getting started with Nix and NixOS.
+- [Insult CS](https://www.cs.purdue.edu/homes/dec/essay.criticize.html) - How to efficiently insult computer scientists.
+- [Against the Axiom Of Choice](https://siegelmaxwellc.wordpress.com/2023/09/30/why-i-am-against-the-full-axiom-of-choice/) - An argument for why mathematicians should maybe rely less on AoC.
+- [Read Great Books](https://www.readthegreatbooks.com/) - A list of some of the greatest books.
+- [Philosophy Surveys](https://survey2020.philpeople.org/survey/results/all) - A survey that asks philosophers about their current position regarding certain philosophical questions.
+- [A brief history of 20th century Philosophy](https://www3.nd.edu/~jspeaks/courses/2011-12/83104/)
+- [BGP Table Growth](https://bgp.potaroo.net/) - Growth of the BGP Table 1994 to Present.
 - [Free Disk Space Arch](https://www.giorgosdimtsas.net/blog/how-to-free-up-disk-space-in-arch-linux/)
-- [Simulation Clicker](https://neal.fun/stimulation-clicker/) - This is horrible.
-- [Make Fuel Yourself](https://forthetrail.com/projects/dirtbags/fuel-guide) - An overview over cheap fueling option for endurance running, and how to make your own fuel.
-- [Buddhism for Vampires](https://buddhism-for-vampires.com/the-vetalis-gift) - Interesting Idea, I wish it had more chapters.
+- [Stimulation Clicker](https://neal.fun/stimulation-clicker/) - This is horrible.
+- [Make Fuel Yourself](https://forthetrail.com/projects/dirtbags/fuel-guide) - An overview of cheap fueling options for endurance running, and how to make your own fuel.
+- [Buddhism for Vampires](https://buddhism-for-vampires.com/the-vetalis-gift) - Interesting idea, I wish it had more chapters.
+{{< /link_cards >}}
 
 ## Tools
 
+{{< link_cards >}}
 - [cobalt.tools](https://cobalt.tools/) - A tool to download videos from various websites.
-- [avestian.org](https://avestian.org) - A dictionary for the Avestian language and contains scripture of Zoroastrianism.
+- [avestian.org](https://avestian.org) - A dictionary for the Avestan language that also contains scripture of Zoroastrianism.
 - [letsdecentralize](https://letsdecentralize.org/) - A website listing different methods for decentralization on the web.
 - [diskprices](https://diskprices.com/), [serverpartdeals](https://serverpartdeals.com/) - Two websites which offer good prices for hard disks.
-- [tteck promox scripts](https://tteck.github.io/Proxmox/) - Various scripts to deploy software on promox.
+- [tteck Proxmox scripts](https://tteck.github.io/Proxmox/) - Various scripts to deploy software on Proxmox.
 - [HackTheBox Lab](https://app.hackthebox.com/home) - A website to learn pentesting.
-- [songsterr downloader](https://www.songsterr-downloader.com/), [scribd downloader](https://scribd.vdownloaders.com/), [musescore downloader](https://github.com/LibreScore/dl-librescore) - Tools to download from music note sheet websites.
+- [songsterr](https://www.songsterr-downloader.com/), [scribd](https://scribd.vdownloaders.com/), [musescore](https://github.com/LibreScore/dl-librescore) - Tools to download from music note sheet websites.
 - [GP to PDF](https://gpxtopdf.com/) - Convert Guitar Pro (`gp`) files into PDF sheet music.
 - [Rateyourmusic](https://rateyourmusic.com/) - Great site to discover music for your favorite genre.
 - [/lit/ Wiki](https://lit.trainroll.xyz/wiki/Main_Page) - The /lit/ wiki for books and reading.
-- [Philosophy reading list](/attachments/Philosophy_Project_1.pdf) - A reading list of philsophy by /lit/.
-- [termbin](https://termbin.com/) - If you ever can't copy something (maybe because you dont have a graphical interface) use termbin to upload it and access it.
+- [Philosophy reading list](/attachments/Philosophy_Project_1.pdf) - A reading list of philosophy by /lit/.
+- [termbin](https://termbin.com/) - If you ever can't copy something (maybe because you don't have a graphical interface) use termbin to upload it and access it.
 - [Internet Standards RFC](https://www.rfc-editor.org/search/rfc_search_detail.php?sortkey=Number&sorting=DESC&page=All&pubstatus%5B%5D=Standards%20Track&std_trk=Internet%20Standard) - A collection of the most important internet protocols described in *excruciating* detail.
+{{< /link_cards >}}
 
 ## Things I wanna Investigate
 
+{{< link_cards >}}
 - [Ontology of Divinity](https://www.degruyter.com/document/doi/10.1515/9783111332536/html?lang=en)
-- [A divine consistency proof of mathemathics](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=d59fa64aa1249b29ff2971b089acb23c034a9870)
+- [A divine consistency proof of mathematics](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=d59fa64aa1249b29ff2971b089acb23c034a9870)
 - [Meshtastic](https://meshtastic.org/)
+{{< /link_cards >}}
 
 ## Lainchan-Webring
 
-{{< rawhtml >}}
-
-<div class="banners">
+{{< webring >}}
 <a href="https://yukinu.com"><img src="/banner/yukinu.gif" alt="Yukinu" /></a>
 <a href="https://jyushimatsu.web.fc2.com"><img src="/banner/jyushimatsu.png" alt="jyushimatsu" /></a>
 <a href="https://tinfoil-hat.net"><img src="/banner/tinfoil-hat.png" alt="tinfoil-hat" /></a>
@@ -218,6 +218,4 @@ Gone is the era when each click to a website felt exciting and full of life, now
 <a href="https://vimfag.net"><img src="/banner/vimfag.gif" alt="Vimfag" /></a>
 <a href="https://world-playground-deceit.net"><img src="/banner/world-playground-deceit.png" alt="World Playground Deceit" /></a>
 <a href="https://milkyfiles.neocities.org"><img src="/banner/milkyfiles.png" alt="Milky Files" /></a>
-</div>
-
-{{< /rawhtml >}}
+{{< /webring >}}

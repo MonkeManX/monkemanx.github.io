@@ -2,6 +2,7 @@
 title: "Stoner"
 date: 2025-03-01 16:30:00
 tags: ["Book"]
+favorite: true
 ---
 
 {{< book image="/attachments/stoner_book.jpg" >}}

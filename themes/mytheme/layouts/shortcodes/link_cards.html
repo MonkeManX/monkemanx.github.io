@@ -1,0 +1,24 @@
+{{- /* Turns a list of "- [name](address) - description" lines into cards. The first 8 are shown, a button opens the rest. */ -}}
+{{- $items := findRESubmatch `(?m)^[-*] +(.+?\))(?: +[-–—] +(.*))?$` .Inner -}}
+<div class="link-cards">
+{{- range $items }}
+<div class="link-card"><span class="link-name">{{ index . 1 | markdownify }}</span>{{ with index . 2 }}<span class="link-text" title="{{ . | markdownify | plainify | htmlUnescape }}">{{ . | markdownify }}</span>{{ end }}</div>
+{{- end }}
+</div>
+{{- if gt (len $items) 8 }}
+<button type="button" class="favorites-more" hidden></button>
+<script>
+(() => {
+  const button = document.currentScript.previousElementSibling, cards = [...button.previousElementSibling.children];
+  let open = false;
+  const update = () => {
+    cards.forEach((card, i) => { card.hidden = !open && i >= 8; });
+    button.textContent = open ? 'Show less' : `Show all ${cards.length}`;
+    button.setAttribute('aria-expanded', open);
+  };
+  button.addEventListener('click', () => { open = !open; update(); });
+  button.hidden = false;
+  update();
+})();
+</script>
+{{- end }}

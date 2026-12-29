@@ -2,6 +2,7 @@
 title: "125 Rue Montmartre"
 date: 2025-03-15 18:00:00
 tags: ["Music"]
+favorite: true
 ---
 
 {{< thought_image image="/attachments/0016068366_10.jpg" >}}
