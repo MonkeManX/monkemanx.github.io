@@ -1462,7 +1462,8 @@ a.tag-chip.all-tags:focus-visible {
 
 /* Small headings, also for the webring below */
 .link-groups h3,
-#lainchan-webring {
+#lainchan-webring,
+#hotline-webring {
   margin: 10px 0 8px;
   font-size: 1.1em;
 }

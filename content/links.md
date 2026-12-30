@@ -222,3 +222,7 @@ Gone is the era when each click to a website felt exciting and full of life, now
 <a href="https://world-playground-deceit.net"><img src="/banner/world-playground-deceit.png" alt="World Playground Deceit" /></a>
 <a href="https://milkyfiles.neocities.org"><img src="/banner/milkyfiles.png" alt="Milky Files" /></a>
 {{< /webring >}}
+
+### Hotline Webring
+
+<p><a href="https://hotlinewebring.club/monkeman/previous" referrerpolicy="unsafe-url">&larr; Previous</a> | <a href="https://hotlinewebring.club/">Hotline Webring</a> | <a href="https://hotlinewebring.club/monkeman/next" referrerpolicy="unsafe-url">Next &rarr;</a></p>
