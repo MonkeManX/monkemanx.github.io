@@ -37,6 +37,11 @@
 {{- else if eq .Kind "term" }}
 {{- $pages = where .RegularPages "Section" "articles" }}
 {{- end }}
+{{- /* Feeds that mix sections say what an entry is. Articles stay plain, they are the default. */ -}}
+{{- $labels := dict }}
+{{- if or .IsHome (gt (len (.Params.feed | default slice)) 1) }}
+{{- $labels = dict "photos" "Photos: " "poetry" "Poem: " "tangled_thoughts" "Thought: " }}
+{{- end }}
 {{- $items := slice }}
 {{- range $pages }}
 {{- $items = $items | append (dict "time" .PublishDate.Unix "page" .) }}
@@ -81,14 +86,15 @@
     {{- end }}
     {{- range $items }}
     {{- $page := .page }}
+    {{- $label := index $labels $page.Section | default "" }}
     <item>
       {{- with .poem }}
       {{- $text := trim .text "\r\n" }}
-      <title>{{ .title | default (strings.TrimSpace (index (split (strings.TrimSpace $text) "\n") 0)) }}</title>
+      <title>{{ $label }}{{ .title | default (strings.TrimSpace (index (split (strings.TrimSpace $text) "\n") 0)) }}</title>
       <link>{{ $page.Permalink }}#{{ .id }}</link>
       <pubDate>{{ (time.AsTime .date).Format $dateFormat | safeHTML }}</pubDate>
       {{- else }}
-      <title>{{ $page.Title }}</title>
+      <title>{{ $label }}{{ $page.Title }}</title>
       <link>{{ $page.Permalink }}</link>
       <pubDate>{{ $page.PublishDate.Format $dateFormat | safeHTML }}</pubDate>
       {{- end }}
