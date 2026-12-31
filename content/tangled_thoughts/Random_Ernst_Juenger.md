@@ -1,7 +1,7 @@
 ---
 title: "Ernst Jünger"
 date: 2026-11-15 15:00:00
-tags: ["Book"]
+tags: ["Random"]
 ---
 
 
