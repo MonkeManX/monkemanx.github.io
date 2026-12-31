@@ -1,5 +1,5 @@
 ---
-title: "I Am Slaughter"
+title: "I Am Slaughter (The Beast Arises Book 1)"
 date: 2026-09-20 14:00:00
 tags: ["Book"]
 ---
