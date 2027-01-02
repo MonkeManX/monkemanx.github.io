@@ -1,7 +1,7 @@
 ---
 title: "Bringing the Sacred to Life"
 date: 2026-12-30 20:00:00
-tags: ["Book"]
+tags: ["Book", "buddhism"]
 ---
 
 {{< book image="/attachments/9781590305331.jpg" >}}
